@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Hur du aktiverar GPU i en Python OCR-motor med GPU-acceleration. Lär
   dig att konvertera en skanning till text och extrahera text från skanningen på ett
   effektivt sätt.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Φορτώστε εικόνα για OCR και εκτελέστε OCR σε PNG με έναν βήμα‑βήμα οδηγό
   Python χρησιμοποιώντας aocr. Μάθετε εντοπισμό σφαλμάτων, καταγραφή και βέλτιστες
   πρακτικές.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

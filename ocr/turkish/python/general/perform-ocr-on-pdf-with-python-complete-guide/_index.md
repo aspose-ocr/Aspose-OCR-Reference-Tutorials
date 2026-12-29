@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Python kullanarak PDF üzerinde OCR yapın—OCR için PDF'yi nasıl yükleyeceğinizi,
   PDF sayfalarından metin nasıl çıkaracağınızı ve tanınan metni verimli bir şekilde
   önizleyeceğinizi öğrenin.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Végezzen OCR-t a képen, és nyerje ki a kézzel írt szöveget egy fényképről.
   Tanulja meg, hogyan konvertáljon kézzel írt képet, hogyan nyerjen ki szöveget JPG-ből,
   és hogyan ismerje fel a szöveget egy fényképről.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

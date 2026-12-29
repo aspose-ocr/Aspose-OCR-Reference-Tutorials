@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tisztítsd meg az AI által generált szöveget azonnal a beépített helyesírás-ellenőrzővel.
   Tanuld meg, hogyan aktiválhatod a helyesírás-ellenőrzést, alkalmazhatod a posztprocesszort,
   és percek alatt automatikusan javíthatod az AI szöveget.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

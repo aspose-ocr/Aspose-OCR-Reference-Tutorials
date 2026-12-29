@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: حمّل نموذج GGUF في بايثون بسرعة باستخدام Aspose AI، وتعرّف على كيفية
   زيادة حجم سياق النموذج أثناء تكوين نموذج Hugging Face لتحقيق الأداء الأمثل.
-draft: false
+draft: true
 keywords:
 - load gguf model python
 - increase model context size

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: اكتشاف اللغة التلقائي في OCR أصبح سهلًا. تعلّم كيفية تحميل صورة OCR،
   وتفعيل اكتشاف اللغة التلقائي، والتعرف على نص الصورة في بضع خطوات فقط.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

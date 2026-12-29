@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Prétraitez l'image pour l'OCR avec Python afin d'améliorer la précision.
   Apprenez un pipeline complet de prétraitement d'image, améliorez les résultats de
   l'OCR et extrayez le texte d'images cyrilliques.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

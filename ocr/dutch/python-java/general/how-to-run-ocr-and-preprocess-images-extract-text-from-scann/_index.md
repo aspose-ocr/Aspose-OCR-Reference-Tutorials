@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Hoe OCR uit te voeren op een gescand formulier, leer hoe je de afbeelding
   voorbewerkt om ruis te verminderen, en haal snel tekst uit de afbeelding.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Extrahujte text z obrázku pomocí Python OCR. Naučte se, jak načíst obrázek
   pro OCR, provést OCR v Pythonu a převést účtenku do JSON během několika jednoduchých
   kroků.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

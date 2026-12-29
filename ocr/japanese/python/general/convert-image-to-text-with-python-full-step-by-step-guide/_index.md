@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: Aspose OCR を使用して画像をテキストに変換し、Python 方式で OCR テキストをクリーンアップします。単一のスクリプトで画像テキストの抽出とポストプロセスの方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

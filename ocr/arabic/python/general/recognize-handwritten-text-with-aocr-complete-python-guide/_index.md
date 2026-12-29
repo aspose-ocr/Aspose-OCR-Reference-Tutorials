@@ -4,7 +4,7 @@ date: 2026-05-31
 description: تعرّف على النص المكتوب بخط اليد بسرعة باستخدام Aocr. تعلّم كيفية تمكين
   إضافة النص المكتوب بخط اليد، تحميل الصورة للتعرف الضوئي على الأحرف، واستخراج النص
   من الصورة.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

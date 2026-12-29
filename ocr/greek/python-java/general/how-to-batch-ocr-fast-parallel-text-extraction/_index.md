@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: πώς να εκτελείτε μαζική OCR αποδοτικά με Python — μάθετε να εξάγετε κείμενο
   από εικόνες και μετατροπή PDF OCR με παράλληλη επεξεργασία.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

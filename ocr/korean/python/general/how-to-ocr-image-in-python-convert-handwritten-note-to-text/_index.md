@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python에서 이미지 OCR을 수행하고 이미지에서 텍스트를 추출하는 방법. Aspose OCR Cloud를 사용한 파이썬
   OCR 예제로 메모를 텍스트로 변환하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

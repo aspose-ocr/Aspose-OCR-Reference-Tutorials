@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Hogyan lehet PDF-et kinyerni OCR-rel Pythonban – lépésről lépésre útmutató,
   amely lefedi a PDF‑ből szöveg kinyerését, a képről szöveg felismerését, valamint
   egy OCR Python példát.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

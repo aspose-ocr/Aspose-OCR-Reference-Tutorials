@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python kullanarak toplu OCR'ı verimli bir şekilde nasıl yapabilirsiniz—görüntülerden
   ve PDF'lerden metin çıkarma, paralel işleme ile OCR dönüşümünü öğrenin.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

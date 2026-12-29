@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Rychle vylistujte lokální AI modely v Pythonu. Naučte se, jak ověřit
   inicializaci, spustit automatické stažení modelu a zkontrolovat adresář modelu pomocí
   přehledných ukázek kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Python의 OCR 엔진을 사용해 손글씨 텍스트를 인식합니다. 이미지에서 텍스트를 추출하고, 손글씨 모드를 켜며, 손글씨
   메모를 빠르게 읽는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

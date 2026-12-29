@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: Dowiedz się, jak zwolnić zasoby OCR i jak wyświetlić modele AI na dysku
   przy użyciu Aspose OCR AI w Pythonie. Szybki, kompletny przewodnik dla programistów.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

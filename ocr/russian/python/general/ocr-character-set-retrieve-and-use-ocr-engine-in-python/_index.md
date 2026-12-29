@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Руководство по набору символов OCR: узнайте, как использовать OCR‑движок
   для вывода поддерживаемых символов латинского и кириллического алфавитов с полными
   примерами на Python.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

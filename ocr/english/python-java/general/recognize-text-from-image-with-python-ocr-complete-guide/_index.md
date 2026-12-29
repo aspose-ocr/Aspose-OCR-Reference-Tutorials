@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: recognize text from image using a Python OCR engine – learn how to extract
   text from receipt and improve OCR accuracy in minutes.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

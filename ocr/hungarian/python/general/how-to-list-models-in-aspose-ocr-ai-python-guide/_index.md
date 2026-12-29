@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Hogyan listázhatók a modellek az Aspose OCR AI-ban Python használatával
   – megtanulhatja, hogyan szerezze meg a modell útvonalát, ellenőrizze a telepített
   modelleket, és szerezzen be egy Python modelllistát másodpercek alatt.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

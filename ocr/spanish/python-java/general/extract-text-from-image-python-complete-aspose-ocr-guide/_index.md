@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Extrae texto de una imagen con Python usando Aspose OCR. Aprende un tutorial
   paso a paso de OCR en Python con soporte mixto de latín‑cirílico.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python

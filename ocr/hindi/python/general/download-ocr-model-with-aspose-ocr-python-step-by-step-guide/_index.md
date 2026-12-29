@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Aspose OCR Python का उपयोग करके OCR मॉडल को जल्दी डाउनलोड करें। जानिए
   कैसे मॉडल डायरेक्टरी सेट करें, मॉडल पाथ को कॉन्फ़िगर करें, और कुछ लाइनों में मॉडल
   डाउनलोड करें।
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model

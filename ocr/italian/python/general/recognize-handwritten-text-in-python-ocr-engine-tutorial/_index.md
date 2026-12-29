@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Riconosci il testo scritto a mano usando il motore OCR di Python. Scopri
   come estrarre il testo da un'immagine, attivare la modalità scrittura a mano e leggere
   rapidamente gli appunti scritti a mano.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

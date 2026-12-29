@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Lernen Sie, wie man ein Bild begradigt, Text aus einem Bild erkennt und
   eine Bildvorverarbeitungspipeline erstellt, um Rauschen aus dem Scan zu entfernen
   und das gescannte Bild in Text zu konvertieren.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Ekstrak tabel dari gambar dan konversi gambar menjadi spreadsheet menggunakan
   Python OCR. Pelajari cara memuat gambar untuk OCR, membaca tabel, dan mengekstrak
   data tabel.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

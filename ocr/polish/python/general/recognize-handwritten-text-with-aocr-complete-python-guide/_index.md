@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Rozpoznawaj odręczny tekst szybko przy użyciu Aocr. Dowiedz się, jak
   włączyć dodatek do odręcznego rozpoznawania, załadować obraz do OCR i wyodrębnić
   tekst z obrazu.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

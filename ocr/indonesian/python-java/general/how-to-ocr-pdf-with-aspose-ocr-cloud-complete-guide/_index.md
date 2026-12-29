@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Cara melakukan OCR PDF menggunakan Aspose OCR Cloud. Pelajari cara mengekstrak
   teks dari PDF, mengonversi halaman PDF ke PNG, dan menyimpan gambar halaman PDF
   dengan Python.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python में OCR का उपयोग कैसे करें – जानें कि OCR के लिए छवि कैसे लोड
   करें, क्षेत्र में टेक्स्ट को पहचानें, और क्षेत्र के टेक्स्ट को जल्दी निकालें।
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

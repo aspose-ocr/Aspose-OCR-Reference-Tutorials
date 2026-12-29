@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: aocr ライブラリを使って OCR がサポートする文字をすばやく取得しましょう。OCR 文字の一覧取得方法、言語設定、Python での
   OCR エンジンのデバッグ方法を学べます。
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

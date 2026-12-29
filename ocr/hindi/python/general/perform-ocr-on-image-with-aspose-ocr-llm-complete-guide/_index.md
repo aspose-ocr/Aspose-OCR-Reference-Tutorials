@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Aspose OCR और Hugging Face मॉडल का उपयोग करके छवि पर OCR करें। जानें
   कि Hugging Face मॉडल कैसे डाउनलोड करें, इनवॉइस से टेक्स्ट निकालें, और GPU संसाधनों
   को मुक्त करें।
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

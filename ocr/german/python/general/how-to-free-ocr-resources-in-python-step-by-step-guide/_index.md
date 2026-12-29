@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Erfahren Sie, wie Sie OCR‑Ressourcen freigeben und KI‑Modelle auf der
   Festplatte mit Aspose OCR AI in Python auflisten. Schnelle, umfassende Anleitung
   für Entwickler.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

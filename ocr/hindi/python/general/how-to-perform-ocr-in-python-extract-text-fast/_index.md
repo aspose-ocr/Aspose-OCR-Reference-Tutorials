@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python में OCR कैसे करें और आसानी से इमेज से टेक्स्ट निकालें, स्कैन से
   टेक्स्ट पढ़ें, या एक सरल OcrEngine का उपयोग करके इनवॉइस से टेक्स्ट निकालें, यह सीखें।
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

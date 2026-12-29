@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Ismerje fel gyorsan a kézírásos szöveget az Aocr segítségével. Tanulja
   meg, hogyan engedélyezheti a kézírási kiegészítőt, hogyan tölthet be képet az OCR-hez,
   és hogyan nyerheti ki a szöveget a képből.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

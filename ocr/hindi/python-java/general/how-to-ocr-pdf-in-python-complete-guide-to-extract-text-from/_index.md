@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Python में PDF फ़ाइलों को OCR करने, PDF से टेक्स्ट निकालने और स्ट्रीम‑आधारित
   दृष्टिकोण का उपयोग करके PDF को टेक्स्ट में बदलने का तरीका सीखें। स्कैन किए गए PDF
   को प्रोसेस करने के लिए सरल चरण।
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

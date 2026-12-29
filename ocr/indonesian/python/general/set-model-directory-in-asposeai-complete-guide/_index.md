@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Atur direktori model dan unduh model secara otomatis dengan AsposeAI.
   Pelajari cara menyimpan model dalam cache secara efisien dalam beberapa langkah
   saja.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

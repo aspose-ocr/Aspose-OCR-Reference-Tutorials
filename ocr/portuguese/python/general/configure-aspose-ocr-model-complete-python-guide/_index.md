@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Configure o modelo OCR da Aspose e aprenda como habilitar o download
   automático do modelo em Python. Tutorial passo a passo com código completo e dicas.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

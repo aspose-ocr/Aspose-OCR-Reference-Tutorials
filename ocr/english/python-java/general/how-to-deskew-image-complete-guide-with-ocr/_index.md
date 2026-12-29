@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Learn how to deskew image, recognize text from image and build an image
   preprocessing pipeline to remove noise from scan and convert scanned image to text.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

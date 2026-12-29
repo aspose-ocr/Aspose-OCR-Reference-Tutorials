@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Узнайте, как распознавать рукописный текст с помощью Python OCR. Этот
   пример Python OCR проведёт вас через извлечение рукописного текста и загрузку изображения
   для OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

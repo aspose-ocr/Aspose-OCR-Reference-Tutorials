@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: เรียนรู้วิธีใช้ OCR กับภาพ PNG ภาษาอาหรับและดึงข้อความภาษาอาหรับออกอย่างรวดเร็ว
   คู่มือนี้แสดงการแปลงภาพเป็นข้อความด้วยโค้ด Python ทีละขั้นตอน
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Rozpoznávejte text z obrázku pomocí Aspose OCR – naučte se, jak načíst
   obrázek pro OCR a provést OCR na obrázku s využitím AI post‑processingu v Pythonu.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Python की aocr लाइब्रेरी का उपयोग करके छवि से टेक्स्ट निकालें। जानें
   कैसे इमेज को OCR किया जाए, OCR के लिए इमेज लोड करें, और कुछ ही लाइनों में विशेष
   अक्षरों को पहचानें।
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

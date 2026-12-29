@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python'da OCR nasıl yapılır öğrenin ve OCR için görüntüyü yüklemenin
   en iyi yolunu keşfedin, ardından Aspose AI sonrası işleme ile doğruluğu artırın.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR

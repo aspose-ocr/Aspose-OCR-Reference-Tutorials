@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Apprenez à exécuter l'OCR sur une image et à extraire le texte avec ses
   coordonnées en utilisant la reconnaissance OCR structurée. Code Python étape par
   étape inclus.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

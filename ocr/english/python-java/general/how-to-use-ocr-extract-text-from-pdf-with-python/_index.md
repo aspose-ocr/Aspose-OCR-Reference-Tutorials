@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: how to use OCR on scanned PDFs, extract text from PDF, run OCR on PDF,
   and convert scanned PDF to searchable files in a few steps.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

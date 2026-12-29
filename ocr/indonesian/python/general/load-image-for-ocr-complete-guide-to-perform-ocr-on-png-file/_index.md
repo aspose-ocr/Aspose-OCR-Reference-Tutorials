@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Muat gambar untuk OCR dan lakukan OCR pada PNG dengan tutorial Python
   langkah demi langkah menggunakan aocr. Pelajari debugging, logging, dan praktik
   terbaik.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

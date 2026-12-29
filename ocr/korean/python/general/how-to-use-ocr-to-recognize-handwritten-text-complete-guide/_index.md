@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: 이미지에서 손글씨 텍스트를 인식하기 위해 OCR을 사용하는 방법. 손글씨 텍스트를 추출하고, 손글씨 이미지를 변환하며, 빠르게
   깨끗한 결과를 얻는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

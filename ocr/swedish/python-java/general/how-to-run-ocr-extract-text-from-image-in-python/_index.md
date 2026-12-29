@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Hur man kör OCR på en PNG-fil och extraherar text från bilden med en
   anpassad ordlista för förbättrad OCR‑noggrannhet. Lär dig att snabbt ladda bilden
   för OCR.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

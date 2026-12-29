@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: OCR 字元集指南：學習如何使用 OCR 引擎列出拉丁文與西里爾文腳本支援的字元，並附完整的 Python 範例。
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

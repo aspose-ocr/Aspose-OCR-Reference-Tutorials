@@ -4,7 +4,7 @@ date: 2026-07-05
 description: تعلم كيفية تحميل صورة للتعرف الضوئي على الأحرف (OCR) في بايثون واستخراج
   النص من الصورة بأسلوب بايثون. يوضح هذا الدليل خطوة بخطوة كيفية استخدام مكتبة OCR
   بكفاءة.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

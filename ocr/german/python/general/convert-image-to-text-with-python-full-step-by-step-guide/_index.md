@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Bild mit Aspose OCR in Text umwandeln und den OCR‑Text python‑weise bereinigen.
   Erfahren Sie, wie Sie Bildtext extrahieren und in einem einzigen Skript nachverarbeiten.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

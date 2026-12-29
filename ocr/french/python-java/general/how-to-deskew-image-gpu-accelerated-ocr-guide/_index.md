@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Apprenez à redresser les images et à augmenter le contraste pour obtenir
   rapidement du texte brut. Comprend du code Python étape par étape et des conseils
   pour extraire le texte.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

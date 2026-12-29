@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: حدد دليل النموذج وقم بتنزيل النماذج تلقائيًا باستخدام AsposeAI. تعلّم
   كيفية تخزين النماذج مؤقتًا بفعالية في بضع خطوات فقط.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

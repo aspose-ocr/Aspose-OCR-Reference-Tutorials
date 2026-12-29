@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: สร้างอินสแตนซ์ AsposeAI ใน Python อย่างง่าย เรียนรู้วิธีตั้งค่าไลบรารี
   Aspose AI ด้วยการตั้งค่าเริ่มต้นและคอลแบ็กการบันทึกข้อมูลแบบเลือกได้
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

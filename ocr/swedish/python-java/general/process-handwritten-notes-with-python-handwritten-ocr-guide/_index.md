@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Bearbeta handskrivna anteckningar i Python med Aspose OCR – lär dig hur
   du snabbt extraherar text från jpg‑bilder.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

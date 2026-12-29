@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: 使用 Python OCR 引擎识别图像中的文字——学习如何从收据中提取文本，并在几分钟内提升 OCR 准确率。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

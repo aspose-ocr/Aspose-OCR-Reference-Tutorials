@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: จดจำข้อความที่เขียนด้วยมือโดยใช้ OCR engine ของ Python. เรียนรู้วิธีดึงข้อความจากภาพ,
   เปิดโหมดการเขียนด้วยมือ, และอ่านโน้ตที่เขียนด้วยมือได้อย่างรวดเร็ว.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

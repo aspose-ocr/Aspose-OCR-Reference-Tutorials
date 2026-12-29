@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Verwerk handgeschreven notities in Python met Aspose OCR – leer hoe je
   snel tekst uit jpg‑afbeeldingen kunt extraheren.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

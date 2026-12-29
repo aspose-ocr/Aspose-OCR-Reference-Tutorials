@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Cara melakukan OCR batch pada gambar menggunakan Aspose OCR dan pemeriksaan
   ejaan AI. Pelajari cara mengekstrak teks dari gambar, menerapkan pemeriksaan ejaan,
   memanfaatkan sumber daya AI gratis, dan memperbaiki kesalahan OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

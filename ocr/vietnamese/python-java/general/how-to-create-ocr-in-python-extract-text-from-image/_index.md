@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cách tạo OCR nhanh chóng và đáng tin cậy. Học cách trích xuất văn bản
   từ hình ảnh, tải hình ảnh cho OCR và chạy OCR trên file PNG với từ điển tùy chỉnh.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

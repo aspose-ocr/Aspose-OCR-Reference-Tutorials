@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Узнайте, как вывести список кэшированных AI‑моделей с помощью AI SDK
   на Python. Включает шаги по получению каталога кэша моделей и эффективному управлению
   локальными AI‑моделями.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Konvertálja a kézírásos jegyzetet gyorsan szöveggé Python segítségével.
   Tanulja meg, hogyan lehet szöveget kinyerni a képből OCR-rel, és néhány lépésben
   engedélyezni a kézírás felismerését.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

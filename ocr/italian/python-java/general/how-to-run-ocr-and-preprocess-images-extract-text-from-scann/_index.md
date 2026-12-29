@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Come eseguire l'OCR su un modulo scansionato, imparare a pre‑processare
   l'immagine per ridurre il rumore e estrarre rapidamente il testo dall'immagine.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

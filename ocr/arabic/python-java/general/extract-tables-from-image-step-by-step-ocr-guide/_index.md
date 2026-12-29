@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: استخراج الجداول من الصورة وتحويل الصورة إلى جدول بيانات باستخدام OCR
   في بايثون. تعلم كيفية تحميل الصورة للـ OCR، قراءة الجداول واستخراج بيانات الجدول.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

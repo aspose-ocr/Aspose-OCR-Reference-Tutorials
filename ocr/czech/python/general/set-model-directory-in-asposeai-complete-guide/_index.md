@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Nastavte adresář modelů a automaticky stahujte modely pomocí AsposeAI.
   Naučte se, jak efektivně ukládat modely do mezipaměti během několika kroků.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

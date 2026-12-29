@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Cómo usar OCR para reconocer texto manuscrito en imágenes. Aprende a
   extraer texto manuscrito, convertir imágenes manuscritas y obtener resultados limpios
   rápidamente.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

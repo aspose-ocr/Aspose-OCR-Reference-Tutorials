@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR을 사용해 PDF를 텍스트로 변환합니다. PDF에서 텍스트를 추출하고, 배치 OCR 처리를 수행하며, 몇
   단계만으로 PDF를 OCR에 로드하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

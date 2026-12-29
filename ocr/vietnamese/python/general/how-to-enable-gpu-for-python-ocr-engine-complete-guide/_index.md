@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Cách bật GPU trong engine OCR Python với tăng tốc GPU. Học cách chuyển
   đổi bản quét thành văn bản và trích xuất văn bản từ bản quét một cách hiệu quả.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

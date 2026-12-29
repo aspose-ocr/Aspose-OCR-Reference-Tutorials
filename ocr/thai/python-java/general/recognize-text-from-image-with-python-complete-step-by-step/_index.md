@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: จดจำข้อความจากภาพด้วย Python OCR. เรียนรู้วิธีโหลดภาพสำหรับ OCR, ตั้งค่าโหมดความแม่นยำสูง,
   และรันการจดจำ OCR เพื่อแปลงภาพเป็นข้อความ.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

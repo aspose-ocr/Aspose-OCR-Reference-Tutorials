@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: igenkänna text från bild med Aspose OCR – lär dig hur du laddar en bild
   för OCR och utför OCR på bilden med AI‑efterbehandling i Python.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

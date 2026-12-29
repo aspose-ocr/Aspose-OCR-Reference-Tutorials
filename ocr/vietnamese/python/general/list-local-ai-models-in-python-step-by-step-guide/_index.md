@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Liệt kê nhanh các mô hình AI cục bộ trong Python. Tìm hiểu cách xác minh
   việc khởi tạo, kích hoạt tải xuống mô hình tự động và kiểm tra thư mục mô hình với
   các ví dụ mã rõ ràng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

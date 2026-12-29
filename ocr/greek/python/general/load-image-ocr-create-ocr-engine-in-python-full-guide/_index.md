@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Φορτώστε γρήγορα OCR εικόνας με Python. Μάθετε πώς να δημιουργήσετε μηχανή
   OCR, να διαχειριστείτε σφάλματα και να εξάγετε κείμενο σε έναν βήμα‑βήμα οδηγό.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

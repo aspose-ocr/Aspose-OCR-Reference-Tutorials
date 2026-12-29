@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Hur man använder OCR i Python – lär dig hur du laddar en bild för OCR,
   känner igen text i ett område och extraherar områdestext snabbt.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

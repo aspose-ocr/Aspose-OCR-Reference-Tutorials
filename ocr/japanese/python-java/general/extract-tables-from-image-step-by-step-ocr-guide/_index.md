@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: Python OCR を使用して画像から表を抽出し、画像をスプレッドシートに変換します。OCR 用に画像を読み込む方法、表を読み取る方法、表データを抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

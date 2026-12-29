@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Как быстро инициализировать AI, включить автоматическую загрузку, задать
   путь к модели и настроить GPU‑слои в Python с использованием AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

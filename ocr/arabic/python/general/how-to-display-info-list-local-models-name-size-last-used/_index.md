@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: تعلم كيفية عرض المعلومات من AsposeAI عن طريق سرد النماذج المحلية، مع
   إظهار اسم النموذج وحجمه وتاريخ ووقت الاستخدام الأخير في مثال بايثون واضح.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

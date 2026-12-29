@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Tanulja meg, hogyan naplózhatja az AI-t az Aspose OCR-rel egy egyéni
   naplózó segítségével. Ez az útmutató egy egyéni naplózó példát, az Aspose OCR importálását
   és az egyéni naplózó beállítását mutatja be.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

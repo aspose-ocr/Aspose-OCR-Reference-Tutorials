@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Szöveg felismerése képről Python OCR-rel. Tanulja meg, hogyan töltsön
   be képet OCR-hez, állítsa be a magas pontosságú módot, és futtassa az OCR-felismerést
   a kép szöveggé konvertálásához.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

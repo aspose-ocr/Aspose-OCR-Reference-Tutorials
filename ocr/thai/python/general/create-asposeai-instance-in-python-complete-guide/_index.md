@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: สร้างอินสแตนซ์ AsposeAI ใน Python อย่างรวดเร็ว ครอบคลุมการกำหนดค่าโมเดลเริ่มต้นและการเรียกกลับการบันทึกแบบกำหนดเองเพื่อให้ได้ข้อมูลเชิงลึกที่ดียิ่งขึ้น
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

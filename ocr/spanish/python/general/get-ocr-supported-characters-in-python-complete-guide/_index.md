@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Obtén rápidamente los caracteres compatibles con OCR usando la biblioteca
   aocr. Aprende cómo listar los caracteres OCR, configurar los idiomas y depurar tu
   motor OCR en Python.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

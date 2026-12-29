@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 使用 Python 的 OCR 函式庫對圖像執行文字辨識。學習如何從圖像中偵測文字、從 JPEG 辨識文字，以及高效地從掃描圖像中提取文字。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

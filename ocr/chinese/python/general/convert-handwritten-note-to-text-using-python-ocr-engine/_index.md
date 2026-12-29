@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 使用 Python 快速将手写笔记转换为文本。学习如何使用 OCR 从图像中提取文字，并在几个步骤内实现手写识别。
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

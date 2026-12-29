@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 組み込みのスペルチェックでAI生成テキストを瞬時にクリーンアップ。スペルチェックの有効化、ポストプロセッサの適用、AIテキストの自動修正を数分で学びましょう。
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

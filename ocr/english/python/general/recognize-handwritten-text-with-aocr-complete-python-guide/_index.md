@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: recognize handwritten text quickly using Aocr. Learn how to enable handwritten
   add‑on, load image for OCR, and extract text from image.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

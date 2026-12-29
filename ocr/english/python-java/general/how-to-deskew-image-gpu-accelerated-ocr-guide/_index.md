@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Learn how to deskew image and boost image contrast to get plain text
   fast. Includes step‑by‑step Python code and tips for extracting text.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

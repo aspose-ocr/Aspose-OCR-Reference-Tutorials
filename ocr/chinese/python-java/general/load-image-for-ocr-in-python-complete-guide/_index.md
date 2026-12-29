@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: 学习如何在 Python 中加载图像进行 OCR，并以 Python 方式从图像中提取文本。本分步教程展示了如何高效使用 OCR 库。
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

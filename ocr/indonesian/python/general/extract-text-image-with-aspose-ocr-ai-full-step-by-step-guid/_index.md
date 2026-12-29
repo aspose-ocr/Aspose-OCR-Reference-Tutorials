@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Ekstrak teks gambar menggunakan Aspose OCR dan AI. Pelajari cara memuat
   OCR gambar, meningkatkan akurasi OCR, memperbaiki kesalahan OCR, dan membebaskan
   sumber daya AI secara efisien.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

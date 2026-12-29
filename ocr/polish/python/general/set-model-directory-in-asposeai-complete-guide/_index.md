@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Ustaw katalog modeli i pobieraj modele automatycznie za pomocą AsposeAI.
   Dowiedz się, jak efektywnie buforować modele w kilku prostych krokach.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

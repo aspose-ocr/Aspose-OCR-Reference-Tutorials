@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Πώς να κάνετε OCR εικόνας σε Python και να εξάγετε κείμενο από την εικόνα.
   Μάθετε πώς να μετατρέψετε σημείωση σε κείμενο με ένα παράδειγμα OCR σε Python χρησιμοποιώντας
   το Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

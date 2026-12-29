@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Pelajari cara membebaskan sumber daya OCR dan cara menampilkan model
   AI di disk menggunakan Aspose OCR AI dengan Python. Panduan cepat dan lengkap untuk
   pengembang.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Állítsa be a modellkönyvtárat, és töltse le a modelleket automatikusan
   az AsposeAI-val. Tanulja meg, hogyan gyorsíthatja fel a modellek gyorsítótárazását
   néhány lépésben.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Cara mengaktifkan GPU pada mesin OCR Python dengan akselerasi GPU. Pelajari
   cara mengubah hasil pemindaian menjadi teks dan mengekstrak teks dari pemindaian
   secara efisien.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

@@ -4,7 +4,7 @@ date: 2026-05-03
 description: كيفية معالجة مجموعة من الصور باستخدام تقنية OCR من Aspose وتدقيق إملائي
   بالذكاء الاصطناعي. تعلّم استخراج النص من الصور، تطبيق التدقيق الإملائي، الاستفادة
   من موارد الذكاء الاصطناعي المجانية وتصحيح أخطاء OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

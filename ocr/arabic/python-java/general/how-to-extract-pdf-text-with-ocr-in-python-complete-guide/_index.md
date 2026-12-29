@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: كيفية استخراج PDF باستخدام OCR في بايثون – دليل خطوة بخطوة يغطي استخراج
   النص من PDF، التعرف على النص من الصورة، ومثال على OCR باستخدام بايثون.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

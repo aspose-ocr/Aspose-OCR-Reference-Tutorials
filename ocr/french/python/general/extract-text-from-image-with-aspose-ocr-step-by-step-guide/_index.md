@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Apprenez à corriger les erreurs d’OCR et à extraire du texte à partir
   d’une image en utilisant Aspose OCR en Python. Ce guide montre comment charger une
   image pour l’OCR et nettoyer les résultats.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr

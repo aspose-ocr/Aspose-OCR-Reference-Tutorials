@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Python’da OCR nasıl yapılır ve görüntü dosyalarından metin nasıl tanınır
   öğrenin. Bu rehber, PNG’den metin çıkarmayı ve görüntüyü hızlı bir şekilde metne
   dönüştürmeyi gösterir.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

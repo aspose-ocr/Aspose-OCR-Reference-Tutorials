@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: aocr 라이브러리를 사용하여 OCR 지원 문자를 빠르게 가져오세요. OCR 문자를 나열하고, 언어를 설정하며, Python에서
   OCR 엔진을 디버그하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

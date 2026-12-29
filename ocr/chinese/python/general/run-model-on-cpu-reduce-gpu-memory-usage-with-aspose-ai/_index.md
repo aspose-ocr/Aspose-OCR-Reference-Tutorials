@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 在 CPU 上运行模型，并通过在 Aspose AI 中配置 GPU 层来学习减少 GPU 内存使用。提供代码片段的分步指南。
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: OCR を迅速かつ確実に作成する方法。画像からテキストを抽出し、OCR 用に画像を読み込み、カスタム辞書を使用して PNG に対して OCR
   を実行する方法を学びます。
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

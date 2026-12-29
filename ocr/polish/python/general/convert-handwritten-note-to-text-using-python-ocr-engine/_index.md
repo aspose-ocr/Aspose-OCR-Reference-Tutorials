@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Szybko przekształć odręczną notatkę w tekst przy użyciu Pythona. Dowiedz
   się, jak wyodrębnić tekst z obrazu za pomocą OCR i w kilku krokach włączyć rozpoznawanie
   odręczne.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: herken handgeschreven tekst snel met Aocr. Leer hoe je de handgeschreven
   add‑on inschakelt, een afbeelding laadt voor OCR en tekst uit de afbeelding extraheert.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

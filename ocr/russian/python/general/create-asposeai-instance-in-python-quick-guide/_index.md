@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Создайте экземпляр AsposeAI в Python легко. Узнайте, как настроить библиотеку
   Aspose AI с настройками по умолчанию и необязательным обратным вызовом для логирования.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

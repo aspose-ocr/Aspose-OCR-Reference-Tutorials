@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: How to use AsposeAI to process OCR results with automatic model download
   and a custom post‑processor. Learn each step with full code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

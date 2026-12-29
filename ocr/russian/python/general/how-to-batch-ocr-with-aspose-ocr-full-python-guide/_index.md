@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Как пакетно выполнять OCR изображений с использованием Aspose OCR и AI‑проверки
   орфографии. Узнайте, как извлекать текст из изображений, применять проверку орфографии,
   использовать бесплатные AI‑ресурсы и исправлять ошибки OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: ดึงข้อความจากภาพด้วย Python โดยใช้ Aspose OCR. เรียนรู้บทแนะนำ OCR ด้วย
   Python อย่างเป็นขั้นตอน พร้อมการสนับสนุนอักษรละติน‑ซีริลลิกผสมกัน.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python

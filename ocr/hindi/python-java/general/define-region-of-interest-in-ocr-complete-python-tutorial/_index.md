@@ -4,7 +4,7 @@ date: 2026-06-16
 description: OCR में रुचि के क्षेत्र (ROI) को परिभाषित करें ताकि आईडी कार्ड से स्पेनिश
   टेक्स्ट निकाला जा सके। जानें कि OCR के लिए इमेज कैसे लोड करें और ROI को प्रभावी
   ढंग से कैसे निर्दिष्ट करें।
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

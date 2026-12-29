@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Naučte se, jak detekovat jazyk z obrázku a extrahovat text pomocí OCR
   v Pythonu. Krok za krokem tutoriál pokrývající automatickou detekci jazyka a extrakci
   textu.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

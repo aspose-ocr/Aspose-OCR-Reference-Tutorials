@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: OCR का उपयोग करके Python में सर्चेबल PDF बनाएं – जानें कैसे इमेज को PDF
   में बदलें, टेक्स्ट PDF को पहचानें, और अपने कार्यप्रवाह को स्वचालित करें।
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf

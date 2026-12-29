@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Voorverwerk afbeelding voor OCR met Python om de nauwkeurigheid te verhogen.
   Leer een volledige afbeelding‑voorverwerkingspipeline, verbeter OCR‑resultaten en
   extraheer tekst uit Cyrillische afbeeldingen.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

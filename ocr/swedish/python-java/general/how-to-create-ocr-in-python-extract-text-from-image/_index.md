@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Hur man skapar OCR snabbt och pålitligt. Lär dig att extrahera text från
   bild, ladda bild för OCR och köra OCR på PNG med en anpassad ordlista.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

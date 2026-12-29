@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: แปลงรูปภาพเป็นข้อความอย่างรวดเร็ว—เรียนรู้วิธีดึงข้อความจากรูปภาพและจดจำข้อความจากไฟล์
   PNG ด้วย Aspose OCR ใน Python คู่มือขั้นตอนโดยละเอียด
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

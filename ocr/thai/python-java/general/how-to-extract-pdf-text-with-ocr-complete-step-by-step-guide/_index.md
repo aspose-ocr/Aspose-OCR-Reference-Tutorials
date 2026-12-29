@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: วิธีดึงข้อความจาก PDF ด้วย OCR เรียนรู้การโหลด PDF เป็นภาพ, การจดจำข้อความใน
   PDF และการดึงข้อความจาก PDF ด้วยตัวอย่าง Python อย่างง่าย.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

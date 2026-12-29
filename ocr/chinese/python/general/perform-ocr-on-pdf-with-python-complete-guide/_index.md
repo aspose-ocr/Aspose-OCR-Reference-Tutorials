@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 使用 Python 对 PDF 执行 OCR——学习如何加载 PDF 进行 OCR、从 PDF 页面提取文本，并高效预览识别的文本。
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

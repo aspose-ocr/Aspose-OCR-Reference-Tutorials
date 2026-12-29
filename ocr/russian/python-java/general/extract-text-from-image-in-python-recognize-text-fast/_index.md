@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Извлеките текст из изображения с помощью Python OCR. Узнайте, как распознавать
   текст на изображении, загружать изображение для OCR и задавать язык OCR всего в
   несколько строк.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

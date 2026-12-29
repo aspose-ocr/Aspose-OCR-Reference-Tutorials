@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Szerezd meg gyorsan az OCR által támogatott karaktereket az aocr könyvtár
   segítségével. Tanuld meg, hogyan listázhatod az OCR karaktereket, állíthatsz be
   nyelveket, és hibakeresheted az OCR motorodat Pythonban.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

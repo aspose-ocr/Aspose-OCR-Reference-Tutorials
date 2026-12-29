@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: حوّل الصورة إلى نص بسرعة—تعلم كيفية استخراج النص من الصورة والتعرف على
   النص من ملفات PNG باستخدام Aspose OCR في بايثون. دليل خطوة بخطوة.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

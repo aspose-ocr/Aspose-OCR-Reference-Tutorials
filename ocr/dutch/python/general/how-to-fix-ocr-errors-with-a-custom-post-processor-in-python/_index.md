@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Hoe OCR‑fouten te corrigeren met een aangepaste post‑processor in Python.
   Leer registreren, OCR‑tekst opschonen, gestructureerde output verwerken en modelbronnen
   vrijgeven.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

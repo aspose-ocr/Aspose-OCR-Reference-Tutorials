@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: hur man använder OCR på skannade PDF-filer, extraherar text från PDF,
   kör OCR på PDF och konverterar skannad PDF till sökbara filer på några få steg
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

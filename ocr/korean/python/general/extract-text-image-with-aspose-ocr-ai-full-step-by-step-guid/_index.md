@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Aspose OCR 및 AI를 사용하여 이미지에서 텍스트를 추출합니다. 이미지 OCR 로드 방법, OCR 정확도 향상, OCR
   오류 수정, 그리고 AI 리소스를 효율적으로 해제하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

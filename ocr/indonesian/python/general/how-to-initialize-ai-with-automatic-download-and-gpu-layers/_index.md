@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Cara menginisialisasi AI dengan cepat, mengaktifkan unduhan otomatis,
   mengatur jalur model, dan mengonfigurasi lapisan GPU di Python menggunakan AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

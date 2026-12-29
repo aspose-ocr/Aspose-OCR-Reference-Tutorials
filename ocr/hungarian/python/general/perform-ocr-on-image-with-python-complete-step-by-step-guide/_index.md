@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Végezz OCR-t képen Python segítségével. Tanuld meg, hogyan konvertálj
   képet szöveggé Pythonban, hogyan tölts be képet OCR-hez, és hogyan nyerj ki cirill
   szöveget a képből percek alatt.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

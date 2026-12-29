@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 學習如何使用 Python OCR 識別手寫文字。本 Python OCR 範例將帶領您逐步提取手寫文字並載入圖片進行 OCR。
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

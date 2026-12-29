@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Πώς να εξάγετε PDF χρησιμοποιώντας OCR σε Python – βήμα‑βήμα tutorial
   που καλύπτει την εξαγωγή κειμένου από PDF, την αναγνώριση κειμένου από εικόνα και
   ένα παράδειγμα OCR σε Python.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Πραγματοποιήστε OCR σε εικόνα χρησιμοποιώντας Python. Μάθετε πώς να μετατρέψετε
   εικόνα σε κείμενο με Python, να φορτώσετε εικόνα για OCR και να εξάγετε κυριλλικό
   κείμενο από την εικόνα σε λίγα λεπτά.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

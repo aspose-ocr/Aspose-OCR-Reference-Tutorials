@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python'da aocr kullanarak el yazısı metni tanıma – el yazısı notları
   dönüştürmek ve görüntüde OCR gerçekleştirmek için adım adım rehber.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

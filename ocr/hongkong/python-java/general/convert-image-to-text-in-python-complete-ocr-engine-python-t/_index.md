@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: 使用 Python OCR 將圖像轉換為文字 – 一個一步一步的 Python OCR 範例，示範如何從圖像提取文字以及如何辨識 JPG
   圖片中的文字。
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

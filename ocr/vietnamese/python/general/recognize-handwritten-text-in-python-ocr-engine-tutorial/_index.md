@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Nhận dạng văn bản viết tay bằng công cụ OCR của Python. Tìm hiểu cách
   trích xuất văn bản từ hình ảnh, bật chế độ viết tay và đọc nhanh các ghi chú viết
   tay.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

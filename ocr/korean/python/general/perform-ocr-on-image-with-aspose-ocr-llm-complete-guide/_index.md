@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Aspose OCR와 Hugging Face 모델을 사용하여 이미지에서 OCR을 수행합니다. Hugging Face 모델을
   다운로드하고, 청구서에서 텍스트를 추출하며, GPU 자원을 해제하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

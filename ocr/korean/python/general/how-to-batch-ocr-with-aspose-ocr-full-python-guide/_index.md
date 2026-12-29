@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aspose OCR와 AI 맞춤법 검사를 사용하여 이미지를 일괄 OCR하는 방법. 이미지에서 텍스트를 추출하고, 맞춤법 검사를
   적용하며, 무료 AI 리소스를 활용하고 OCR 오류를 수정하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

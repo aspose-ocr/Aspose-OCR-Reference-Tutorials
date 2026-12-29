@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Trích xuất bảng từ hình ảnh và chuyển đổi hình ảnh thành bảng tính bằng
   Python OCR. Tìm hiểu cách tải hình ảnh cho OCR, đọc bảng và trích xuất dữ liệu bảng.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

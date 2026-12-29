@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: วิธีสร้าง OCR อย่างรวดเร็วและเชื่อถือได้ เรียนรู้การสกัดข้อความจากภาพ
   โหลดภาพสำหรับ OCR และรัน OCR บนไฟล์ PNG ด้วยพจนานุกรมที่กำหนดเอง
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

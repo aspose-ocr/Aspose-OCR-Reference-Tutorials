@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Δημιουργήστε γρήγορα μια παρουσία AsposeAI στην Python, καλύπτοντας τη
   προεπιλεγμένη διαμόρφωση του μοντέλου και μια προσαρμοσμένη κλήση καταγραφής για
   καλύτερη εικόνα.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

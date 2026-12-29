@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 'PythonでOCRの方法: 基本的なOCR例を使って画像からテキストを抽出し、TIFFファイルをPythonで読み取る方法を学びます。すぐに実行できるコードが含まれています。'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

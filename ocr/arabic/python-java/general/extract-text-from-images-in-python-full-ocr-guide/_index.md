@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: استخراج النص من الصور باستخدام OCR في بايثون. تعلم الكشف التلقائي عن
   اللغة، المعالجة المتوازية، والتعرف على النصوص على دفعات في دليل مختصر.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

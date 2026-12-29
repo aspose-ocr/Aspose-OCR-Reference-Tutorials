@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Python OCR का उपयोग करके छवि से पाठ को पहचानें। जानें कि OCR के लिए छवि
   कैसे लोड करें, उच्च सटीकता मोड सेट करें, और OCR पहचान चलाकर छवि को पाठ में बदलें।
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

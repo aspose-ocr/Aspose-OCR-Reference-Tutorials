@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Python के OCR इंजन का उपयोग करके हस्तलेखित पाठ को पहचानें। जानें कि छवि
   से टेक्स्ट कैसे निकालें, हस्तलेख मोड कैसे चालू करें, और हस्तलेखित नोट्स को जल्दी
   पढ़ें।
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: 快速列出 Python 本地 AI 模型。了解如何驗證初始化、觸發自動模型下載，以及使用清晰的程式碼範例檢查模型目錄。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

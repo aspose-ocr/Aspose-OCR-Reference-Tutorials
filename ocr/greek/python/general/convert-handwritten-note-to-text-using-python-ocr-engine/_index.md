@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Μετατρέψτε το χειρόγραφο σημείωμα σε κείμενο γρήγορα με την Python. Μάθετε
   πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας OCR και να ενεργοποιήσετε την
   αναγνώριση χειρόγραφου σε λίγα βήματα.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

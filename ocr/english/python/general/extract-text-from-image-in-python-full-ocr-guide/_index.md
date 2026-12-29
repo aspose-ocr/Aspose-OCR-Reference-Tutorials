@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Extract text from image using Python OCR. Learn how to load image for
   OCR, perform OCR in Python, and convert receipt to JSON in a few simple steps.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

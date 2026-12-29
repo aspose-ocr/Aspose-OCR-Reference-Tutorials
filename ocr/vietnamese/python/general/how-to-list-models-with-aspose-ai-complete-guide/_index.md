@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Cách liệt kê các mô hình với Aspose AI, bật tải tự động và tải mô hình
   Hugging Face trong Python. Hãy làm theo hướng dẫn từng bước này để thiết lập bộ
   nhớ đệm và bắt đầu sử dụng Aspose AI ngay hôm nay.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Μάθετε πώς να ορίσετε την άδεια στο Aspose OCR και πώς να την επαληθεύσετε
   με ένα σύντομο script Python. Ακολουθήστε οδηγίες βήμα‑βήμα για άνετη ενεργοποίηση
   χωρίς προβλήματα.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

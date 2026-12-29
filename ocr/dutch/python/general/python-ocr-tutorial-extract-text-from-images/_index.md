@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Python OCR-tutorial die laat zien hoe je tekst uit een afbeelding haalt
   met Python en Aspose OCR Cloud. Leer hoe je een afbeelding laadt voor OCR en de
   afbeelding in platte tekst converteert in enkele minuten.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python

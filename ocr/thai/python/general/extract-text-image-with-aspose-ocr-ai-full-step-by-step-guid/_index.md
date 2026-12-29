@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: ดึงข้อความจากภาพด้วย Aspose OCR และ AI. เรียนรู้วิธีโหลด OCR ของภาพ,
   ปรับปรุงความแม่นยำของ OCR, แก้ไขข้อผิดพลาดของ OCR, และปลดปล่อยทรัพยากร AI อย่างมีประสิทธิภาพ.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

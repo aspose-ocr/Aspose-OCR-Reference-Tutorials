@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: كيفية استخدام OCR في بايثون – تعلم كيفية تحميل الصورة للـ OCR، التعرف
   على النص في المنطقة، واستخراج نص المنطقة بسرعة.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

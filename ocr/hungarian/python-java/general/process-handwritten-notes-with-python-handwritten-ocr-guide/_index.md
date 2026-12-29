@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Kézzel írt jegyzetek feldolgozása Pythonban az Aspose OCR használatával
   – tanulja meg, hogyan lehet gyorsan szöveget kinyerni jpg képekből.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

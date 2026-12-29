@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: come eseguire OCR batch in modo efficiente con Python—impara a estrarre
   testo da immagini e conversione OCR di PDF con elaborazione parallela
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

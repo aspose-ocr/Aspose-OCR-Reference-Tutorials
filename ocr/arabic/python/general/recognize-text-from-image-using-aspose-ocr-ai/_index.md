@@ -4,7 +4,7 @@ date: 2026-06-06
 description: التعرف على النص من الصورة باستخدام Aspose OCR – تعلم كيفية تحميل الصورة
   للتعرف الضوئي على الحروف وتنفيذ التعرف الضوئي على الحروف على الصورة باستخدام المعالجة
   اللاحقة بالذكاء الاصطناعي في بايثون.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

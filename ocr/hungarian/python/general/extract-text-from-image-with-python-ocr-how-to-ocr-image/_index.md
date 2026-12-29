@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Szöveg kinyerése képből a Python aocr könyvtárával. Tanulja meg, hogyan
   végezzen OCR-t egy képen, hogyan töltsön be képet OCR-hez, és hogyan ismerjen fel
   speciális karaktereket néhány sorban.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

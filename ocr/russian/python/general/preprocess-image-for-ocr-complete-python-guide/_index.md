@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Предобрабатывайте изображение для OCR с автоматическим вращением, бинаризацией
   и шумоподавлением в Python. Получайте структурированный JSON‑вывод с помощью OCR‑движка.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

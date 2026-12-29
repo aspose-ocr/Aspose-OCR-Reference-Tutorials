@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR का उपयोग करके Python में हस्तलिखित नोट्स को प्रोसेस करें –
   जानें कि कैसे JPG छवियों से जल्दी टेक्स्ट निकाला जा सकता है।
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

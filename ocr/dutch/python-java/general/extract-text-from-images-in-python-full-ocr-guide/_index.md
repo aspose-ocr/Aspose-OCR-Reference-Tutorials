@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: tekst extraheren uit afbeeldingen met Python OCR. Leer automatische taaldetectie,
   parallelle verwerking en batchherkenning in een beknopte tutorial.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python के साथ हाथ से लिखे नोट को जल्दी टेक्स्ट में बदलें। OCR का उपयोग
   करके छवि से टेक्स्ट निकालना सीखें और कुछ चरणों में हस्तलेख पहचान सक्षम करें।
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: 이미지에서 손글씨 텍스트를 추출하기 위해 OCR을 사용하는 방법. 손글씨 텍스트를 인식하고, 이미지 파일에 OCR을 실행하며,
   높은 신뢰도의 결과를 필터링하는 과정을 단계별로 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

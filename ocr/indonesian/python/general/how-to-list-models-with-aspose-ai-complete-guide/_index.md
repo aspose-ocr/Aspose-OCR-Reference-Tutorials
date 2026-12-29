@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Cara menampilkan daftar model dengan Aspose AI, mengaktifkan unduhan
   otomatis, dan mengunduh model Hugging Face di Python. Ikuti tutorial langkah demi
   langkah ini untuk menyiapkan cache dan mulai menggunakan Aspose AI hari ini.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

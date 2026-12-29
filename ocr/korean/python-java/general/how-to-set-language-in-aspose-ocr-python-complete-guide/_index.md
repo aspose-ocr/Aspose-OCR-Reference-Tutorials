@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR Python에서 언어를 설정하고 사용자 정의 사전을 사용하여 이미지에서 텍스트를 추출하는 방법. 개발자를
   위한 단계별 튜토리얼.
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image

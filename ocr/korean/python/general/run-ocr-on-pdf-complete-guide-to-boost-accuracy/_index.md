@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: PDF에서 OCR을 실행하고 Hugging Face 모델을 사용하여 OCR 정확도를 향상시키는 방법을 배웁니다. 단계별 설정,
   OCR을 위한 PDF 로드, 그리고 Hugging Face 모델 구성.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

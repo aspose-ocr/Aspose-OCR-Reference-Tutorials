@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 学习如何对图像进行去倾斜、识别图像中的文本，并构建图像预处理流水线，以去除扫描噪声并将扫描图像转换为文本。
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

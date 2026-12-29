@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Εξάγετε πίνακες από εικόνα και μετατρέψτε την εικόνα σε λογιστικό φύλλο
   χρησιμοποιώντας Python OCR. Μάθετε πώς να φορτώνετε εικόνα για OCR, να διαβάζετε
   πίνακες και να εξάγετε τα δεδομένα των πινάκων.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: ดึงข้อความจากภาพด้วย Python OCR. เรียนรู้วิธีโหลดภาพสำหรับ OCR, ทำ OCR
   ด้วย Python, และแปลงใบเสร็จเป็น JSON ในไม่กี่ขั้นตอนง่าย ๆ.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

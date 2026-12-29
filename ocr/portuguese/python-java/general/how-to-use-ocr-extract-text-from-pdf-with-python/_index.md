@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: como usar OCR em PDFs escaneados, extrair texto de PDF, executar OCR
   em PDF e converter PDF escaneado em arquivos pesquisáveis em poucos passos.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

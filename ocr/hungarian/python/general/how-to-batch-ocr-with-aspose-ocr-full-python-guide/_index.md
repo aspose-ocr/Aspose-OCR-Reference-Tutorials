@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Hogyan végezzünk kötegelt OCR-t képeken az Aspose OCR és az AI helyesírás-ellenőrzés
   segítségével. Tanulja meg, hogyan nyerjen ki szöveget a képekből, alkalmazzon helyesírás-ellenőrzést,
   használjon ingyenes AI erőforrásokat, és javítsa az OCR hibákat.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Μάθετε πώς να εντοπίζετε τη γλώσσα από εικόνα και να εξάγετε κείμενο
   χρησιμοποιώντας OCR στην Python. Αναλυτικός οδηγός βήμα‑βήμα που καλύπτει την αυτόματη
   ανίχνευση γλώσσας και την εξαγωγή κειμένου.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

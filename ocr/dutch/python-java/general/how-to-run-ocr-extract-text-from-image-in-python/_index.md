@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Hoe OCR uit te voeren op een PNG‑bestand en tekst uit een afbeelding
   te extraheren met een aangepast woordenboek voor verbeterde OCR‑nauwkeurigheid.
   Leer hoe je een afbeelding snel voor OCR laadt.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

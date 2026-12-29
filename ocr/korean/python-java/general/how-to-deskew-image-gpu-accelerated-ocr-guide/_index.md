@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: 이미지를 교정하고 대비를 높여 빠르게 일반 텍스트를 얻는 방법을 배워보세요. 단계별 파이썬 코드와 텍스트 추출 팁이 포함되어
   있습니다.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

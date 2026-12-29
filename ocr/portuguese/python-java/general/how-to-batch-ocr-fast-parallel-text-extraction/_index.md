@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: como fazer OCR em lote de forma eficiente usando Python — aprenda a extrair
   texto de imagens e a conversão OCR de PDFs com processamento paralelo.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

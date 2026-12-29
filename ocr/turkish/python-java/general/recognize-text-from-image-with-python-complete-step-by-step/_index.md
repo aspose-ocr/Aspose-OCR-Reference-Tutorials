@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Python OCR kullanarak görüntüden metni tanıyın. OCR için görüntüyü nasıl
   yükleyeceğinizi, yüksek doğruluk modunu nasıl ayarlayacağınızı ve görüntüyü metne
   dönüştürmek için OCR tanımasını nasıl çalıştıracağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

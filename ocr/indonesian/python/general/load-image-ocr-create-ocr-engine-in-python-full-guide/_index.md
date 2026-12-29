@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Muat OCR gambar dengan cepat menggunakan Python. Pelajari cara membuat
   mesin OCR, menangani kesalahan, dan mengekstrak teks dalam tutorial langkah demi
   langkah.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

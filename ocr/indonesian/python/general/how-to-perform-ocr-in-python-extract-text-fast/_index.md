@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Pelajari cara melakukan OCR di Python dan dengan mudah mengekstrak teks
   dari gambar, membaca teks dari pemindaian, atau mengekstrak teks dari faktur menggunakan
   OcrEngine sederhana.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

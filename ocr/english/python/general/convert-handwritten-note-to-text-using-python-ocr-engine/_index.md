@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Convert handwritten note to text quickly with Python. Learn how to extract
   text from image using OCR and enable handwritten recognition in a few steps.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

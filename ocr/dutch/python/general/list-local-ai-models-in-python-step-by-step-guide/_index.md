@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Lijst lokale AI-modellen in Python snel op. Leer hoe je de initialisatie
   kunt verifiëren, automatische modeldownload kunt activeren en de modelmap kunt controleren
   met duidelijke codevoorbeelden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

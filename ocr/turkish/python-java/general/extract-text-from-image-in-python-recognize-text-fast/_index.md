@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR kullanarak görüntüden metin çıkarın. Görüntüden metni tanımayı,
   OCR için görüntüyü yüklemeyi ve sadece birkaç satırda OCR dilini ayarlamayı öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

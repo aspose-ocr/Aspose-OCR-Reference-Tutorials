@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Arapça PNG görüntülerinde OCR çalıştırmayı ve Arapça metni hızlı bir
   şekilde çıkarmayı öğrenin. Bu rehber, adım adım Python kodu ile görüntüyü metne
   dönüştürmeyi gösterir.
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text

@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Aprende a listar los modelos de IA en caché usando el SDK de IA en Python.
   Incluye pasos para obtener el directorio de caché de modelos y gestionar eficientemente
   los modelos de IA locales.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

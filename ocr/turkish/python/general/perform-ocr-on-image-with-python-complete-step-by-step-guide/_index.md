@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python kullanarak görüntüde OCR gerçekleştirin. Görüntüyü metne dönüştürmeyi,
   OCR için görüntüyü yüklemeyi ve dakikalar içinde görüntüden Kiril alfabesi metni
   çıkarmayı öğrenin.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

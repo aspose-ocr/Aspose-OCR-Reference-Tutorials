@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Reconoce texto manuscrito rápidamente usando Aocr. Aprende cómo habilitar
   el complemento de manuscrito, cargar una imagen para OCR y extraer texto de la imagen.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Python에서 로컬 AI 모델을 빠르게 나열하세요. 초기화를 확인하고 자동 모델 다운로드를 트리거하며, 명확한 코드 예제로
   모델 디렉터리를 확인하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

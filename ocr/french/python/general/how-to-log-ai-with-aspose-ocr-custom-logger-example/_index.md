@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Apprenez à consigner l'IA avec Aspose OCR à l'aide d'un journaliseur
   personnalisé. Ce guide couvre un exemple de journaliseur personnalisé, comment importer
   Aspose OCR et définir un journaliseur personnalisé.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

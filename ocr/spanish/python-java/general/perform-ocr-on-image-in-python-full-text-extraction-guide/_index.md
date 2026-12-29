@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Realiza OCR en una imagen usando la biblioteca OCR de Python. Aprende
   cómo detectar texto en una imagen, reconocer texto de un JPEG y extraer texto de
   una imagen escaneada de manera eficiente.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

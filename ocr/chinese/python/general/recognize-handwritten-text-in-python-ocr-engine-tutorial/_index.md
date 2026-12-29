@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 使用 Python 的 OCR 引擎识别手写文本。了解如何从图像中提取文字，开启手写模式，并快速读取手写笔记。
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

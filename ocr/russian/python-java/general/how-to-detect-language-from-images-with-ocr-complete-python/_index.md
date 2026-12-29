@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Узнайте, как определять язык на изображении и извлекать текст с помощью
   OCR в Python. Пошаговое руководство, охватывающее автоматическое определение языка
   и извлечение текста.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

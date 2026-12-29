@@ -4,7 +4,7 @@ date: 2026-01-07
 description: كيفية سرد النماذج في Aspose OCR AI باستخدام بايثون – تعلم الحصول على
   مسار النموذج، والتحقق من النماذج المثبتة، واسترجاع قائمة النماذج في بايثون خلال
   ثوانٍ.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Načtěte model GGUF v Pythonu rychle pomocí Aspose AI a zjistěte, jak
   zvýšit velikost kontextu modelu při konfiguraci modelu Hugging Face pro optimální
   výkon.
-draft: false
+draft: true
 keywords:
 - load gguf model python
 - increase model context size

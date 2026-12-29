@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: 学习如何在 Python 中对 PDF 文件进行 OCR，提取 PDF 文本，并使用基于流的方法将 PDF 转换为文本。处理扫描版 PDF
   的简易步骤。
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

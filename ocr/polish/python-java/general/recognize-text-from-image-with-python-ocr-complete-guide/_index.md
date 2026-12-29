@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Rozpoznawaj tekst z obrazu przy użyciu silnika OCR w Pythonie – dowiedz
   się, jak wyodrębnić tekst z paragonu i poprawić dokładność OCR w kilka minut.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

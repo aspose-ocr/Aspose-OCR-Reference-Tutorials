@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: 내장된 맞춤법 검사기로 AI 생성 텍스트를 즉시 정리하세요. 맞춤법 검사를 활성화하고, 후처리기를 적용하며, AI 텍스트를
   몇 분 안에 자동 교정하는 방법을 알아보세요.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

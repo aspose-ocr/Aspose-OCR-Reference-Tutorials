@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 如何使用 Python 高效批次 OCR——學習從圖像與 PDF 提取文字，並以平行處理進行 OCR 轉換。
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

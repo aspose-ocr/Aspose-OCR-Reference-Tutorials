@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: تعلم كيفية تسجيل الذكاء الاصطناعي باستخدام Aspose OCR مع مسجل مخصص. يغطي
   هذا الدليل مثالًا على مسجل مخصص، وكيفية استيراد Aspose OCR وتعيين مسجل مخصص.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

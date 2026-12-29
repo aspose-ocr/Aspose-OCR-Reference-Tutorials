@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR kullanarak PDF'yi metne dönüştürün. PDF'den metin çıkarmayı,
   toplu OCR işleme yapmayı ve birkaç kolay adımda OCR için PDF yüklemeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

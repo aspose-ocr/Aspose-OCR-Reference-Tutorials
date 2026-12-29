@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: Impara come liberare le risorse OCR e come elencare i modelli AI su disco
   usando Aspose OCR AI in Python. Guida rapida e completa per gli sviluppatori.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

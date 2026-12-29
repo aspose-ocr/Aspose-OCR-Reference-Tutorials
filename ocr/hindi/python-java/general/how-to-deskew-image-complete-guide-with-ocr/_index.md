@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: छवि को डेस्क्यू करना, छवि से पाठ को पहचानना और स्कैन से शोर हटाने तथा
   स्कैन की गई छवि को पाठ में बदलने के लिए एक इमेज प्रीप्रोसेसिंग पाइपलाइन बनाना सीखें।
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: hoe OCR uit afbeeldingen te extraheren met Python – een Python OCR‑voorbeeld
   dat laat zien hoe je een afbeelding laadt voor OCR en tekst van een bon extraheert.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

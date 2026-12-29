@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Как вывести список моделей с помощью Aspose AI, включить автоматическую
   загрузку и скачать модель Hugging Face в Python. Следуйте этому пошаговому руководству,
   чтобы настроить кэш и начать использовать Aspose AI уже сегодня.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

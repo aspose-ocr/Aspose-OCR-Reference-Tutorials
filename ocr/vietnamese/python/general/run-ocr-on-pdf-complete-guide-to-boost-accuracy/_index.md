@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Tìm hiểu cách chạy OCR trên PDF và cải thiện độ chính xác của OCR bằng
   mô hình Hugging Face. Hướng dẫn cài đặt từng bước, tải PDF để OCR và cấu hình mô
   hình Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

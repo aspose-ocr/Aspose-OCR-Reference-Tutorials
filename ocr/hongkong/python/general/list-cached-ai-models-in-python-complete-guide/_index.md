@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 學習如何使用 Python 的 AI SDK 列出已快取的 AI 模型。包括取得模型快取目錄的步驟，以及有效管理本地 AI 模型。
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

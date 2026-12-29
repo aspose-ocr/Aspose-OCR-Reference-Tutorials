@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Распознавайте текст с изображения с помощью OCR‑движка на Python — узнайте,
   как извлекать текст из чека и улучшать точность OCR за считанные минуты.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

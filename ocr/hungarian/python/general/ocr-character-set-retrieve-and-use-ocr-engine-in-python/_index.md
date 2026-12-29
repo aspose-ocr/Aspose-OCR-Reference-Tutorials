@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'OCR karakterkészlet útmutató: tanulja meg, hogyan használja az OCR motorját
   a latin és cirill írásrendszerek támogatott karaktereinek listázásához teljes Python
   példákkal.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Preprocess afbeelding voor OCR met auto‑rotatie, binarisatie en ruisonderdrukking
   in Python. Verkrijg gestructureerde JSON‑output met een OCR‑engine.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: How to extract PDF text using OCR. Learn to load PDF as image, recognize
   PDF text and extract text from PDF with a simple Python example.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

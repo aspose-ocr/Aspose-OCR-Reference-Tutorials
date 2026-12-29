@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: Perform OCR on image to extract text from image quickly. Learn how to
   load image for OCR, create OCR engine, and improve OCR accuracy with language options.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

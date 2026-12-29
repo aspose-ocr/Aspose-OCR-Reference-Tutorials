@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Rozpoznávejte text z obrázku pomocí Python OCR enginu – naučte se, jak
   extrahovat text z účtenky a během několika minut zlepšit přesnost OCR.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

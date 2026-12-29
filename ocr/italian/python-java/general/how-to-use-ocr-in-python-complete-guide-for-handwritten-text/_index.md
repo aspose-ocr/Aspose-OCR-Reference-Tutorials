@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Come utilizzare l'OCR per estrarre testo scritto a mano dalle immagini.
   Impara passo passo come riconoscere il testo scritto a mano, eseguire l'OCR su file
   immagine e filtrare i risultati ad alta affidabilità.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: Python OCR を使用して手書き画像からテキストを抽出します。手書きの写真を迅速かつ確実にテキストに変換する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Cara memperbaiki output OCR dan menjalankan OCR pada gambar menggunakan
   Aspose OCR, kemudian menggunakan model Hugging Face untuk memperbaiki kesalahan.
   Pelajari cara mengenali teks dan memuat gambar untuk OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

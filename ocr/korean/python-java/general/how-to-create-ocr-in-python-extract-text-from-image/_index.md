@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: OCR을 빠르고 신뢰성 있게 만드는 방법. 이미지에서 텍스트를 추출하고, OCR을 위해 이미지를 로드하며, 사용자 정의 사전을
   사용해 PNG에 OCR을 실행하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Πώς να αρχικοποιήσετε γρήγορα το AI, να ενεργοποιήσετε την αυτόματη λήψη,
   να ορίσετε τη διαδρομή του μοντέλου και να διαμορφώσετε τα επίπεδα GPU στην Python
   χρησιμοποιώντας το AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

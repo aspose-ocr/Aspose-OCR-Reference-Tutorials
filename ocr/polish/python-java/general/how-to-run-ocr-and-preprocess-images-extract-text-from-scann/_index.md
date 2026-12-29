@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak przeprowadzić OCR na zeskanowanym formularzu, nauczyć się wstępnie
   przetwarzać obraz, aby zredukować szumy, i szybko wyodrębnić tekst z obrazu.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Extrahiere Text aus Bildern mit Python‑OCR in wenigen Minuten. Entdecke
   mehrsprachige Bild‑OCR, automatische Spracherkennung und wie man OCR‑Text präzise
   extrahiert.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

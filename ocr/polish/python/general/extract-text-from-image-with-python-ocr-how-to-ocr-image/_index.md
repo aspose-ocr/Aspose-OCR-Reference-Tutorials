@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Wyodrębnij tekst z obrazu przy użyciu biblioteki aocr w Pythonie. Dowiedz
   się, jak wykonać OCR obrazu, załadować obraz do OCR i rozpoznawać znaki specjalne
   w kilku linijkach.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

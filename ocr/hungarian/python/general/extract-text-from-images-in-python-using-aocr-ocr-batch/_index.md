@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Szöveg kinyerése képekből a Python aocr könyvtárral – tanulj meg kötegelt
   OCR-t, állítsd be a nyomtatott felismerési módot, és adj hozzá egy AI utófeldolgozót.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: كيفية تنفيذ OCR بسرعة ودقة. تعلم تشغيل OCR على المستند، استخراج النص
   من ملف TIFF، تحميل الصورة للـ OCR وتعيين لغة OCR في بايثون.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

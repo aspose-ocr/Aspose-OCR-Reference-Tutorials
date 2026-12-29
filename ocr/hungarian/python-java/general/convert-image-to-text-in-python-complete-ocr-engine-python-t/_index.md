@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Kép konvertálása szöveggé Python OCR-rel – egy lépésről‑lépésre Python
   OCR példa, amely bemutatja, hogyan lehet szöveget kinyerni a képből és felismerni
   a szöveget jpg-ből.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

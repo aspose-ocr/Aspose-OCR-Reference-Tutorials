@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: วิธีเปิดใช้งาน GPU ในเครื่องมือ OCR ของ Python ที่รองรับการเร่งความเร็วด้วย
   GPU. เรียนรู้การแปลงสแกนเป็นข้อความและการดึงข้อความจากสแกนอย่างมีประสิทธิภาพ.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

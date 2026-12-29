@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Lär dig hur du upptäcker språk från en bild och extraherar text med OCR
   i Python. Steg‑för‑steg‑handledning som täcker automatisk språkdetektering och textutdrag.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Come elencare i modelli con Aspose AI, abilitare il download automatico
   e scaricare il modello Hugging Face in Python. Segui questo tutorial passo‑passo
   per configurare la cache e iniziare a usare Aspose AI oggi.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

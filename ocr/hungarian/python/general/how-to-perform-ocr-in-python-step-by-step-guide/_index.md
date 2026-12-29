@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hogyan végezzünk OCR-t és konvertáljuk gyorsan a képet szöveggé. Tanulja
   meg a speciális karakterek felismerését, a szöveg kinyerését a képből, és a kép
   betöltését OCR-hez egy teljes Python példával.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

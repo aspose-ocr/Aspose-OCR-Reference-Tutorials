@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Lär dig hur du laddar en bild för OCR i Python och extraherar text från
   bilden i Python‑stil. Denna steg‑för‑steg‑handledning visar hur du använder OCR‑biblioteket
   effektivt.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

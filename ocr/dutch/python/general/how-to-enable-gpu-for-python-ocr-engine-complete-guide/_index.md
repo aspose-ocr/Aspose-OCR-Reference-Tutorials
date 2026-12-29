@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Hoe GPU in te schakelen in een Python OCR-engine met GPU-versnelling.
   Leer hoe je een scan naar tekst converteert en efficiënt tekst uit een scan haalt.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

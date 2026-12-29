@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Aprenda como carregar um modelo do Hugging Face com Aspose AI e definir
   camadas de GPU para inferência mais rápida. Exemplo completo em Python com explicação
   passo a passo.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

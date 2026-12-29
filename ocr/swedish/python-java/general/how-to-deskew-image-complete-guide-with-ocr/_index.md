@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Lär dig hur du räta upp en bild, känner igen text från en bild och bygger
   en bildförbehandlingspipeline för att ta bort brus från skanningen och konvertera
   den skannade bilden till text.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

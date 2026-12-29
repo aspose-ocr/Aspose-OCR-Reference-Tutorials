@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Szövegkivonás képből Aspose OCR és AI segítségével. Tanulja meg, hogyan
   töltsön be képet OCR-hez, javítsa az OCR pontosságát, korrigálja az OCR hibákat,
   és hatékonyan szabadítsa fel az AI erőforrásokat.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: تعلم كيفية تصحيح انحراف الصورة وتعزيز تباينها للحصول على نص عادي بسرعة.
   يتضمن كود بايثون خطوة بخطوة ونصائح لاستخراج النص.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

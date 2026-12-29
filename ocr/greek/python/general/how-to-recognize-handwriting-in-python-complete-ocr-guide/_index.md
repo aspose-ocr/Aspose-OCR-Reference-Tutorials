@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Μάθετε πώς να αναγνωρίζετε το χειρόγραφο με το Python OCR. Αυτό το παράδειγμα
   Python OCR σας καθοδηγεί στη διαδικασία εξαγωγής χειρόγραφου κειμένου και φόρτωσης
   εικόνας για OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

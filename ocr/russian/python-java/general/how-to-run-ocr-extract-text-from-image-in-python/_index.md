@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Как выполнять OCR на PNG‑файле и извлекать текст из изображения с пользовательским
   словарём для повышения точности OCR. Узнайте, как быстро загружать изображение для
   OCR.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

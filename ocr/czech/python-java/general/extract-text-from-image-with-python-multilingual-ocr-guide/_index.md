@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Extrahovat text z obrázku pomocí Aspose OCR v Pythonu. Naučte se, jak
   extrahovat text, převést obrázek na text a načíst obrázek pro OCR s vícejazyčnou
   podporou.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text

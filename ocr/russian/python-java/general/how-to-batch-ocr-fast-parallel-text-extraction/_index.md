@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Как эффективно выполнять пакетное OCR с помощью Python — изучите извлечение
   текста из изображений и PDF, конвертацию OCR с параллельной обработкой.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

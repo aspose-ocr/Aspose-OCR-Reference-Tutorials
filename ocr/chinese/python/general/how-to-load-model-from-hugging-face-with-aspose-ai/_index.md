@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: 学习如何使用 Aspose AI 从 Hugging Face 加载模型并设置 GPU 层以加速推理。完整的 Python 示例以及逐步说明。
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

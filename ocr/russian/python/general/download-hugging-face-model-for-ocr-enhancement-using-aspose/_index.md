@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Скачайте модель Hugging Face, чтобы повысить точность OCR. Узнайте о
   корректировщике правописания на основе ИИ и о том, как улучшить результаты OCR в
   Python.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai

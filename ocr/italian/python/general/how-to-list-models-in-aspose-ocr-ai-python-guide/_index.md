@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Come elencare i modelli in Aspose OCR AI usando Python – impara a ottenere
   il percorso del modello, verificare i modelli installati e recuperare un elenco
   di modelli in Python in pochi secondi.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Předzpracujte obrázek pro OCR pomocí Pythonu a zvyšte přesnost. Naučte
   se kompletní pipeline předzpracování obrázků, zlepšete výsledky OCR a extrahujte
   text z cyrilických obrázků.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

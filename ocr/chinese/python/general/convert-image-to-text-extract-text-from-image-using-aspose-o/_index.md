@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-02
 description: 快速将图像转换为文本——了解如何使用 Aspose OCR 在 Python 中从图像提取文本并识别 PNG 中的文本。一步一步的指南。
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

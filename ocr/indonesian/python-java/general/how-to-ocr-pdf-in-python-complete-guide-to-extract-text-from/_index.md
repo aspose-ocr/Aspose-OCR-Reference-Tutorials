@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Pelajari cara melakukan OCR pada file PDF di Python, mengekstrak teks
   dari PDF, dan mengonversi PDF ke teks menggunakan pendekatan berbasis aliran. Langkah
   sederhana untuk memproses PDF yang dipindai.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

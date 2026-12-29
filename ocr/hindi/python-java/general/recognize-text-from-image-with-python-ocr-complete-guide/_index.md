@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Python OCR इंजन का उपयोग करके छवि से टेक्स्ट पहचानें – रसीद से टेक्स्ट
   निकालना सीखें और मिनटों में OCR की सटीकता सुधारें।
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

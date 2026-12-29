@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Học cách đo thời gian suy luận trong Python, tải mô hình GGUF từ Hugging
   Face và tối ưu việc sử dụng GPU để đạt kết quả nhanh hơn.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Ekstrak teks dari gambar tulisan tangan menggunakan Python OCR. Pelajari
   cara mengubah foto tulisan tangan menjadi teks dengan cepat dan andal.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

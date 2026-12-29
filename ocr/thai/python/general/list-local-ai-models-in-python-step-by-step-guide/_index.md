@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: แสดงรายการโมเดล AI ที่อยู่ในเครื่องด้วย Python อย่างรวดเร็ว เรียนรู้วิธีตรวจสอบการเริ่มต้น,
   เรียกการดาวน์โหลดโมเดลอัตโนมัติ, และตรวจสอบไดเรกทอรีของโมเดลด้วยตัวอย่างโค้ดที่ชัดเจน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

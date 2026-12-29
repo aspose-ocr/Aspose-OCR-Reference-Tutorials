@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Dowiedz się, jak przeprowadzać OCR w Pythonie i łatwo wyodrębniać tekst
   z obrazu, odczytywać tekst ze skanu lub wyciągać tekst z faktury przy użyciu prostego
   OcrEngine.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

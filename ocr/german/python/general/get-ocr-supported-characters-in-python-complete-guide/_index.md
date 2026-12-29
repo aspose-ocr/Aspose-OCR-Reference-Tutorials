@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Erhalte OCR‑unterstützte Zeichen schnell mit der aocr‑Bibliothek. Erfahre,
   wie du OCR‑Zeichen auflistest, Sprachen festlegst und deine OCR‑Engine in Python
   debuggst.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

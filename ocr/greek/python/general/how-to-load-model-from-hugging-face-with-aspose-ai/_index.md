@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Μάθετε πώς να φορτώνετε μοντέλο από το Hugging Face με το Aspose AI και
   να ορίζετε επίπεδα GPU για ταχύτερη εκτέλεση. Πλήρες παράδειγμα Python με εξήγηση
   βήμα‑βήμα.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Extrahujte text z obrázků pomocí knihovny Python aocr – naučte se dávkové
   OCR, nastavte režim rozpoznávání na tištěný a přidejte AI postprocesor.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

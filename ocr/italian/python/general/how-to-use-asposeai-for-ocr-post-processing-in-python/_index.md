@@ -4,7 +4,7 @@ date: 2026-09-19
 description: Come utilizzare AsposeAI per elaborare i risultati OCR con download automatico
   del modello e un post‑processor personalizzato. Scopri ogni passaggio con il codice
   completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

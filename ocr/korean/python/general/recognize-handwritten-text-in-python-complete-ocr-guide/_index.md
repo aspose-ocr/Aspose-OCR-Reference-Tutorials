@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: Python에서 aocr을 사용해 손글씨 텍스트를 인식하기 – 손글씨 메모를 변환하고 이미지에서 OCR을 수행하는 단계별 가이드.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

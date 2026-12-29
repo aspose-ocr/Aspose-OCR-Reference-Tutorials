@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: OCR을 수행하고 이미지를 빠르게 텍스트로 변환하는 방법. 특수 문자를 인식하고, 이미지에서 텍스트를 추출하며, 전체 Python
   예제로 OCR을 위한 이미지를 로드하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: 使用 Python OCR 识别图像中的文本。了解如何加载图像进行 OCR、设置高精度模式，并运行 OCR 识别将图像转换为文本。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

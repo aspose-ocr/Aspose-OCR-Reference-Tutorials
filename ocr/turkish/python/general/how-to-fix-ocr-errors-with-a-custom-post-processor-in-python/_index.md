@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Python'da özel bir post‑işlemci kullanarak OCR hatalarını nasıl düzelteceğinizi
   öğrenin. Kayıt yapmayı, OCR metnini temizlemeyi, yapılandırılmış çıktıyı yönetmeyi
   ve model kaynaklarını serbest bırakmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

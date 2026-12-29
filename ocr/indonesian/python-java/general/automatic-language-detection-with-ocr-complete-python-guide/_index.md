@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Deteksi bahasa otomatis dalam OCR menjadi mudah. Pelajari cara memuat
   OCR gambar, mengaktifkan deteksi bahasa otomatis, dan mengenali teks gambar dalam
   beberapa langkah saja.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

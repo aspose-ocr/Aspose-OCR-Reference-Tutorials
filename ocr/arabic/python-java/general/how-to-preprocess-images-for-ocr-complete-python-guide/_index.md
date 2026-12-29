@@ -4,7 +4,7 @@ date: 2026-06-06
 description: كيفية معالجة الصور مسبقًا للتعرف الضوئي على الأحرف (OCR) باستخدام بايثون.
   تعلم كيفية تحويل الصورة إلى ثنائية باستخدام طريقة أوتسو، وكيفية تصحيح انحراف المستندات
   الممسوحة ضوئيًا، وتحسين دقة التعرف الضوئي على النص الألماني.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: OCR परिणामों को पोस्ट‑प्रोसेस कैसे करें और निर्देशांक के साथ टेक्स्ट
   निकालें। संरचित आउटपुट और AI सुधार का उपयोग करके चरण‑दर‑चरण समाधान सीखें।
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

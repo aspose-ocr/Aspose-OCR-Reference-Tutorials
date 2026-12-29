@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python OCR के साथ हस्तलेख को पहचानना सीखें। यह Python OCR उदाहरण आपको
   हस्तलेखित पाठ निकालने और OCR के लिए छवि लोड करने की प्रक्रिया से परिचित कराता है।
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

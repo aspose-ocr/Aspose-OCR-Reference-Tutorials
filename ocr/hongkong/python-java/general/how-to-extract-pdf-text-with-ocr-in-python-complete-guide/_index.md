@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 如何在 Python 中使用 OCR 提取 PDF – 步驟教學，涵蓋從 PDF 抽取文字、從圖像辨識文字，以及 OCR Python 範例。
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

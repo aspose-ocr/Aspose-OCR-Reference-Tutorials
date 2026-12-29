@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Python'da OCR nasıl kullanılır – OCR için görüntüyü nasıl yükleyeceğinizi,
   bölgede metni nasıl tanıyacağınızı ve bölge metnini hızlıca nasıl çıkaracağınızı
   öğrenin.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

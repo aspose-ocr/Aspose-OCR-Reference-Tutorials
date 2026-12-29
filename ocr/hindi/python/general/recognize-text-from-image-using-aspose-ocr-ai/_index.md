@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Aspose OCR के साथ छवि से टेक्स्ट पहचानें – सीखें कि OCR के लिए छवि कैसे
   लोड करें और Python में AI पोस्ट‑प्रोसेसिंग का उपयोग करके छवि पर OCR कैसे करें।
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

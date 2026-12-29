@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Lakukan OCR pada gambar dan ekstrak teks tulisan tangan dari foto. Pelajari
   cara mengonversi gambar tulisan tangan, mengekstrak teks dari JPG, dan mengenali
   teks dari foto.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

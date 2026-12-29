@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تحويل الصورة إلى نص باستخدام Aspose OCR وتنظيف نص OCR بطريقة بايثونية.
   تعلّم كيفية استخراج نص الصورة ومعالجته لاحقًا في سكريبت واحد.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Cara menggunakan AsposeAI untuk memproses hasil OCR dengan pengunduhan
   model otomatis dan post‑processor khusus. Pelajari setiap langkah dengan kode lengkap.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

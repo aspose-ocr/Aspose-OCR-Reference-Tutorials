@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Jednoduše vytvořte instanci AsposeAI v Pythonu. Naučte se, jak nastavit
   knihovnu Aspose AI s výchozími nastaveními a volitelným zpětným voláním pro logování.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

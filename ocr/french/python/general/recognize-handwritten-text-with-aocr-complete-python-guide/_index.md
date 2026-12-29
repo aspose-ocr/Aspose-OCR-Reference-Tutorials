@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Reconnaître rapidement le texte manuscrit à l'aide d'Aocr. Apprenez comment
   activer le module manuscrit, charger une image pour l'OCR et extraire le texte de
   l'image.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

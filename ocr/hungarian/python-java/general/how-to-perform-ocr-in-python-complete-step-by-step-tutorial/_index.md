@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tanulja meg, hogyan hajthat végre OCR-t Pythonban, és hogyan ismerhet
   fel szöveget képfájlokból. Ez az útmutató bemutatja, hogyan lehet szöveget kinyerni
   PNG-ből, és gyorsan képet szöveggé konvertálni.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

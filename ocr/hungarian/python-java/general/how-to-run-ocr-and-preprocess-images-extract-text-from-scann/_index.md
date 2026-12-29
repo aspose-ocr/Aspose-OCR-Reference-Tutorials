@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Hogyan hajtsunk végre OCR-t egy beolvasott űrlapon, tanuljuk meg a kép
   előfeldolgozását a zaj csökkentése érdekében, és gyorsan nyerjünk ki szöveget a
   képből.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

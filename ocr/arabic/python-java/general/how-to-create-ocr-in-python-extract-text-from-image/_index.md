@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: كيفية إنشاء OCR بسرعة وبشكل موثوق. تعلم استخراج النص من الصورة، تحميل
   الصورة للـ OCR، وتشغيل OCR على ملف PNG باستخدام قاموس مخصص.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

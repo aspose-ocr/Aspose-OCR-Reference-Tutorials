@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: วิธีใช้ OCR เพื่อดึงข้อความที่เขียนด้วยมือจากรูปภาพ เรียนรู้ขั้นตอนโดยละเอียดว่าต้องจดจำข้อความที่เขียนด้วยมืออย่างไร
   รัน OCR บนไฟล์รูปภาพ และกรองผลลัพธ์ที่มีความมั่นใจสูง
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

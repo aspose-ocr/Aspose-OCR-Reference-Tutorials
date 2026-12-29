@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Hugging Face から Aspose AI を使用してモデルをロードし、GPU レイヤーを設定して高速推論を実現する方法を学びましょう。ステップバイステップの解説付きフル
   Python 例。
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

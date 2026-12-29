@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 快速且可靠地建立 OCR。學習如何從圖像提取文字、載入圖像進行 OCR，並使用自訂詞典對 PNG 進行 OCR。
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

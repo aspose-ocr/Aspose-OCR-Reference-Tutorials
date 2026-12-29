@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Tải mô hình Hugging Face để nâng cao độ chính xác OCR. Tìm hiểu bộ xử
   lý hậu kỳ AI chỉnh chính tả và cách cải thiện kết quả OCR trong Python.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai

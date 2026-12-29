@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Πώς να εκτελέσετε OCR σε αρχείο PNG και να εξάγετε κείμενο από εικόνα
   με προσαρμοσμένο λεξικό για βελτιωμένη ακρίβεια OCR. Μάθετε πώς να φορτώνετε εικόνα
   για OCR γρήγορα.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Özel bir sözlük kullanarak OCR doğruluğunu artırmak için PNG dosyasında
   OCR çalıştırma ve görüntüden metin çıkarma. OCR için görüntüyü hızlıca yüklemeyi
   öğrenin.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

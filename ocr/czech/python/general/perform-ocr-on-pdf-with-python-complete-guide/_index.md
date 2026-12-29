@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Provádějte OCR na PDF pomocí Pythonu – naučte se, jak načíst PDF pro
   OCR, extrahovat text z PDF stránek a efektivně zobrazit rozpoznaný text.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

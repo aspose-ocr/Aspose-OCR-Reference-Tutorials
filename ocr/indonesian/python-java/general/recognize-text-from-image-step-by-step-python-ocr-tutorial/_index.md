@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Mengenali teks dari gambar dengan cepat dengan mempelajari cara memuat
   gambar untuk OCR dan mengekstrak data dari wilayah tertentu. Ikuti panduan praktis
   ini.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

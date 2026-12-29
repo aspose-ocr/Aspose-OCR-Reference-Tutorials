@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Wyodrębnij tabelę z obrazu za pomocą Pythona OCR. Dowiedz się, jak wyodrębnić
   tabelę, przekonwertować obraz na TSV i opanuj techniki OCR tabeli w Pythonie.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

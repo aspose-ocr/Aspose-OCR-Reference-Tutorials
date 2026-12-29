@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Python'da OCR kullanarak görüntüden dili nasıl tespit edeceğinizi ve
   metni nasıl çıkaracağınızı öğrenin. Otomatik dil tespiti ve metin çıkarımını kapsayan
   adım adım öğretici.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

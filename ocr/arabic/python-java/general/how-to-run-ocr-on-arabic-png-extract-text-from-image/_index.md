@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تعلم كيفية تشغيل OCR على صور PNG العربية واستخراج النص العربي بسرعة.
   يوضح هذا الدليل تحويل الصورة إلى نص باستخدام كود بايثون خطوة بخطوة.
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text

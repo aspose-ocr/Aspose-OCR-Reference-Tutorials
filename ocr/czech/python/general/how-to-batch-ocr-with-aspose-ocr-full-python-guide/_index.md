@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Jak dávkově provádět OCR obrázků pomocí Aspose OCR a AI pravopisné kontroly.
   Naučte se extrahovat text z obrázků, použít pravopisnou kontrolu, využít bezplatné
   AI zdroje a opravit chyby OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

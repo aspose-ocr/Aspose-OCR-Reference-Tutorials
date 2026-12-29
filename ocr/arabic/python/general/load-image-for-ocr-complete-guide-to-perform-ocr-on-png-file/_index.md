@@ -4,7 +4,7 @@ date: 2026-06-25
 description: حمّل صورة للتعرف الضوئي على الأحرف وقم بتنفيذ التعرف الضوئي على الأحرف
   على ملف PNG باستخدام دليل Python خطوة بخطوة مع aocr. تعلم تصحيح الأخطاء وتسجيل الأحداث
   وأفضل الممارسات.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

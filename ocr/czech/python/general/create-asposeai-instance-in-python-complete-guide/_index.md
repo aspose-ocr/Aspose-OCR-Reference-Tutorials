@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Rychle vytvořte instanci AsposeAI v Pythonu, zahrnující výchozí konfiguraci
   modelu a vlastní logovací callback pro lepší přehled.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

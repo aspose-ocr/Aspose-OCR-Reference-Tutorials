@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: hur man extraherar OCR från bilder med Python – ett Python‑OCR‑exempel
   som visar hur man laddar en bild för OCR och extraherar text från ett kvitto.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 如何快速執行 OCR 並將圖像轉換為文字。學習辨識特殊字符、從圖像提取文字，以及使用完整的 Python 範例載入圖像進行 OCR。
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

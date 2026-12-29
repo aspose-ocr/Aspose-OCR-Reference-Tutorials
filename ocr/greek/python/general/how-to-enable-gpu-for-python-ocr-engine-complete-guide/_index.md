@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Πώς να ενεργοποιήσετε την GPU σε μια μηχανή OCR Python με επιτάχυνση
   GPU. Μάθετε πώς να μετατρέπετε τη σάρωση σε κείμενο και να εξάγετε κείμενο από τη
   σάρωση αποδοτικά.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

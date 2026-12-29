@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: 如何快速、准确地执行 OCR。学习在文档上运行 OCR，从 TIFF 中提取文本，加载图像进行 OCR，并在 Python 中设置 OCR
   语言。
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

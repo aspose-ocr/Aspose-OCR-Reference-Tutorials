@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Ubah PDF menjadi teks menggunakan Python OCR. Pelajari cara mengekstrak
   teks dari PDF, melakukan pemrosesan OCR batch, dan memuat PDF untuk OCR dalam beberapa
   langkah mudah.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

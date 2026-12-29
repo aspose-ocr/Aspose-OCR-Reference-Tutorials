@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak spustit OCR na naskenovaném formuláři, naučit se, jak předzpracovat
   obrázek ke snížení šumu, a rychle extrahovat text z obrázku.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

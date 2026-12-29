@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Jak pomocí Pythonu provést OCR PDF, extrahovat text z PDF, převést text
   naskenovaného PDF a změnit jazyk OCR během několika řádků kódu.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

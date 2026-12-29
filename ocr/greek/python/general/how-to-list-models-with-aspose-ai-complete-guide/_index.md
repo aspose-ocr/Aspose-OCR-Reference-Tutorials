@@ -5,7 +5,7 @@ description: Πώς να εμφανίσετε τη λίστα μοντέλων �
   την αυτόματη λήψη και να κατεβάσετε μοντέλο Hugging Face σε Python. Ακολουθήστε
   αυτό το βήμα‑βήμα οδηγό για να ρυθμίσετε την προσωρινή μνήμη και να αρχίσετε να
   χρησιμοποιείτε το Aspose AI σήμερα.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

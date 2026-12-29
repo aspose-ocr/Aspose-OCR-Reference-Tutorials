@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Ενεργοποιήστε τα επίπεδα GPU για να επιταχύνετε το Aspose AI OCR. Μάθετε
   πώς να κατεβάσετε το μοντέλο από το HuggingFace, να ρυθμίσετε το μοντέλο LLM και
   να βελτιώσετε την ακρίβεια του OCR με μεταεπεξεργασία.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace

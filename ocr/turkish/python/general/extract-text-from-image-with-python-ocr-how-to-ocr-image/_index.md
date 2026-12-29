@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Python'ın aocr kütüphanesini kullanarak görüntüden metin çıkarın. Görüntüyü
   OCR ile nasıl işleyebileceğinizi, OCR için görüntüyü nasıl yükleyeceğinizi ve sadece
   birkaç satırda özel karakterleri nasıl tanıyacağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

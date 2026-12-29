@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Lär dig hur du loggar AI med Aspose OCR och en anpassad logger. Denna
   guide täcker ett exempel på en anpassad logger, hur du importerar Aspose OCR och
   ställer in en anpassad logger.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

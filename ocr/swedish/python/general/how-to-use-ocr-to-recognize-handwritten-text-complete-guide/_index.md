@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Hur man använder OCR för att känna igen handskriven text i bilder. Lär
   dig att extrahera handskriven text, konvertera handskriven bild och få rena resultat
   snabbt.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

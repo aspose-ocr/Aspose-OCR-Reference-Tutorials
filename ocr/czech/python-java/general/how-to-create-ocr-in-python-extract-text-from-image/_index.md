@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak rychle a spolehlivě vytvořit OCR. Naučte se extrahovat text z obrázku,
   načíst obrázek pro OCR a spustit OCR na PNG s vlastním slovníkem.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

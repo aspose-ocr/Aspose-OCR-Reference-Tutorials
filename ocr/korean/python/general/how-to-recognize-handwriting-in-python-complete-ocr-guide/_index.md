@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python OCR으로 손글씨를 인식하는 방법을 배워보세요. 이 Python OCR 예제는 손글씨 텍스트를 추출하고 OCR을
   위한 이미지를 로드하는 과정을 안내합니다.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

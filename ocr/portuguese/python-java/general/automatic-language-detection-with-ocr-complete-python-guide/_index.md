@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Detecção automática de idioma em OCR facilitada. Aprenda como carregar
   OCR de imagem, habilitar a detecção automática de idioma e reconhecer texto em imagem
   em apenas alguns passos.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

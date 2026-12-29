@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Cấu hình mô hình OCR Aspose và tìm hiểu cách bật tự động tải mô hình
   trong Python. Hướng dẫn từng bước với mã đầy đủ và các mẹo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

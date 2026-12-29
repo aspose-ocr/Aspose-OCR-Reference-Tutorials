@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: เรียนรู้วิธีการแก้ไขการเอียงของภาพและเพิ่มความคมชัดของภาพเพื่อให้ได้ข้อความธรรมดาอย่างรวดเร็ว
   รวมถึงโค้ด Python ทีละขั้นตอนและเคล็ดลับในการสกัดข้อความ
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 画像の傾きを補正し、画像からテキストを認識し、スキャンのノイズを除去してスキャン画像をテキストに変換する画像前処理パイプラインの構築方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

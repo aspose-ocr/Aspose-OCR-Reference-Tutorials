@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Povolte vrstvy GPU pro zrychlení Aspose AI OCR. Naučte se, jak stáhnout
   model z HuggingFace, nakonfigurovat model LLM a zlepšit přesnost OCR pomocí post‑zpracování.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace

@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Aspose OCR और AI स्पेल‑चेक का उपयोग करके इमेजेज़ को बैच में OCR करने
   का तरीका। इमेजेज़ से टेक्स्ट निकालना, स्पेल चेक लागू करना, मुफ्त AI संसाधनों का
   उपयोग करना और OCR त्रुटियों को सुधारना सीखें।
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

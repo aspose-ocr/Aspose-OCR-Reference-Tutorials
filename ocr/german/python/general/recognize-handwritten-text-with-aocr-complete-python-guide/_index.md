@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Erkennen Sie handschriftlichen Text schnell mit Aocr. Erfahren Sie, wie
   Sie das Handschrift‑Add‑on aktivieren, ein Bild für die OCR laden und Text aus dem
   Bild extrahieren.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

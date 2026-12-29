@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Hogyan futtassunk OCR-t egy PNG fájlon, és nyerjünk ki szöveget a képből
   egy egyéni szótárral a jobb OCR pontosság érdekében. Tanulja meg, hogyan töltsön
   be képet gyorsan az OCR-hez.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Aspose OCR Cloud ile Python’da metin çıkarma işlemini gösteren Python
   OCR öğreticisi. OCR için görüntüyü nasıl yükleyeceğinizi ve görüntüyü dakikalar
   içinde düz metne dönüştüreceğinizi öğrenin.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python

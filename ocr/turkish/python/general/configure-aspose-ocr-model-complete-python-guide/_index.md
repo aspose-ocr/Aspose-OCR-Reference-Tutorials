@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Aspose OCR modelini yapılandırın ve Python’da model otomatik indirmeyi
   nasıl etkinleştireceğinizi öğrenin. Tam kod ve ipuçlarıyla adım adım öğretici.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

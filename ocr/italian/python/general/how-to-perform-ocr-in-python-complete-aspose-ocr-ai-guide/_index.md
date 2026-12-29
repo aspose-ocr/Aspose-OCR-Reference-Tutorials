@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Scopri come eseguire l'OCR in Python e individua il modo migliore per
   caricare l'immagine per l'OCR, quindi aumenta la precisione con il post‑processing
   AI di Aspose.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR

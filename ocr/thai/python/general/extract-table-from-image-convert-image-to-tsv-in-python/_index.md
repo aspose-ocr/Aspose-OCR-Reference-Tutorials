@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: ดึงตารางจากภาพด้วย Python OCR. เรียนรู้วิธีดึงตาราง, แปลงภาพเป็น TSV,
   และเชี่ยวชาญเทคนิค OCR ตารางภาพด้วย Python.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

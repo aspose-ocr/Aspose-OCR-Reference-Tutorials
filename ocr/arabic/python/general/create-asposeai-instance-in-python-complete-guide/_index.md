@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: إنشاء كائن AsposeAI في بايثون بسرعة، مع تغطية تكوين النموذج الافتراضي
   واستدعاء رد اتصال تسجيل مخصص للحصول على رؤى أفضل.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python में इमेज को OCR कैसे करें और इमेज से टेक्स्ट निकालें। Aspose OCR
   Cloud का उपयोग करके एक Python OCR उदाहरण के साथ नोट को टेक्स्ट में बदलना सीखें।
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

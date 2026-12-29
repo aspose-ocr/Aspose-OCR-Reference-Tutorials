@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: เรียนรู้วิธีการปล่อยทรัพยากร OCR และวิธีการแสดงรายการโมเดล AI บนดิสก์ด้วย
   Aspose OCR AI ใน Python คู่มือที่รวดเร็วและครบถ้วนสำหรับนักพัฒนา
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

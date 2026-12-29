@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: スキャンしたPDFにOCRを使用し、テキストを抽出し、PDFにOCRを実行し、数ステップで検索可能なファイルに変換する方法。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

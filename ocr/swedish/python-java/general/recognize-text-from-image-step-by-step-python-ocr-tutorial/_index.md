@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Känn igen text från en bild snabbt genom att lära dig hur du laddar bilden
   för OCR och extraherar data från ett specifikt område. Följ den här praktiska guiden.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

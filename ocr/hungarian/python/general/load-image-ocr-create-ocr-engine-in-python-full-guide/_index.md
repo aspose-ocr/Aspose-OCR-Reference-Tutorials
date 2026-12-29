@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Gyorsan végezz OCR-t képeken Python segítségével. Tanulj meg OCR-motort
   létrehozni, hibákat kezelni, és szöveget kinyerni egy lépésről‑lépésre útmutatóban.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

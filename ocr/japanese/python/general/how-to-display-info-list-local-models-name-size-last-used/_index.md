@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: AsposeAI の情報を表示する方法を学び、ローカルモデルを一覧にして、モデル名・サイズ・最終使用日時を明確な Python の例で示す。
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

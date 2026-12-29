@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Cách sửa lỗi OCR bằng Aspose OCR AI trong Python – mô hình int8 nhanh
   và sửa lỗi Qwen2.5 chính xác được giải thích cho các nhà phát triển.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing

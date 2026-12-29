@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Végezz OCR-t PDF-en Python segítségével—tanuld meg, hogyan tölts be PDF-et
   OCR-hez, hogyan nyerd ki a szöveget a PDF oldalakból, és hogyan tekintsd meg hatékonyan
   a felismert szöveget.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

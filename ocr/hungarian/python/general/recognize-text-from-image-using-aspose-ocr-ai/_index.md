@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: szöveg felismerése képről az Aspose OCR-rel – tanulja meg, hogyan töltsön
   be képet OCR-hez, és hogyan hajtson végre OCR-t a képen AI utófeldolgozással Pythonban.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

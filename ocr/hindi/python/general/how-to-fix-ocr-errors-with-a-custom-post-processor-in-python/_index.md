@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Python में एक कस्टम पोस्ट‑प्रोसेसर का उपयोग करके OCR त्रुटियों को कैसे
   ठीक करें। पंजीकरण करना, OCR टेक्स्ट को साफ़ करना, संरचित आउटपुट को संभालना और मॉडल
   संसाधनों को रिलीज़ करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

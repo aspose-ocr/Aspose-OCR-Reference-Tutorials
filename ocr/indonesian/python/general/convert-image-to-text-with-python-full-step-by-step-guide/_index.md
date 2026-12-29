@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Ubah gambar menjadi teks menggunakan Aspose OCR dan bersihkan teks OCR
   secara Python‑wise. Pelajari cara mengekstrak teks gambar dan memprosesnya lebih
   lanjut dalam satu skrip.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

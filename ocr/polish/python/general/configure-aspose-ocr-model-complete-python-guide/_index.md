@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Skonfiguruj model Aspose OCR i dowiedz się, jak włączyć automatyczne
   pobieranie modelu w Pythonie. Samouczek krok po kroku z pełnym kodem i wskazówkami.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

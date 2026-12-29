@@ -4,7 +4,7 @@ date: 2026-06-22
 description: التعرف على النص من ملفات PNG باستخدام Aspose OCR في بايثون – تعلم كيفية
   تحميل الصورة للتعرف الضوئي على الأحرف، تحويل الصورة إلى نص وقراءة النص من الصورة
   بسرعة.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text

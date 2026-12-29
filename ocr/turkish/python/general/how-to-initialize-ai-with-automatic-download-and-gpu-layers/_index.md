@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: AsposeAI kullanarak Python'da AI'yı hızlı bir şekilde başlatma, otomatik
   indirmeyi etkinleştirme, model yolunu ayarlama ve GPU katmanlarını yapılandırma.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

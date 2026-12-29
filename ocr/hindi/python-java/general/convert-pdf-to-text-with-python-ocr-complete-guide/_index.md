@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python OCR का उपयोग करके PDF को टेक्स्ट में बदलें। सीखें कि PDF से टेक्स्ट
   कैसे निकालें, बैच OCR प्रोसेसिंग कैसे करें, और कुछ आसान चरणों में OCR के लिए PDF
   लोड करें।
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

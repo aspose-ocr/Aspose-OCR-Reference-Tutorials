@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python में aocr का उपयोग करके हस्तलिखित पाठ को पहचानें – हस्तलिखित नोट्स
   को बदलने और छवि पर OCR करने के लिए चरण-दर-चरण मार्गदर्शिका।
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

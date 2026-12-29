@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 使用 Python OCR 从图像中提取表格并将图像转换为电子表格。学习如何加载图像进行 OCR、读取表格并提取表格数据。
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

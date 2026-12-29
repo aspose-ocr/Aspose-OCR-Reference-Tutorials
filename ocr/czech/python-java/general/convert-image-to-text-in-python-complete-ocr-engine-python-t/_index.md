@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Převod obrázku na text pomocí Python OCR – krok za krokem příklad python
   OCR, který ukazuje, jak extrahovat text z obrázku a rozpoznat text z jpg.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

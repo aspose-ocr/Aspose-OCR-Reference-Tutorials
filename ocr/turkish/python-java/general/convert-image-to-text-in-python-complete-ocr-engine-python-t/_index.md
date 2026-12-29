@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR ile görüntüyü metne dönüştür – görüntüden metin çıkarmayı
   ve jpg'den metin tanımayı gösteren adım adım bir Python OCR örneği.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

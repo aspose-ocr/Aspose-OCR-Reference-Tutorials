@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Python을 사용하여 Aspose OCR AI에서 모델을 나열하는 방법 – 모델 경로를 얻고, 설치된 모델을 확인하며, 몇
   초 만에 Python으로 모델 목록을 가져오는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

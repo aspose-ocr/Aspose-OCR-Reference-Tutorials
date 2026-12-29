@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Trích xuất văn bản từ hình ảnh viết tay bằng Python OCR. Tìm hiểu cách
   chuyển đổi ảnh viết tay thành văn bản một cách nhanh chóng và đáng tin cậy.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

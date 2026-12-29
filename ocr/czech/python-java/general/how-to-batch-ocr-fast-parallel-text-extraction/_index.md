@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Jak efektivně provádět dávkové OCR pomocí Pythonu – naučte se extrahovat
   text z obrázků a PDF pomocí OCR konverze s paralelním zpracováním.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

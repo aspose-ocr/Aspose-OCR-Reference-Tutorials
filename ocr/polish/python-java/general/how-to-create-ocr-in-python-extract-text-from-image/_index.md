@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak szybko i niezawodnie stworzyć OCR. Dowiedz się, jak wyodrębnić tekst
   z obrazu, załadować obraz do OCR i uruchomić OCR na pliku PNG z własnym słownikiem.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

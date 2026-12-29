@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Jak opravit chyby OCR pomocí vlastního post‑procesoru v Pythonu. Naučte
   se registrovat, čistit OCR text, pracovat se strukturovaným výstupem a uvolňovat
   zdroje modelu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Cara melakukan OCR dengan cepat dan akurat. Pelajari cara menjalankan
   OCR pada dokumen, mengekstrak teks dari TIFF, memuat gambar untuk OCR, dan mengatur
   bahasa OCR di Python.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

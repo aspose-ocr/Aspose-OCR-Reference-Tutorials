@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Cách khởi tạo AI nhanh chóng, bật tải xuống tự động, đặt đường dẫn mô
   hình và cấu hình các lớp GPU trong Python bằng AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

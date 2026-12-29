@@ -4,7 +4,7 @@ date: 2026-04-26
 description: πώς να εξάγετε OCR από εικόνες χρησιμοποιώντας Python – ένα παράδειγμα
   OCR σε Python που δείχνει πώς να φορτώσετε εικόνα για OCR και να εξάγετε κείμενο
   από απόδειξη.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

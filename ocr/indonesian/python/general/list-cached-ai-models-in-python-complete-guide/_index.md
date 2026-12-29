@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Pelajari cara menampilkan daftar model AI yang di‑cache menggunakan AI
   SDK di Python. Termasuk langkah‑langkah untuk mengambil direktori cache model dan
   mengelola model AI lokal secara efisien.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

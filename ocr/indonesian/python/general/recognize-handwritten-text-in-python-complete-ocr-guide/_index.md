@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: mengenali teks tulisan tangan di Python menggunakan aocr – panduan langkah
   demi langkah untuk mengonversi catatan tulisan tangan dan melakukan OCR pada gambar.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

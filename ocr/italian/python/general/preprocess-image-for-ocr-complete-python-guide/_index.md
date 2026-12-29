@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Preprocessa l'immagine per OCR con rotazione automatica, binarizzazione
   e riduzione del rumore in Python. Ottieni un output JSON strutturato usando un motore
   OCR.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

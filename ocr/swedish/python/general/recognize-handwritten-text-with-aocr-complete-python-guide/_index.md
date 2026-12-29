@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Känn igen handskriven text snabbt med Aocr. Lär dig hur du aktiverar
   handskrifts‑tillägget, laddar en bild för OCR och extraherar text från bilden.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

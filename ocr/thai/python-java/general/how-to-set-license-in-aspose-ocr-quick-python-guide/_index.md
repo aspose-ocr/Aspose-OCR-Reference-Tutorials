@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: เรียนรู้วิธีตั้งค่าไลเซนส์ใน Aspose OCR และวิธีตรวจสอบไลเซนส์ด้วยสคริปต์
   Python ที่กระชับ ทำตามคำแนะนำทีละขั้นตอนเพื่อการเปิดใช้งานที่ไม่มีปัญหา
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

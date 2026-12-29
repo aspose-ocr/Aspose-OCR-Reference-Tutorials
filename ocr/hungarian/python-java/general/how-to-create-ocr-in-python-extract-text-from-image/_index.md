@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Hogyan készítsünk OCR-t gyorsan és megbízhatóan. Tanulja meg, hogyan
   lehet szöveget kinyerni képből, betölteni a képet OCR-hez, és futtatni az OCR-t
   PNG-n egy egyéni szótárral.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Guía de conjunto de caracteres OCR: aprende cómo usar el motor OCR para
   enumerar los caracteres compatibles con los scripts latino y cirílico con ejemplos
   completos en Python.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

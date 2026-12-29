@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Szybko wypisz lokalne modele AI w Pythonie. Dowiedz się, jak zweryfikować
   inicjalizację, uruchomić automatyczne pobieranie modelu i sprawdzić katalog modelu,
   korzystając z przejrzystych przykładów kodu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

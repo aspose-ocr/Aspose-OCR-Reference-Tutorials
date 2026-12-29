@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: Pythonで画像から言語を検出し、OCRを使ってテキストを抽出する方法を学びましょう。自動言語検出とテキスト抽出をカバーしたステップバイステップのチュートリアルです。
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

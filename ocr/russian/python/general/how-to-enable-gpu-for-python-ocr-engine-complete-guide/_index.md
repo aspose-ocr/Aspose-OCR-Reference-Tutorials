@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Как включить GPU в Python‑движке OCR с ускорением на GPU. Узнайте, как
   эффективно преобразовать скан в текст и извлечь текст из сканированного документа.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

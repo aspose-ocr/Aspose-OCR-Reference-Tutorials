@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Xác định vùng quan tâm trong OCR để trích xuất văn bản tiếng Tây Ban
   Nha từ thẻ căn cước. Tìm hiểu cách tải ảnh cho OCR và chỉ định ROI một cách hiệu
   quả.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

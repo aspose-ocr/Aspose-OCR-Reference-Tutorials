@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 学习如何在 Python 中进行 OCR，发现加载图像进行 OCR 的最佳方式，然后通过 Aspose AI 后处理提升准确率。
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR

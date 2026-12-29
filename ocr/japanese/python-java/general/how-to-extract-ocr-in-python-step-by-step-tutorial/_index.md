@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: Pythonで画像からOCRを抽出する方法 – OCR用に画像を読み込み、レシートからテキストを抽出するPython OCRの例
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

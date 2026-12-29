@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: OCR को जल्दी और भरोसेमंद तरीके से कैसे बनाएं। छवि से टेक्स्ट निकालना,
   OCR के लिए छवि लोड करना, और कस्टम शब्दकोश के साथ PNG पर OCR चलाना सीखें।
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

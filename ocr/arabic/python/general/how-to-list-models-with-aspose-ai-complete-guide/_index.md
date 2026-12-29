@@ -4,7 +4,7 @@ date: 2026-07-05
 description: كيفية سرد النماذج باستخدام Aspose AI، تمكين التحميل التلقائي، وتنزيل
   نموذج Hugging Face في بايثون. اتبع هذا الدليل خطوة بخطوة لإعداد التخزين المؤقت وابدأ
   في استخدام Aspose AI اليوم.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

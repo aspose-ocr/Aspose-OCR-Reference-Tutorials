@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python का उपयोग करके बैच OCR को कुशलतापूर्वक कैसे करें—छवियों और PDF
   से टेक्स्ट निकालना और समानांतर प्रोसेसिंग के साथ OCR रूपांतरण सीखें।
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

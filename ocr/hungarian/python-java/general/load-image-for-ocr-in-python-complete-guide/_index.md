@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Tanulja meg, hogyan töltsön be képet OCR-hez Pythonban, és hogyan nyerjen
   ki szöveget a képből python stílusban. Ez a lépésről‑lépésre útmutató bemutatja,
   hogyan használja hatékonyan az OCR könyvtárat.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

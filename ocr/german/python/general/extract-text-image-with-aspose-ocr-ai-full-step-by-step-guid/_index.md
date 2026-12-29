@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Extrahiere Text aus Bildern mit Aspose OCR und KI. Lerne, Bild‑OCR zu
   laden, die OCR‑Genauigkeit zu verbessern, OCR‑Fehler zu korrigieren und KI‑Ressourcen
   effizient freizugeben.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

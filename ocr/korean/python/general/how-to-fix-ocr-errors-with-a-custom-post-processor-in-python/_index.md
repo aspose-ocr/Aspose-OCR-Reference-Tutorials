@@ -3,7 +3,7 @@ category: general
 date: 2026-12-03
 description: Python에서 사용자 정의 후처리기를 사용하여 OCR 오류를 수정하는 방법. 등록, OCR 텍스트 정리, 구조화된 출력 처리
   및 모델 리소스 해제 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

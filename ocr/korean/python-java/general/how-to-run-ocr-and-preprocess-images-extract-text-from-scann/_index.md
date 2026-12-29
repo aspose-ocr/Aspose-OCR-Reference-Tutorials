@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 스캔한 양식에서 OCR을 실행하는 방법, 노이즈를 줄이기 위해 이미지를 전처리하는 방법을 배우고, 이미지를 빠르게 텍스트로
   추출하는 방법.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

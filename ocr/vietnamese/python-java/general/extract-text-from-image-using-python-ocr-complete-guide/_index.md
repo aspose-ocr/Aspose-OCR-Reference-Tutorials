@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Trích xuất văn bản từ hình ảnh bằng Python OCR trong vài phút. Khám phá
   OCR hình ảnh đa ngôn ngữ, tự động phát hiện ngôn ngữ OCR và cách trích xuất văn
   bản OCR một cách chính xác.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

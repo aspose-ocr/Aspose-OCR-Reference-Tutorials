@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Thực hiện OCR trên hình ảnh bằng Aspose OCR và mô hình Hugging Face.
   Tìm hiểu cách tải mô hình Hugging Face, trích xuất văn bản từ hoá đơn và giải phóng
   tài nguyên GPU.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

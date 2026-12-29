@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Nettoyez le texte généré par l'IA instantanément avec la correction orthographique
   intégrée. Apprenez comment activer la correction orthographique, appliquer le post‑processeur
   et corriger automatiquement le texte IA en quelques minutes.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

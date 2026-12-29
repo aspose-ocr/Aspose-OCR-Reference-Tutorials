@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Python OCR kullanarak görüntüden tabloları çıkarın ve görüntüyü elektronik
   tabloya dönüştürün. OCR için görüntüyü nasıl yükleyeceğinizi, tabloları nasıl okuyacağınızı
   ve tablo verilerini nasıl çıkaracağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

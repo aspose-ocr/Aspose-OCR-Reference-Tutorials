@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR を使用して PDF をテキストに変換します。PDF からテキストを抽出する方法、バッチ OCR 処理の実行方法、OCR
   用に PDF を読み込む方法を、簡単な手順で学びましょう。
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

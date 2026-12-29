@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Hoe OCR snel en betrouwbaar te maken. Leer tekst uit een afbeelding te
   extraheren, een afbeelding te laden voor OCR, en OCR uit te voeren op een PNG met
   een aangepast woordenboek.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

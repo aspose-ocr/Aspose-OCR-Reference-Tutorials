@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Kézírás felismerése Pythonban az aocr használatával – lépésről‑lépésre
   útmutató a kézírásos jegyzetek konvertálásához és OCR végrehajtásához a képen.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

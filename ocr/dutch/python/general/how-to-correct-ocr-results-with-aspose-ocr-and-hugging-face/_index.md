@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Hoe OCR-uitvoer te corrigeren en OCR op een afbeelding uit te voeren
   met Aspose OCR, en vervolgens een Hugging Face‑model te gebruiken om fouten te herstellen.
   Leer hoe je tekst herkent en een afbeelding laadt voor OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

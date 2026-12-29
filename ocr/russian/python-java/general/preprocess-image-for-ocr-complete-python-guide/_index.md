@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Предобрабатывайте изображение для OCR с помощью Python, чтобы повысить
   точность. Изучите полный конвейер предобработки изображений, улучшите результаты
   OCR и извлеките текст с кириллических изображений.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

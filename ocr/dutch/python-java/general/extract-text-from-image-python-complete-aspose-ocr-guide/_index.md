@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Tekst extraheren uit afbeelding met Python en Aspose OCR. Leer een stapsgewijze
   Python OCR‑tutorial met gemengde Latijn‑Cyrillische ondersteuning.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python

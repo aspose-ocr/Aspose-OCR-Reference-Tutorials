@@ -4,7 +4,7 @@ date: 2026-06-28
 description: معالجة مسبقة للصورة لتقنية التعرف الضوئي على الأحرف مع التدوير التلقائي،
   التحويل إلى ثنائي وإزالة الضوضاء باستخدام بايثون. الحصول على مخرجات JSON منظمة باستخدام
   محرك التعرف الضوئي على الأحرف.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

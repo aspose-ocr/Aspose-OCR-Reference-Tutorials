@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Hur man kör OCR på ett inskannat formulär, lär dig hur du förbehandlar
   bilden för att minska brus och extraherar text från bilden snabbt.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

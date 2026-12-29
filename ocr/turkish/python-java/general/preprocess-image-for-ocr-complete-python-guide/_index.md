@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Python ile OCR için görüntüyü ön işleme tabi tutarak doğruluğu artırın.
   Tam bir görüntü ön işleme hattını öğrenin, OCR sonuçlarını iyileştirin ve Kiril
   alfabesindeki görüntülerden metin çıkarın.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

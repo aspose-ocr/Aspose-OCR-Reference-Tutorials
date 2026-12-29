@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: Aspose OCR Cloud を使用して、画像で OCR を実行し、Hugging Face モデルを自動的にダウンロードし、OCR
   テキストをクリーンアップし、Python で LLM モデルを設定する方法を学びます。
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - download hugging face model

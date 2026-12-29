@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Python OCR motoru kullanarak görüntüden metin tanıyın – fişten metin
   nasıl çıkarılır ve OCR doğruluğu dakikalar içinde nasıl artırılır öğrenin.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

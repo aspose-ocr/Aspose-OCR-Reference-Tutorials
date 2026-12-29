@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: 在 OCR 中輕鬆實現自動語言偵測。了解如何載入影像 OCR、啟用自動語言偵測，並在幾個步驟內辨識文字影像。
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

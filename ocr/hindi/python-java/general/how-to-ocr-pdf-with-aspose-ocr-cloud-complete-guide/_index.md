@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Aspose OCR Cloud का उपयोग करके PDF को OCR कैसे करें। PDF से टेक्स्ट निकालना,
   PDF पेज को PNG में बदलना, और Python में PDF पेज इमेज को सहेजना सीखें।
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

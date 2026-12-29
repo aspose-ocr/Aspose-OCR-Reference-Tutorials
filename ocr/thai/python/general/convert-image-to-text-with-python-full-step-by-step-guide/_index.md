@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: แปลงภาพเป็นข้อความด้วย Aspose OCR และทำความสะอาดข้อความ OCR ด้วย Python
   เรียนรู้วิธีดึงข้อความจากภาพและประมวลผลต่อในสคริปต์เดียว.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 了解如何在 Aspose OCR 中設定授權以及如何使用簡潔的 Python 程式驗證授權。遵循一步一步的說明，輕鬆完成啟用。
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

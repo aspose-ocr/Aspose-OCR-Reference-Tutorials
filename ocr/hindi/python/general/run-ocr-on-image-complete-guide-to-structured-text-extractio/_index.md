@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: छवि पर OCR चलाना और संरचित OCR मान्यता का उपयोग करके निर्देशांक के साथ
   पाठ निकालना सीखें। चरण‑दर‑चरण Python कोड शामिल है।
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

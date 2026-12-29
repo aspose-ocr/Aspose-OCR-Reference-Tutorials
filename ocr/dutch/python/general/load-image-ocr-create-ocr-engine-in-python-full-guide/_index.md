@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Laad afbeelding OCR snel met Python. Leer hoe je een OCR‑engine maakt,
   fouten afhandelt en tekst extraheert in een stapsgewijze tutorial.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

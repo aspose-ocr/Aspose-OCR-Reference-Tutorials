@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: كيفية تمكين وحدة معالجة الرسومات (GPU) في محرك OCR بلغة بايثون مع تسريع
   GPU. تعلم تحويل المسح الضوئي إلى نص واستخراج النص من المسح الضوئي بكفاءة.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

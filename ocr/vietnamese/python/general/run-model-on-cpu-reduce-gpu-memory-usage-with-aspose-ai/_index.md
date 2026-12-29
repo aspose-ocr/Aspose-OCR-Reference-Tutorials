@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Chạy mô hình trên CPU và học cách giảm việc sử dụng bộ nhớ GPU bằng cách
   cấu hình các lớp GPU trong Aspose AI. Hướng dẫn từng bước kèm đoạn mã.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

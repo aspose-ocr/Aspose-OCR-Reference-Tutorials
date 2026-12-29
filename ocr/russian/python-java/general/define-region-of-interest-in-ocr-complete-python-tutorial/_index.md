@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Определите область интереса в OCR для извлечения испанского текста из
   удостоверений личности. Узнайте, как загрузить изображение для OCR и эффективно
   указать ROI.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

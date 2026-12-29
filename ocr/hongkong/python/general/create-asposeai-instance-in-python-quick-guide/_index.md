@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: 輕鬆在 Python 中建立 AsposeAI 實例。了解如何使用預設設定以及可選的日誌回呼來設定 Aspose AI 函式庫。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

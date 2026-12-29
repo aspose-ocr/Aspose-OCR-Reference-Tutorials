@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何對掃描表格執行 OCR，學習如何預處理圖像以減少雜訊，並快速從圖像中提取文字。
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

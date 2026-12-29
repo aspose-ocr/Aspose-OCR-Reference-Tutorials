@@ -4,7 +4,7 @@ date: 2026-06-25
 description: تعلم كيفية إجراء التعرف الضوئي على الأحرف (OCR) باستخدام بايثون واكتشف
   أفضل طريقة لتحميل الصورة للتعرف الضوئي على الأحرف، ثم عزّز الدقة باستخدام المعالجة
   اللاحقة للذكاء الاصطناعي من Aspose.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR

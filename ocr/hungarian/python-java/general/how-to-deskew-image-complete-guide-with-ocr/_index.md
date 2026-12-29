@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tanulja meg, hogyan korrigálja a kép dőlését, hogyan ismerje fel a szöveget
   a képről, és hogyan építsen fel egy képelőfeldolgozó csővezetéket a szkennelés zajának
   eltávolítására, valamint a szkennelt kép szöveggé alakítására.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

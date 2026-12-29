@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Esegui OCR sull'immagine ed estrai il testo scritto a mano da una foto.
   Scopri come convertire un'immagine scritta a mano, estrarre il testo da un JPG e
   riconoscere il testo da una foto.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

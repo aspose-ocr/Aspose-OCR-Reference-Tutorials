@@ -4,7 +4,7 @@ date: 2026-01-07
 description: كيفية تصحيح مخرجات OCR وتشغيل OCR على صورة باستخدام Aspose OCR، ثم استخدام
   نموذج Hugging Face لإصلاح الأخطاء. تعلم كيفية التعرف على النص وتحميل الصورة للـ
   OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

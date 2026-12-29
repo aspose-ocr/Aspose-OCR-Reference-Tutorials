@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'OCR-teckenuppsättningsguide: lär dig hur du använder OCR-motorn för
   att lista stödda tecken för latin- och kyrilliska skript med fullständiga Python‑exempel.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

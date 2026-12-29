@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Узнайте, как измерять время вывода в Python, загрузить модель GGUF с
   Hugging Face и оптимизировать использование GPU для более быстрых результатов.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model

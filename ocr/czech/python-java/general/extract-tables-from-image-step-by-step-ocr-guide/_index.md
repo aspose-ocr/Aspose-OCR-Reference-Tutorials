@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Extrahujte tabulky z obrázku a převádějte obrázek na tabulku pomocí Python
   OCR. Naučte se, jak načíst obrázek pro OCR, číst tabulky a extrahovat data tabulky.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

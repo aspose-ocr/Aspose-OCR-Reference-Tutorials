@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Elabora appunti scritti a mano in Python usando Aspose OCR – scopri come
   estrarre rapidamente il testo da immagini jpg.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

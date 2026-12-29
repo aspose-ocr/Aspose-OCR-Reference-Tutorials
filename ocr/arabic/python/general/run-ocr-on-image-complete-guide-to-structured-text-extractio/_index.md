@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: تعلم كيفية تشغيل OCR على الصورة واستخراج النص مع الإحداثيات باستخدام
   التعرف المهيكل على OCR. يتضمن كود بايثون خطوة بخطوة.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

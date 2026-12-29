@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Python OCR oktató, amely bemutatja, hogyan lehet szöveget kinyerni képből
   Python segítségével az Aspose OCR Cloud használatával. Tanulja meg, hogyan töltsön
   be képet OCR-hez, és hogyan konvertálja a képet egyszerű szöveggé percek alatt.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python

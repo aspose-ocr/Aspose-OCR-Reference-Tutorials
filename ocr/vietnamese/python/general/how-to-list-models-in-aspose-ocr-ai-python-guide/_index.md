@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Cách liệt kê các mô hình trong Aspose OCR AI bằng Python – học cách lấy
   đường dẫn mô hình, kiểm tra các mô hình đã cài đặt và truy xuất danh sách mô hình
   Python trong vài giây.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

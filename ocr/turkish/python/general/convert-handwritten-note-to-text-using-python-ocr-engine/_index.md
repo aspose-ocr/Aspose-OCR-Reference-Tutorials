@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Python ile el yazısı notları hızlıca metne dönüştürün. OCR kullanarak
   görüntüden metin çıkarmayı öğrenin ve birkaç adımda el yazısı tanıma özelliğini
   etkinleştirin.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

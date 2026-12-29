@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python OCR kullanarak görüntülerden metin çıkarın. Otomatik dil algılama,
   paralel işleme ve toplu tanıma konularını kısa bir öğreticide öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: распознавать рукописный текст с помощью OCR‑движка Python. Узнайте, как
   извлекать текст из изображения, включать режим рукописного ввода и быстро читать
   рукописные заметки.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

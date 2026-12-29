@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Cómo realizar OCR de forma rápida y precisa. Aprende a ejecutar OCR en
   un documento, extraer texto de un TIFF, cargar una imagen para OCR y establecer
   el idioma de OCR en Python.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

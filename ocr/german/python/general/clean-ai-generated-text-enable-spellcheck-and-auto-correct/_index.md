@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Reinige KI‑generierten Text sofort mit integrierter Rechtschreibprüfung.
   Erfahre, wie du die Rechtschreibprüfung aktivierst, einen Nachbearbeitungsprozessor
   anwendest und KI‑Text in Minuten automatisch korrigierst.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

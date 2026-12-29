@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Förbehandla bild för OCR med Python för att öka noggrannheten. Lär dig
   en komplett bildförbehandlingspipeline, förbättra OCR-resultat och extrahera text
   från kyrilliska bilder.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

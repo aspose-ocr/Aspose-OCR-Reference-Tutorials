@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Extrahera text från bild med Aspose OCR och AI. Lär dig att ladda bild‑OCR,
   förbättra OCR‑noggrannheten, korrigera OCR‑fel och frigöra AI‑resurser effektivt.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

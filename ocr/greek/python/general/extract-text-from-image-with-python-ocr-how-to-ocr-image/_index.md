@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Εξάγετε κείμενο από εικόνα χρησιμοποιώντας τη βιβλιοθήκη aocr της Python.
   Μάθετε πώς να κάνετε OCR εικόνας, να φορτώνετε εικόνα για OCR και να αναγνωρίζετε
   ειδικούς χαρακτήρες σε λίγες μόνο γραμμές.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

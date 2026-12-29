@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Enumera rápidamente los modelos de IA locales en Python. Aprende cómo
   verificar la inicialización, activar la descarga automática del modelo y comprobar
   el directorio del modelo con ejemplos de código claros.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

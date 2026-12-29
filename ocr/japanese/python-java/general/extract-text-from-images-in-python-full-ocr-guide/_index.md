@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: Python OCR を使用して画像からテキストを抽出します。自動言語検出、並列処理、バッチ認識を簡潔なチュートリアルで学びましょう。
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

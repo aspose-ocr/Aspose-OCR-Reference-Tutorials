@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Unduh model OCR dengan cepat menggunakan Aspose OCR Python. Pelajari
   cara mengatur direktori model, mengonfigurasi jalur model, dan cara mengunduh model
   dalam beberapa baris.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model

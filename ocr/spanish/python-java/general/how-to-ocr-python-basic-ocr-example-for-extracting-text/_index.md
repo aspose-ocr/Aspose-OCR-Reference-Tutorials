@@ -4,7 +4,7 @@ date: 2026-04-26
 description: 'cómo hacer OCR en Python: aprende a extraer texto de una imagen y a
   leer archivos TIFF con Python usando un ejemplo básico de OCR. Código rápido y ejecutable
   incluido.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

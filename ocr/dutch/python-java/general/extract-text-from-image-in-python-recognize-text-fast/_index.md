@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Haal tekst uit een afbeelding met Python OCR. Leer hoe je tekst uit een
   afbeelding herkent, een afbeelding laadt voor OCR, en de OCR-taal instelt in slechts
   een paar regels.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

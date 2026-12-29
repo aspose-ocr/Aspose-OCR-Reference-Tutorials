@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR Python में भाषा कैसे सेट करें और कस्टम शब्दकोश का उपयोग करके
   छवि से टेक्स्ट निकालें। डेवलपर्स के लिए चरण‑दर‑चरण ट्यूटोरियल।
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image

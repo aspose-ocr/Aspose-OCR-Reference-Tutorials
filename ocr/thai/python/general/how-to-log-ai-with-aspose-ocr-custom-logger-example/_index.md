@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: เรียนรู้วิธีบันทึก AI ด้วย Aspose OCR พร้อมตัวบันทึกแบบกำหนดเอง คู่มือนี้ครอบคลุมตัวอย่างตัวบันทึกแบบกำหนดเอง
   วิธีการนำเข้า Aspose OCR และตั้งค่าตัวบันทึกแบบกำหนดเอง
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

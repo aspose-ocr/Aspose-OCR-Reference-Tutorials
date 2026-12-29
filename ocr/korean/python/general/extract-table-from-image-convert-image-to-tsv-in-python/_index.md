@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR을 사용하여 이미지에서 표를 추출합니다. 표를 추출하고 이미지를 TSV로 변환하는 방법을 배우며, OCR
   표 이미지 파이썬 기술을 마스터하세요.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

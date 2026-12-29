@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Trích xuất bảng từ hình ảnh bằng Python OCR. Học cách trích xuất bảng,
   chuyển đổi hình ảnh sang TSV và thành thạo các kỹ thuật OCR bảng hình ảnh bằng Python.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

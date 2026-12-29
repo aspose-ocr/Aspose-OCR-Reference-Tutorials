@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 載入影像進行 OCR，並使用 aocr 以逐步 Python 教學在 PNG 上執行 OCR。學習除錯、記錄與最佳實踐。
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

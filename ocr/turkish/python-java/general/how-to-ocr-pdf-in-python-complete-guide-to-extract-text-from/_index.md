@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Python’da PDF dosyalarını OCR ile nasıl okuyacağınızı, PDF’den metin
   çıkartmayı ve akış‑tabanlı bir yöntemle PDF’yi metne dönüştürmeyi öğrenin. Tarama
   yapılmış PDF’leri işlemek için basit adımlar.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

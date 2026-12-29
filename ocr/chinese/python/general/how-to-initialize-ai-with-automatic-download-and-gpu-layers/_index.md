@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 如何在 Python 中使用 AsposeAI 快速初始化 AI、启用自动下载、设置模型路径并配置 GPU 层。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

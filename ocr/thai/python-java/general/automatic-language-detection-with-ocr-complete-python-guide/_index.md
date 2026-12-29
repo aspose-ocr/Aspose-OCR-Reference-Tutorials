@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: การตรวจจับภาษาที่อัตโนมัติใน OCR ทำได้ง่ายขึ้น เรียนรู้วิธีโหลด OCR ของรูปภาพ
   เปิดใช้งานการตรวจจับภาษาที่อัตโนมัติ และจดจำข้อความในรูปภาพได้เพียงไม่กี่ขั้นตอน.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Thực hiện OCR trên hình ảnh và trích xuất văn bản viết tay từ một bức
   ảnh. Tìm hiểu cách chuyển đổi hình ảnh viết tay, trích xuất văn bản từ file jpg
   và nhận dạng văn bản từ ảnh.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

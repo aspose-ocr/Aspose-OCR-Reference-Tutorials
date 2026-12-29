@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python aocr 라이브러리로 이미지에서 텍스트를 추출하세요 – 배치 OCR을 배우고, 인쇄 모드 인식을 설정하며, AI
   후처리기를 추가합니다.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

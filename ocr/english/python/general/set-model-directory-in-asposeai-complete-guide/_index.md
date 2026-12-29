@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Set model directory and download models automatically with AsposeAI.
   Learn how to cache models efficiently in just a few steps.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR Python'da dili nasıl ayarlarsınız ve özel bir sözlük kullanarak
   görüntüden metin çıkarırsınız. Geliştiriciler için adım adım öğretici.
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image

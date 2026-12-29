@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Jak wyodrębnić PDF za pomocą OCR w Pythonie – krok po kroku tutorial
   obejmujący wyodrębnianie tekstu z PDF, rozpoznawanie tekstu z obrazu oraz przykład
   OCR w Pythonie.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

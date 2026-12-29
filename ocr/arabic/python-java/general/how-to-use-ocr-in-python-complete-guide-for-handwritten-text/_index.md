@@ -4,7 +4,7 @@ date: 2026-06-25
 description: كيفية استخدام OCR لاستخراج النص المكتوب بخط اليد من الصور. تعلم خطوة
   بخطوة كيفية التعرف على النص المكتوب بخط اليد، تشغيل OCR على ملفات الصور، وتصفية
   النتائج ذات الثقة العالية.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

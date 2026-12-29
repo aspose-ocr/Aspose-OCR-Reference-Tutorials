@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Przetwarzaj odręczne notatki w Pythonie przy użyciu Aspose OCR – dowiedz
   się, jak szybko wyodrębnić tekst z obrazów jpg.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

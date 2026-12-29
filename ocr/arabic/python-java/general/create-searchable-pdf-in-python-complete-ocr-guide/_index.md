@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: إنشاء ملف PDF قابل للبحث في بايثون باستخدام OCR – تعلم كيفية تحويل الصورة
   إلى PDF، التعرف على نص PDF، وأتمتة سير عملك.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf

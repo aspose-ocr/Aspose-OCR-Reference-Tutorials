@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 使用 Aspose OCR 在 Python 中處理手寫筆記——快速學習如何從 jpg 圖像提取文字。
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

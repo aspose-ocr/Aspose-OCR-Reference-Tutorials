@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Leer hoe je OCR‑fouten corrigeert en tekst uit een afbeelding haalt met
   Aspose OCR in Python. Deze gids laat zien hoe je een afbeelding laadt voor OCR en
   de resultaten opschoont.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr

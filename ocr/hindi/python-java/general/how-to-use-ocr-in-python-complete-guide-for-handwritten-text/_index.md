@@ -4,7 +4,7 @@ date: 2026-06-25
 description: छवियों से हस्तलेखित पाठ निकालने के लिए OCR का उपयोग कैसे करें। चरण‑दर‑चरण
   सीखें कि हस्तलेखित पाठ को कैसे पहचानें, छवि फ़ाइलों पर OCR चलाएँ, और उच्च‑विश्वास
   परिणामों को फ़िल्टर करें।
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

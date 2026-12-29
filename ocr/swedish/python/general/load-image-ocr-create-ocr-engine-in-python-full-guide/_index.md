@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Läs in bild‑OCR snabbt med Python. Lär dig hur du skapar en OCR‑motor,
   hanterar fel och extraherar text i en steg‑för‑steg‑handledning.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

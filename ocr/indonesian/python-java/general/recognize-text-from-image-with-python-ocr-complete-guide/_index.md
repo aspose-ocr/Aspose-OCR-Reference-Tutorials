@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Mengenali teks dari gambar menggunakan mesin OCR Python – pelajari cara
   mengekstrak teks dari struk dan meningkatkan akurasi OCR dalam hitungan menit.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

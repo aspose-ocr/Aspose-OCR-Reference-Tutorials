@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何在 Python 中使用 OCR：學習從圖像提取文字並使用基本 OCR 範例讀取 TIFF 檔案。附上快速可執行的程式碼。
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

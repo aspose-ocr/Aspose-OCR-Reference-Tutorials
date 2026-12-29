@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Hogyan használjunk OCR-t beolvasott PDF-eken, szöveget nyerjünk ki PDF-ből,
   OCR-t futtassunk PDF-en, és néhány lépésben alakítsuk a beolvasott PDF-et kereshető
   fájlokká.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Επεξεργαστείτε χειρόγραφες σημειώσεις σε Python χρησιμοποιώντας το Aspose
   OCR – μάθετε πώς να εξάγετε κείμενο από εικόνες jpg γρήγορα.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

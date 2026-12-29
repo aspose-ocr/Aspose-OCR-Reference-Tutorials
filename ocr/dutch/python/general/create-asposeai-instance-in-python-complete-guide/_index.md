@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Maak snel een AsposeAI‑instantie in Python aan, inclusief de standaardmodelconfiguratie
   en een aangepaste logcallback voor beter inzicht.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

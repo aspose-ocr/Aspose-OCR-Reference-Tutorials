@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python OCR を使用して画像からテキストを抽出します。OCR 用に画像を読み込む方法、Python で OCR を実行する方法、そして領収書を
   JSON に変換する方法を、簡単な手順で学びましょう。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

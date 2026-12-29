@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Phát hiện ngôn ngữ tự động trong OCR trở nên dễ dàng. Tìm hiểu cách tải
   OCR hình ảnh, bật phát hiện ngôn ngữ tự động và nhận dạng văn bản trong hình ảnh
   chỉ trong vài bước.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

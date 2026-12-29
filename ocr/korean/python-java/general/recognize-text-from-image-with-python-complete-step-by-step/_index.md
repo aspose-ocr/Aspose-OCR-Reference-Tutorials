@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Python OCR을 사용하여 이미지에서 텍스트를 인식합니다. OCR을 위한 이미지 로드 방법, 고정밀 모드 설정, 그리고
   OCR 인식을 실행하여 이미지를 텍스트로 변환하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

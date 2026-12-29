@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Leer hoe je de taal uit een afbeelding kunt detecteren en tekst kunt
   extraheren met OCR in Python. Stapsgewijze tutorial over automatische taaldetectie
   en tekstelextractie.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

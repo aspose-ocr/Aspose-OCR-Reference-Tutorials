@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Aspose OCR का उपयोग करके छवि पर OCR चलाने और OCR आउटपुट को सुधारने का
   तरीका, फिर त्रुटियों को ठीक करने के लिए Hugging Face मॉडल का उपयोग करें। टेक्स्ट
   को पहचानना और OCR के लिए छवि लोड करना सीखें।
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

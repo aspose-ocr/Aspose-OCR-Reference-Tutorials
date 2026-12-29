@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Képen OCR végrehajtása az Aspose OCR és egy Hugging Face modell használatával.
   Tanulja meg, hogyan töltheti le a Hugging Face modellt, hogyan vonjon ki szöveget
   egy számlából, és hogyan szabadítsa fel a GPU erőforrásokat.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Κατεβάστε το μοντέλο OCR γρήγορα χρησιμοποιώντας το Aspose OCR Python.
   Μάθετε πώς να ορίσετε τον φάκελο μοντέλου, να διαμορφώσετε τη διαδρομή του μοντέλου
   και πώς να κατεβάσετε το μοντέλο σε λίγες γραμμές.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model

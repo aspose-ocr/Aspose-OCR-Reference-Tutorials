@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Dowiedz się, jak rozpoznawać odręczne pismo za pomocą Python OCR. Ten
   przykład Python OCR przeprowadzi Cię przez wyodrębnianie odręcznego tekstu i ładowanie
   obrazu do OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

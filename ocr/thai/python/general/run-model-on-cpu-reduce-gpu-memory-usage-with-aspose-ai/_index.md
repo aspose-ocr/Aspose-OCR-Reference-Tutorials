@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: เรียกใช้โมเดลบน CPU และเรียนรู้วิธีลดการใช้หน่วยความจำ GPU โดยการกำหนดค่าชั้น
   GPU ใน Aspose AI คู่มือแบบขั้นตอนพร้อมตัวอย่างโค้ด
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

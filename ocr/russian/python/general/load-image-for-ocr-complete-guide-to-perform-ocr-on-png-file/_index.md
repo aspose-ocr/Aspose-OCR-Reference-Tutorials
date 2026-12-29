@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Загрузите изображение для OCR и выполните OCR на PNG с пошаговым учебником
   на Python, используя aocr. Изучите отладку, логирование и лучшие практики.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

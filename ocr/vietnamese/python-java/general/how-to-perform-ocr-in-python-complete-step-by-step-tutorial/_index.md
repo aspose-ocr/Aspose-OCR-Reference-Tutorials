@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Học cách thực hiện OCR trong Python và nhận dạng văn bản từ các tệp hình
   ảnh. Hướng dẫn này cho thấy cách trích xuất văn bản từ PNG và chuyển đổi hình ảnh
   thành văn bản một cách nhanh chóng.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

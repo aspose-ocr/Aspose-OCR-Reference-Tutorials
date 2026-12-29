@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Python OCR. Μάθετε πώς να
   φορτώνετε εικόνα για OCR, να εκτελείτε OCR σε Python και να μετατρέπετε την απόδειξη
   σε JSON σε λίγα απλά βήματα.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

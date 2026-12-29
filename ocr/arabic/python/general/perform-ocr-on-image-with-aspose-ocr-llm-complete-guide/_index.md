@@ -4,7 +4,7 @@ date: 2026-06-06
 description: قم بإجراء التعرف الضوئي على الحروف (OCR) على الصورة باستخدام Aspose OCR
   ونموذج من Hugging Face. تعلم كيفية تنزيل نموذج Hugging Face، استخراج النص من الفاتورة،
   وتحرير موارد وحدة معالجة الرسومات.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

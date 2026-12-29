@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python OCR을 사용하여 이미지에서 표를 추출하고 이미지를 스프레드시트로 변환합니다. OCR을 위해 이미지를 로드하고,
   표를 읽으며, 표 데이터를 추출하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

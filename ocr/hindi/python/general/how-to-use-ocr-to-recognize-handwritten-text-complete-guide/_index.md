@@ -4,7 +4,7 @@ date: 2026-03-28
 description: छवियों में हस्तलिखित पाठ को पहचानने के लिए OCR का उपयोग कैसे करें। हस्तलिखित
   पाठ निकालना, हस्तलिखित छवि को परिवर्तित करना, और तेज़ी से साफ़ परिणाम प्राप्त करना
   सीखें।
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

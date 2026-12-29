@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 如何使用 Python 对图像进行 OCR 预处理。学习使用 Otsu 方法二值化图像，如何校正扫描文档的倾斜，以及提升德文文本的 OCR
   准确率。
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

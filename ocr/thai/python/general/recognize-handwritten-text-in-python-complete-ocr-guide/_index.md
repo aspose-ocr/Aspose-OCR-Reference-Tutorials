@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: จดจำข้อความที่เขียนด้วยมือใน Python ด้วย aocr – คู่มือขั้นตอนต่อขั้นตอนในการแปลงบันทึกมือและทำ
   OCR บนภาพ.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

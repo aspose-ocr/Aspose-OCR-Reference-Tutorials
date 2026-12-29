@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Rozpoznat text z obrázku pomocí Python OCR. Naučte se, jak načíst obrázek
   pro OCR, nastavit režim vysoké přesnosti a spustit rozpoznávání OCR k převodu obrázku
   na text.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

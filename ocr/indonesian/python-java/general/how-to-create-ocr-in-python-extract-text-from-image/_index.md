@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Cara membuat OCR dengan cepat dan andal. Pelajari cara mengekstrak teks
   dari gambar, memuat gambar untuk OCR, dan menjalankan OCR pada PNG dengan kamus
   khusus.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

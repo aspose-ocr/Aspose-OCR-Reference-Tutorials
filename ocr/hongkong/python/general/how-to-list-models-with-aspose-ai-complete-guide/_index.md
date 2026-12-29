@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: 如何使用 Aspose AI 列出模型、啟用自動下載，並在 Python 中下載 Hugging Face 模型。跟隨本一步一步教學設定快取，立即開始使用
   Aspose AI。
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

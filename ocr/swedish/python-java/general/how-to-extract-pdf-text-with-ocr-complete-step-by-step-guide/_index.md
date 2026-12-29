@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Hur man extraherar PDF‑text med OCR. Lär dig att ladda PDF som bild,
   känna igen PDF‑text och extrahera text från PDF med ett enkelt Python‑exempel.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

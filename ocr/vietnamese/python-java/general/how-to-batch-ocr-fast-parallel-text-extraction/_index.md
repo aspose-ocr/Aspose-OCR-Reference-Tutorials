@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: cách thực hiện OCR hàng loạt hiệu quả bằng Python—học cách trích xuất
   văn bản từ hình ảnh và chuyển đổi OCR PDF với xử lý song song.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: ทำความสะอาดข้อความที่สร้างโดย AI ได้ทันทีด้วยการตรวจสอบการสะกดในตัว เรียนรู้วิธีเปิดใช้งานการตรวจสอบการสะกด,
   ใช้ตัวประมวลผลหลังการแปลง, และแก้ไขอัตโนมัติข้อความ AI ภายในไม่กี่นาที.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

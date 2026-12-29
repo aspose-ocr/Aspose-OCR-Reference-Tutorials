@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Python에서 자동 회전, 이진화 및 노이즈 제거를 통해 OCR용 이미지를 전처리합니다. OCR 엔진을 사용하여 구조화된
   JSON 출력을 얻습니다.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

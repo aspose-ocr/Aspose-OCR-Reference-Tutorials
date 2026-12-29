@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Mengenali teks dari gambar menggunakan Python OCR. Pelajari cara memuat
   gambar untuk OCR, mengatur mode akurasi tinggi, dan menjalankan pengenalan OCR untuk
   mengubah gambar menjadi teks.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

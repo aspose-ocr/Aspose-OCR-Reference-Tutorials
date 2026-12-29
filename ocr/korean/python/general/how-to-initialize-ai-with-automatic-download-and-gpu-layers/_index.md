@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: AsposeAI를 사용하여 Python에서 AI를 빠르게 초기화하고, 자동 다운로드를 활성화하며, 모델 경로를 설정하고, GPU
   레이어를 구성하는 방법.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

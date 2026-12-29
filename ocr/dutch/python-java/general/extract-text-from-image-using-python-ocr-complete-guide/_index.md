@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Haal tekst uit een afbeelding met Python OCR in enkele minuten. Ontdek
   meertalige afbeelding‑OCR, automatische taaldetectie‑OCR en hoe je OCR‑tekst nauwkeurig
   kunt extraheren.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

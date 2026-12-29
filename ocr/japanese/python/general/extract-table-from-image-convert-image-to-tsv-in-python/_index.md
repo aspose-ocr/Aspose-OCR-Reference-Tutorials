@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR を使用して画像から表を抽出する。表の抽出方法、画像を TSV に変換する方法、そして OCR 表画像の Python
   テクニックをマスターしよう。
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

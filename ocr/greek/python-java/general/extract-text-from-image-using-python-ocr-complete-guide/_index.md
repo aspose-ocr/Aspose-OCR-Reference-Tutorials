@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Εξάγετε κείμενο από εικόνα με Python OCR σε λίγα λεπτά. Ανακαλύψτε πολυγλωσσικό
   OCR εικόνας, αυτόματη ανίχνευση γλώσσας OCR και πώς να εξάγετε κείμενο OCR με ακρίβεια.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

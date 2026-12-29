@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Mengenali teks tulisan tangan menggunakan mesin OCR Python. Pelajari
   cara mengekstrak teks dari gambar, mengaktifkan mode tulisan tangan, dan membaca
   catatan tulisan tangan dengan cepat.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

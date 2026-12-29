@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: วิธีดึง OCR จากรูปภาพด้วย Python – ตัวอย่าง OCR ด้วย Python ที่แสดงวิธีโหลดรูปภาพสำหรับ
   OCR และดึงข้อความจากใบเสร็จ
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

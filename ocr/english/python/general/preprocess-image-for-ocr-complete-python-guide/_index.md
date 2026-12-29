@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Preprocess image for OCR with auto‑rotate, binarization and denoising
   in Python. Get structured JSON output using an OCR engine.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Узнайте, как исправлять наклон изображения и повышать контраст, чтобы
   быстро получить чистый текст. Включает пошаговый код на Python и советы по извлечению
   текста.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

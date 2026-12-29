@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Pelajari cara mengenali tulisan tangan dengan Python OCR. Contoh Python
   OCR ini memandu Anda melalui proses mengekstrak teks tulisan tangan dan memuat gambar
   untuk OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

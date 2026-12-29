@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python OCR का उपयोग करके छवि से टेक्स्ट निकालें। सीखें कि कैसे छवि से
   टेक्स्ट पहचाना जाए, OCR के लिए छवि लोड करें, और कुछ ही पंक्तियों में OCR भाषा सेट
   करें।
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

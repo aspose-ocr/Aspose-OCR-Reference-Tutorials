@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Быстро распознавайте рукописный текст с помощью Aocr. Узнайте, как включить
   дополнение для рукописного ввода, загрузить изображение для OCR и извлечь текст
   из изображения.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

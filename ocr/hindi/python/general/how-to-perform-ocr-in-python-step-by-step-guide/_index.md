@@ -4,7 +4,7 @@ date: 2026-01-12
 description: OCR कैसे करें और छवि को जल्दी से टेक्स्ट में बदलें। विशेष अक्षरों को
   पहचानना, छवि से टेक्स्ट निकालना, और OCR के लिए छवि लोड करना सीखें, एक पूर्ण पायथन
   उदाहरण के साथ।
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

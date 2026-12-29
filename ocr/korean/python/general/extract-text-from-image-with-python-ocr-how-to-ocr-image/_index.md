@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Python의 aocr 라이브러리를 사용해 이미지에서 텍스트를 추출합니다. 몇 줄만으로 이미지 OCR 방법, OCR용 이미지
   로드, 특수 문자 인식을 배워보세요.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

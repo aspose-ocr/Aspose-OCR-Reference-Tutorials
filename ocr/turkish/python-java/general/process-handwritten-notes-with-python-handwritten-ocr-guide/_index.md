@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR kullanarak Python'da el yazısı notları işleyin – jpg görüntülerinden
   metni hızlıca nasıl çıkaracağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

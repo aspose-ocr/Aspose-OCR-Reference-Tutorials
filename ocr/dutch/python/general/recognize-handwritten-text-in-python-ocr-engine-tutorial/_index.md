@@ -4,7 +4,7 @@ date: 2026-04-26
 description: herken handgeschreven tekst met de OCR‑engine van Python. Leer hoe je
   tekst uit een afbeelding kunt extraheren, de handgeschreven modus inschakelt en
   handgeschreven notities snel leest.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

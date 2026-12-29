@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Panduan set karakter OCR: pelajari cara menggunakan mesin OCR untuk
   menampilkan karakter yang didukung untuk skrip Latin dan Cyrillic dengan contoh
   Python lengkap.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

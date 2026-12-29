@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Tanulja meg, hogyan hajthat végre OCR-t Pythonban, és fedezze fel a legjobb
   módját a kép betöltésének OCR-hez, majd növelje a pontosságot az Aspose AI utófeldolgozásával.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Předzpracujte obrázek pro OCR s automatickým otočením, binarizací a odstraňováním
   šumu v Pythonu. Získejte strukturovaný výstup ve formátu JSON pomocí OCR enginu.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

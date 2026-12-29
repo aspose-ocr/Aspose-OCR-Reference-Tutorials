@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何后处理 OCR 结果并提取带坐标的文本。学习使用结构化输出和 AI 校正的分步解决方案。
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

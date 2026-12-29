@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Naučte se, jak spustit OCR na PDF a zlepšit přesnost OCR pomocí modelu
   Hugging Face. Krok za krokem nastavení, načtení PDF pro OCR a konfigurace modelu
   Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

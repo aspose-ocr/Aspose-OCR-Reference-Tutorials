@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python’da OCR’ı kullanarak TIFF dosyalarını hızlıca metne dönüştürme.
   TIFF görüntülerinden metin çıkarmak ve bir Python OCR motoru oluşturmak için ocr
   kütüphanesi Python adımlarını öğrenin.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - ocr library python

@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Αναγνωρίστε κείμενο από εικόνα χρησιμοποιώντας μια μηχανή OCR σε Python
   – μάθετε πώς να εξάγετε κείμενο από απόδειξη και να βελτιώσετε την ακρίβεια του
   OCR σε λίγα λεπτά.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

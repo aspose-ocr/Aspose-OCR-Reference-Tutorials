@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 使用 Python aocr 函式庫從圖像中提取文字 – 學習批次 OCR、設定辨識模式為印刷體，並加入 AI 後處理。
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

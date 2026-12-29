@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: 使用 Python 对图像进行 OCR。学习如何将图像转换为文本（Python），加载图像进行 OCR，并在几分钟内从图像中提取西里尔文文本。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

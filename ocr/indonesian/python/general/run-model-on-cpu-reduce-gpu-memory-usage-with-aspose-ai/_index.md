@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Jalankan model di CPU dan pelajari cara mengurangi penggunaan memori
   GPU dengan mengonfigurasi lapisan GPU di Aspose AI. Panduan langkah demi langkah
   dengan potongan kode.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

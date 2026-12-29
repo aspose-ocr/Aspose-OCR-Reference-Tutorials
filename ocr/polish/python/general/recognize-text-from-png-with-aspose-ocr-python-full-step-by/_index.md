@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Rozpoznawaj tekst z pliku PNG przy użyciu Aspose OCR w Pythonie – dowiedz
   się, jak wczytać obraz do OCR, przekształcić obraz w tekst i szybko odczytać tekst
   z obrazu.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text

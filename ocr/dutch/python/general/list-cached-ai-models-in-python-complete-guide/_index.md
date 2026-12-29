@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Leer hoe je gecachte AI-modellen kunt weergeven met de AI‑SDK in Python.
   Inclusief stappen om de modelcachemap op te halen en lokale AI-modellen efficiënt
   te beheren.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

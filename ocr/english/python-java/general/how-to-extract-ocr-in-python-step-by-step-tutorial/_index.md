@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: how to extract ocr from images using Python – a python ocr example that
   shows how to load image for ocr and extract text from receipt.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

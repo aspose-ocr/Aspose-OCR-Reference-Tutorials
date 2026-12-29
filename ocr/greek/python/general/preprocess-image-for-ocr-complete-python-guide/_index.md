@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Προεπεξεργασία εικόνας για OCR με αυτόματη περιστροφή, δυαδικοποίηση
   και αποθορυβοποίηση σε Python. Λάβετε δομημένη έξοδο JSON χρησιμοποιώντας μηχανή
   OCR.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

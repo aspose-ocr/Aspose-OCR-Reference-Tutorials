@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Tiền xử lý hình ảnh cho OCR với tự động xoay, nhị phân hoá và giảm nhiễu
   trong Python. Nhận đầu ra JSON có cấu trúc bằng cách sử dụng công cụ OCR.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Görüntüyü eğriltmeyi düzeltmeyi ve kontrastını artırarak düz metni hızlıca
   elde etmeyi öğrenin. Adım adım Python kodu ve metin çıkarma ipuçları içerir.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

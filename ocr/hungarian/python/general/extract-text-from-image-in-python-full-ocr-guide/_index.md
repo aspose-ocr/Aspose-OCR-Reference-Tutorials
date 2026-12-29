@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Szöveg kinyerése képből Python OCR-rel. Tanulja meg, hogyan töltsön be
   képet OCR-hez, hogyan végezzen OCR-t Pythonban, és hogyan konvertálja a nyugtát
   JSON formátumba néhány egyszerű lépésben.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Elenca rapidamente i modelli AI locali in Python. Scopri come verificare
   l'inizializzazione, avviare il download automatico del modello e controllare la
   directory del modello con esempi di codice chiari.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

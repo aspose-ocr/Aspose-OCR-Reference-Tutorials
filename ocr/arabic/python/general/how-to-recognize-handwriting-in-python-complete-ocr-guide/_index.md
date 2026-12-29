@@ -4,7 +4,7 @@ date: 2026-06-25
 description: تعلم كيفية التعرف على الخط اليدوي باستخدام OCR في بايثون. يوضح لك هذا
   المثال في بايثون OCR كيفية استخراج النص المكتوب يدويًا وتحميل الصورة للتعرف الضوئي
   على الأحرف.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

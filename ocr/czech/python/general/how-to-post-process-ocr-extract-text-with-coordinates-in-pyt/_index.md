@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak post‑processovat výsledky OCR a extrahovat text s koordináty. Naučte
   se krok za krokem řešení pomocí strukturovaného výstupu a AI korekce.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

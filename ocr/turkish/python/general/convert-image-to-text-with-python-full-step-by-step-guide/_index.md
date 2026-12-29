@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Aspose OCR kullanarak görüntüyü metne dönüştürün ve OCR metnini Python
   tarzında temizleyin. Tek bir betikte görüntü metnini nasıl çıkaracağınızı ve son
   işleme nasıl yapacağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

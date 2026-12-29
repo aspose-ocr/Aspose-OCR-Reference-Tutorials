@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Extrahujte text z obrázku pomocí knihovny aocr v Pythonu. Naučte se,
   jak provést OCR obrázku, načíst obrázek pro OCR a rozpoznat speciální znaky během
   několika řádků.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

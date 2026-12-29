@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 使用内置拼写检查即时清理 AI 生成的文本。了解如何启用拼写检查、应用后处理器，并在几分钟内自动纠正 AI 文本。
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

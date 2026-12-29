@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: 使用 Python OCR 從手寫圖像中提取文字。快速且可靠地將手寫照片轉換為文字。
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

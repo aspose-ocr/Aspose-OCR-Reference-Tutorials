@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: 如何在 Python 中使用 Aspose OCR Cloud SDK 匯入 OCR。快速學習安裝 SDK 並顯示其版本。
-draft: false
+draft: true
 keywords:
 - how to import ocr
 - Aspose OCR Cloud SDK

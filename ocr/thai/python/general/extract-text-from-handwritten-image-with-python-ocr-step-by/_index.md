@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: ดึงข้อความจากภาพลายมือด้วย Python OCR. เรียนรู้วิธีแปลงภาพลายมือเป็นข้อความอย่างรวดเร็วและเชื่อถือได้.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

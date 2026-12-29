@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Trích xuất văn bản từ hình ảnh bằng thư viện aocr của Python – học OCR
   hàng loạt, đặt chế độ nhận dạng là in, và thêm bộ xử lý hậu kỳ AI.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

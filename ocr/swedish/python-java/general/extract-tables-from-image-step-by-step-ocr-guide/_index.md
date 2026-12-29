@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Extrahera tabeller från bild och konvertera bilden till ett kalkylblad
   med Python OCR. Lär dig hur du laddar bilden för OCR, läser tabeller och extraherar
   tabelldata.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

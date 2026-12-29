@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python OCR ile el yazısını tanımayı öğrenin. Bu Python OCR örneği, el
   yazısı metnini çıkarmayı ve OCR için görüntüyü yüklemeyi adım adım gösterir.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

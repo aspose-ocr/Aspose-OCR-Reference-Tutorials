@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: 如何使用 Python 对 PDF 进行 OCR，提取 PDF 文本，转换扫描版 PDF 文本，并在几行代码内更改 OCR 语言。
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

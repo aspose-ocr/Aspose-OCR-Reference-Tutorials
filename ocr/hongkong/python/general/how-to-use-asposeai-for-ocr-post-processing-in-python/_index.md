@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: 如何使用 AsposeAI 處理 OCR 結果，並自動下載模型及自訂後處理器。透過完整程式碼學習每一步。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

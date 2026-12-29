@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Python OCR ट्यूटोरियल जो दिखाता है कि Aspose OCR क्लाउड के साथ Python
   में इमेज से टेक्स्ट कैसे निकालें। OCR के लिए इमेज लोड करना सीखें और कुछ ही मिनटों
   में इमेज को साधारण टेक्स्ट में बदलें।
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python

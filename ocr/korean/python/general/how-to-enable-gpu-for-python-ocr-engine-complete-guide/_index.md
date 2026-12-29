@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: GPU 가속 OCR을 지원하는 파이썬 OCR 엔진에서 GPU를 활성화하는 방법. 스캔을 텍스트로 변환하고 스캔에서 텍스트를
   효율적으로 추출하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

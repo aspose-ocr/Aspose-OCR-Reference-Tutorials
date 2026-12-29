@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: Naučte se, jak uvolnit zdroje OCR a jak vypsat AI modely na disku pomocí
   Aspose OCR AI v Pythonu. Rychlý, kompletní průvodce pro vývojáře.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

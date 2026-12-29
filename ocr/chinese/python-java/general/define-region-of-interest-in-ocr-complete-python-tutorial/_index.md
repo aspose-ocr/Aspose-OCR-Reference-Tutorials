@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: 在 OCR 中定义感兴趣区域，以从身份证上提取西班牙语文本。了解如何加载图像进行 OCR 并高效指定 ROI。
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

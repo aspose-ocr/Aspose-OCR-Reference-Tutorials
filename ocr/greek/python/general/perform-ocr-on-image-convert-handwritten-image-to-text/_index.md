@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Κάντε OCR σε εικόνα και εξάγετε το χειρόγραφο κείμενο από μια φωτογραφία.
   Μάθετε πώς να μετατρέψετε χειρόγραφη εικόνα, να εξάγετε κείμενο από jpg και να αναγνωρίσετε
   κείμενο από φωτογραφία.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

@@ -3,7 +3,7 @@ category: general
 date: 2026-12-03
 description: How to fix OCR errors using a custom post‑processor in Python. Learn
   to register, clean OCR text, handle structured output, and release model resources.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

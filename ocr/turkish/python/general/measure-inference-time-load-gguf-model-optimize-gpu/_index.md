@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Python'da çıkarım süresini nasıl ölçeceğinizi öğrenin, Hugging Face'ten
   bir GGUF modeli yükleyin ve daha hızlı sonuçlar için GPU kullanımını optimize edin.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model

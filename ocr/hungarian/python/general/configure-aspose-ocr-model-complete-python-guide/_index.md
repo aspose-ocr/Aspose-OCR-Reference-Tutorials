@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Állítsd be az Aspose OCR modellt, és tanuld meg, hogyan lehet engedélyezni
   a modell automatikus letöltését Pythonban. Lépésről lépésre útmutató teljes kóddal
   és tippekkel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

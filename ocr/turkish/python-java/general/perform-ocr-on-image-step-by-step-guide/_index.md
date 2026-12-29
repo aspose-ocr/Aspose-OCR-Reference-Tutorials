@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Resimdeki metni hızlı bir şekilde çıkarmak için OCR gerçekleştirin. OCR
   için resmi nasıl yükleyeceğinizi, OCR motoru oluşturmayı ve dil seçenekleriyle OCR
   doğruluğunu artırmayı öğrenin.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: 如何使用 Aspose OCR 与 AI 拼写检查批量处理图像 OCR。学习从图像中提取文本、应用拼写检查、免费使用 AI 资源并纠正 OCR
   错误。
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

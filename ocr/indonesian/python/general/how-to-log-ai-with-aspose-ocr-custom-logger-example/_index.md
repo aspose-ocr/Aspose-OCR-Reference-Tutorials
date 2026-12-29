@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Pelajari cara mencatat AI menggunakan Aspose OCR dengan logger khusus.
   Panduan ini mencakup contoh logger khusus, cara mengimpor Aspose OCR, dan mengatur
   logger khusus.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

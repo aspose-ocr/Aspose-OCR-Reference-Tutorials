@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: จดจำข้อความจากไฟล์ PNG ด้วย Aspose OCR Python – เรียนรู้วิธีโหลดภาพสำหรับ
   OCR, แปลงภาพเป็นข้อความและอ่านข้อความจากภาพได้อย่างรวดเร็ว.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text

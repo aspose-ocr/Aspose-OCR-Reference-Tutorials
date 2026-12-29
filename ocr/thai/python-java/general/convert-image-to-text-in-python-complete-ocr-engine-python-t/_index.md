@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: แปลงรูปภาพเป็นข้อความด้วย Python OCR – ตัวอย่าง Python OCR ขั้นตอนต่อขั้นตอนที่แสดงวิธีดึงข้อความจากรูปภาพและจดจำข้อความจากไฟล์
   JPG.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

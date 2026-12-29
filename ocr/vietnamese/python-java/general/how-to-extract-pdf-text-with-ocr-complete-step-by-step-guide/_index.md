@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Cách trích xuất văn bản PDF bằng OCR. Tìm hiểu cách tải PDF dưới dạng
   hình ảnh, nhận dạng văn bản PDF và trích xuất văn bản từ PDF với một ví dụ Python
   đơn giản.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

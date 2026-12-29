@@ -4,7 +4,7 @@ date: 2026-03-18
 description: قم بإجراء التعرف الضوئي على الأحرف (OCR) على الصورة واستخراج النص المكتوب
   بخط اليد من صورة. تعلم كيفية تحويل صورة مكتوبة بخط اليد، استخراج النص من ملف JPG،
   والتعرف على النص من الصورة.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

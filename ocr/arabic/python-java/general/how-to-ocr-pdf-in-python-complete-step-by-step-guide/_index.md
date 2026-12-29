@@ -4,7 +4,7 @@ date: 2026-06-06
 description: كيفية إجراء التعرف الضوئي على الأحرف (OCR) لملف PDF باستخدام بايثون،
   استخراج النص من PDF، تحويل نص PDF الممسوح ضوئياً، وتغيير لغة OCR في بضع أسطر من
   الشيفرة فقط.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

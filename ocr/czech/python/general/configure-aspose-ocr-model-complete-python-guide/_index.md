@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Nastavte model Aspose OCR a zjistěte, jak v Pythonu povolit automatické
   stahování modelu. Krok za krokem tutoriál s kompletním kódem a tipy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

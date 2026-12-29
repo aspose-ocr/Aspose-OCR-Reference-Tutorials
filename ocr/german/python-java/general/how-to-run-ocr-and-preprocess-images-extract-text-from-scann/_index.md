@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Wie man OCR auf einem gescannten Formular ausführt, lernt, das Bild zur
   Rauschreduzierung vorzubereiten, und Text schnell aus dem Bild extrahiert.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

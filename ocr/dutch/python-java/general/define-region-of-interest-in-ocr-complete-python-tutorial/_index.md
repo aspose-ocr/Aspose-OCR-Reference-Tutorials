@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Definieer het interessegebied in OCR om Spaanse tekst van identiteitskaarten
   te extraheren. Leer hoe je een afbeelding laadt voor OCR en het ROI efficiënt specificeert.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

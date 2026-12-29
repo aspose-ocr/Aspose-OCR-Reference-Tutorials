@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Definisci la regione di interesse nell'OCR per estrarre il testo spagnolo
   dalle carte d'identità. Impara come caricare l'immagine per l'OCR e specificare
   la ROI in modo efficiente.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

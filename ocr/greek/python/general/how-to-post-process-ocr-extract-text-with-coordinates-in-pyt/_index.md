@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Πώς να μετα-επεξεργαστείτε τα αποτελέσματα OCR και να εξάγετε κείμενο
   με συντεταγμένες. Μάθετε μια λύση βήμα‑βήμα χρησιμοποιώντας δομημένη έξοδο και διόρθωση
   AI.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

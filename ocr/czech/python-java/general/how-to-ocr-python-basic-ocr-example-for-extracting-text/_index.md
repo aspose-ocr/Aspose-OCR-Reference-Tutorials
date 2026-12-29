@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 'jak na OCR v Pythonu: Naučte se extrahovat text z obrázku a číst TIFF
   soubory v Pythonu pomocí základního příkladu OCR. Rychlý, spustitelný kód je zahrnut.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

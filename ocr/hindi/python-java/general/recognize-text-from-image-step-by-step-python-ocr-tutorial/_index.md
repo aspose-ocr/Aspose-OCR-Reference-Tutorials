@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: इमेज से टेक्स्ट को जल्दी पहचानें, OCR के लिए इमेज को लोड करना सीखें और
   किसी विशिष्ट क्षेत्र से डेटा निकालें। इस व्यावहारिक गाइड का पालन करें।
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

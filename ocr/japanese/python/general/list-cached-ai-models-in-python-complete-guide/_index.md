@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: PythonのAI SDKを使用してキャッシュされたAIモデルを一覧表示する方法を学びます。モデルキャッシュディレクトリの取得手順や、ローカルのAIモデルを効率的に管理する方法が含まれます。
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

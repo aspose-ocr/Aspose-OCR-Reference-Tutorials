@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Rozpoznávejte ručně psaný text pomocí OCR enginu v Pythonu. Naučte se,
   jak extrahovat text z obrázku, zapnout režim pro ručně psaný text a rychle číst
   ručně psané poznámky.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

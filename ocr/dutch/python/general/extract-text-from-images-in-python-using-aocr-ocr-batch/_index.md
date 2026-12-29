@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Tekst extraheren uit afbeeldingen met de Python aocr‑bibliotheek – leer
   batch‑OCR, stel de herkenningsmodus in op gedrukt, en voeg een AI‑postprocessor
   toe.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

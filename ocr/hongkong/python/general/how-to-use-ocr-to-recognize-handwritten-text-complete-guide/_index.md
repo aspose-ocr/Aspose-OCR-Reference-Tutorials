@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-28
 description: 如何使用 OCR 識別圖像中的手寫文字。學習提取手寫文字、轉換手寫圖像，快速獲得乾淨的結果。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

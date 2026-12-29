@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Aspose AI를 사용해 Hugging Face에서 모델을 로드하고 GPU 레이어를 설정하여 추론 속도를 높이는 방법을 배워보세요.
   단계별 설명이 포함된 전체 Python 예제.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

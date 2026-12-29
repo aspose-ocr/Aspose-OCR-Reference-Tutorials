@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Rychle převádějte ručně psané poznámky na text pomocí Pythonu. Naučte
   se, jak z obrázku získat text pomocí OCR a povolit rozpoznávání rukopisu během několika
   kroků.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Как постобрабатывать результаты OCR и извлекать текст с координатами.
   Узнайте пошаговое решение с использованием структурированного вывода и AI‑коррекции.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

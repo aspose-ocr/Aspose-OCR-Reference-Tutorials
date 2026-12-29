@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Hoe batch‑OCR efficiënt te gebruiken met Python—leer tekst uit afbeeldingen
   en PDF’s te extraheren en OCR‑conversie met parallelle verwerking.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

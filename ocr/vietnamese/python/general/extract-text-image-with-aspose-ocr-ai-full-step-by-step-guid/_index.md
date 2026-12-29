@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Trích xuất văn bản từ hình ảnh bằng Aspose OCR và AI. Học cách tải OCR
   hình ảnh, cải thiện độ chính xác của OCR, sửa lỗi OCR và giải phóng tài nguyên AI
   một cách hiệu quả.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

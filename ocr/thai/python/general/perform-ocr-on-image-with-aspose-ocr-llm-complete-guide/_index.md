@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: ทำการ OCR บนภาพโดยใช้ Aspose OCR และโมเดลจาก Hugging Face. เรียนรู้วิธีดาวน์โหลดโมเดล
   Hugging Face, ดึงข้อความจากใบแจ้งหนี้, และปล่อยทรัพยากร GPU.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

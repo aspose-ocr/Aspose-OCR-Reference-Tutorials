@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: قم بتكوين نموذج Aspose OCR وتعلم كيفية تمكين التنزيل التلقائي للنموذج
   في بايثون. دليل خطوة بخطوة مع الكود الكامل والنصائح.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

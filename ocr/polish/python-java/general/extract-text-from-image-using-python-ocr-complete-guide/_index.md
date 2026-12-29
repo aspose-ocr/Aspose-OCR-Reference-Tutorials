@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Wyodrębnij tekst z obrazu za pomocą Python OCR w kilka minut. Odkryj
   wielojęzyczne OCR obrazów, automatyczne wykrywanie języka w OCR oraz jak dokładnie
   wyodrębnić tekst z OCR.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

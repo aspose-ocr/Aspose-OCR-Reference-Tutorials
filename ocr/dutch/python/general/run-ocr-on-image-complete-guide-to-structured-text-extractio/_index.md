@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Leer hoe je OCR op een afbeelding uitvoert en tekst met coördinaten extraheert
   met gestructureerde OCR‑herkenning. Stap‑voor‑stap Python‑code inbegrepen.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

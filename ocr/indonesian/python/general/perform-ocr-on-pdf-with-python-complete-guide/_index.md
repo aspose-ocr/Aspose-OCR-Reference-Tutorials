@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Lakukan OCR pada PDF menggunakan Python—pelajari cara memuat PDF untuk
   OCR, mengekstrak teks dari halaman PDF, dan meninjau teks yang dikenali secara efisien.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: AsposeAI에서 정보를 표시하는 방법을 배우고, 로컬 모델을 나열하여 모델 이름, 크기 및 마지막 사용 타임스탬프를 명확한
   Python 예제로 보여줍니다.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

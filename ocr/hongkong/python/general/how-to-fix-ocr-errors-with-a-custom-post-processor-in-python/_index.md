@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-03
 description: 如何使用 Python 的自訂後處理器修正 OCR 錯誤。學習註冊、清理 OCR 文字、處理結構化輸出，以及釋放模型資源。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

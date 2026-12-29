@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Engedélyezze a GPU rétegeket az Aspose AI OCR felgyorsításához. Ismerje
   meg, hogyan töltheti le a modellt a HuggingFace‑ről, hogyan konfigurálja az LLM
   modellt, és hogyan javíthatja az OCR pontosságát utófeldolgozással.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace

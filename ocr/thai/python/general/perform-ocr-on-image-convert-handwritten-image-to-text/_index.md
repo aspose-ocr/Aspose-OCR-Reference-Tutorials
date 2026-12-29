@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: ทำ OCR บนภาพและดึงข้อความที่เขียนด้วยมือจากรูปถ่าย เรียนรู้วิธีแปลงภาพที่เขียนด้วยมือ
   ดึงข้อความจากไฟล์ JPG และจดจำข้อความจากรูปถ่าย
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

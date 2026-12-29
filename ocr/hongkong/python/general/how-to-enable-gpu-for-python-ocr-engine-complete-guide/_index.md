@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 如何在具備 GPU 加速的 Python OCR 引擎中啟用 GPU。學習將掃描檔轉換為文字，並高效提取掃描內容。
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

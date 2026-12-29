@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: 使用 Aocr 快速辨識手寫文字。了解如何啟用手寫外掛、載入影像進行 OCR，並從影像中擷取文字。
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

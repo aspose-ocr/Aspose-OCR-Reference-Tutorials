@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Reconocer texto de una imagen usando Python OCR. Aprende cómo cargar
   la imagen para OCR, establecer el modo de alta precisión y ejecutar el reconocimiento
   OCR para convertir la imagen en texto.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

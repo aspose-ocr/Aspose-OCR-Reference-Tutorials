@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python을 사용해 OCR을 효율적으로 배치 처리하는 방법—이미지와 PDF에서 텍스트를 추출하고 병렬 처리를 통한 OCR
   변환을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

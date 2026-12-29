@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Guida al set di caratteri OCR: impara come utilizzare il motore OCR
   per elencare i caratteri supportati per gli script latino e cirilico con esempi
   Python completi.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

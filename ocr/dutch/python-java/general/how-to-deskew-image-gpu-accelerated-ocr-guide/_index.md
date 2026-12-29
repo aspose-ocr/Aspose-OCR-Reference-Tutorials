@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Leer hoe je een afbeelding kunt rechtzetten en het contrast van de afbeelding
   kunt verhogen om snel platte tekst te krijgen. Inclusief stapsgewijze Python‑code
   en tips voor het extraheren van tekst.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

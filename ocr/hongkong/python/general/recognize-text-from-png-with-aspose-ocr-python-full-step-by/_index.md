@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 使用 Aspose OCR Python 辨識 PNG 文字 – 學習如何載入圖片進行 OCR、將圖片轉換為文字，並快速讀取圖片中的文字。
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text

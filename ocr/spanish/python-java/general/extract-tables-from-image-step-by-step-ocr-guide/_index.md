@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Extrae tablas de una imagen y convierte la imagen en una hoja de cálculo
   usando OCR de Python. Aprende cómo cargar la imagen para OCR, leer tablas y extraer
   los datos de la tabla.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

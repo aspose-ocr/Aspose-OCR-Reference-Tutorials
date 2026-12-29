@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Pelajari cara meluruskan gambar, mengenali teks dari gambar, dan membangun
   pipeline pra‑pemrosesan gambar untuk menghilangkan noise pada pemindaian serta mengonversi
   gambar yang dipindai menjadi teks.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

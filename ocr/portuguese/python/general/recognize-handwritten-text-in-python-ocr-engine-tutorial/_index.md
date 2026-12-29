@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: reconheça texto manuscrito usando o motor OCR do Python. aprenda como
   extrair texto de uma imagem, ativar o modo manuscrito e ler notas manuscritas rapidamente.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

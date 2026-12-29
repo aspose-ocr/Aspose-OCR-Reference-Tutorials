@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Learn how to perform OCR in Python and easily extract text from image,
   read text from scan, or extract text from invoice using a simple OcrEngine.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

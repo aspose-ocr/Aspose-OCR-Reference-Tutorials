@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Tanulja meg, hogyan ismerje fel a kézírást Python OCR-rel. Ez a Python
   OCR példa végigvezet a kézírásos szöveg kinyerésén és a kép betöltésén az OCR-hez.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

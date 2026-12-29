@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: สกัดข้อความจากภาพด้วยไลบรารี Python aocr – เรียนรู้การทำ OCR แบบแบตช์,
   ตั้งค่าโหมดการจดจำเป็นแบบพิมพ์, และเพิ่มตัวประมวลผลหลังด้วย AI.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

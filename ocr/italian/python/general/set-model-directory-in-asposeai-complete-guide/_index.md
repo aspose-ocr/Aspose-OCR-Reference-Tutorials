@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Imposta la directory del modello e scarica i modelli automaticamente
   con AsposeAI. Scopri come memorizzare nella cache i modelli in modo efficiente in
   pochi semplici passaggi.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

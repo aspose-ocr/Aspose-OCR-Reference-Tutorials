@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-03
 description: 學習如何在圖像上執行 OCR，並使用結構化 OCR 識別提取帶有座標的文字。附有逐步 Python 程式碼。
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

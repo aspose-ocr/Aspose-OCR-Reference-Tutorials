@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Εκτελέστε OCR σε εικόνα για να εξάγετε γρήγορα κείμενο από την εικόνα.
   Μάθετε πώς να φορτώνετε εικόνα για OCR, να δημιουργείτε μηχανή OCR και να βελτιώνετε
   την ακρίβεια του OCR με επιλογές γλώσσας.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

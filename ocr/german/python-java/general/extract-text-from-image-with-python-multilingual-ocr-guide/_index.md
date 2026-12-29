@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Text aus Bild mit Aspose OCR in Python extrahieren. Erfahren Sie, wie
   Sie Text extrahieren, Bild in Text umwandeln und das Bild für OCR mit mehrsprachiger
   Unterstützung laden.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text

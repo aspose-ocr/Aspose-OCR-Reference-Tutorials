@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: كيفية استخراج OCR من الصور باستخدام بايثون – مثال على OCR في بايثون يوضح
   كيفية تحميل الصورة لاستخدام OCR واستخراج النص من الفاتورة.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

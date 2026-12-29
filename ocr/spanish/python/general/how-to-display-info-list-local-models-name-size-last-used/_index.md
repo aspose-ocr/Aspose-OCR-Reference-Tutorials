@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Aprende a mostrar información de AsposeAI enumerando los modelos locales,
   mostrando el nombre del modelo, el tamaño y la marca de tiempo de la última vez
   que se usó, en un ejemplo claro de Python.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

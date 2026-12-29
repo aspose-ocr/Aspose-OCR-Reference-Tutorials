@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Tìm hiểu cách hiển thị thông tin từ AsposeAI bằng cách liệt kê các mô
   hình cục bộ, hiển thị tên mô hình, kích thước và thời gian sử dụng lần cuối trong
   một ví dụ Python rõ ràng.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

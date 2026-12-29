@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Hướng dẫn OCR Python cho thấy cách trích xuất văn bản từ hình ảnh bằng
   Python với Aspose OCR Cloud. Học cách tải hình ảnh để OCR và chuyển đổi hình ảnh
   thành văn bản thuần trong vài phút.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python

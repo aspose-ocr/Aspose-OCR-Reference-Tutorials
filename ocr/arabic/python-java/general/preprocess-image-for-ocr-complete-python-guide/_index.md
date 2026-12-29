@@ -4,7 +4,7 @@ date: 2026-06-28
 description: قم بمعالجة الصورة مسبقًا للتعرف الضوئي على الأحرف باستخدام بايثون لتعزيز
   الدقة. تعلم خط أنابيب كامل لمعالجة الصور مسبقًا، حسّن نتائج التعرف الضوئي على الأحرف،
   واستخرج النص من الصور السيريالية.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

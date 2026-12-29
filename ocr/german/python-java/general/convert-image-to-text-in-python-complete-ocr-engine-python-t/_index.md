@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Bild in Text umwandeln mit Python OCR – ein Schritt‑für‑Schritt‑Python‑OCR‑Beispiel,
   das zeigt, wie man Text aus einem Bild extrahiert und Text aus einer JPG erkennt.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

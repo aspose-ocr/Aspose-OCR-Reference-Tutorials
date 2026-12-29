@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Führen Sie das Modell auf der CPU aus und lernen Sie, den GPU‑Speicherverbrauch
   zu reduzieren, indem Sie GPU‑Schichten in Aspose AI konfigurieren. Schritt‑für‑Schritt‑Anleitung
   mit Codebeispielen.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: 数分でPython OCRを使って画像からテキストを抽出できます。多言語画像OCRや自動言語検出OCR、そしてOCRテキストを正確に抽出する方法をご紹介します。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

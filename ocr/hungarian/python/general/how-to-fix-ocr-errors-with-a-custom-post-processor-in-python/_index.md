@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Hogyan javítsuk az OCR hibákat egy egyedi postprocesszor segítségével
   Pythonban. Tanulja meg, hogyan regisztráljon, tisztítsa meg az OCR szöveget, kezelje
   a strukturált kimenetet, és szabadítsa fel a modell erőforrásait.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

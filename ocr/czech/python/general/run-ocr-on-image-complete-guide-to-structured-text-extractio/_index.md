@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Naučte se, jak spustit OCR na obrázku a extrahovat text s koordináty
   pomocí strukturovaného rozpoznávání OCR. Krok za krokem je zahrnutý Python kód.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

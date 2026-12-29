@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tanulja meg, hogyan végezhet OCR-t Pythonban, és egyszerűen kinyerheti
   a szöveget képből, beolvashatja a szöveget szkennelésből, vagy kinyerheti a szöveget
   számláról egy egyszerű OcrEngine segítségével.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

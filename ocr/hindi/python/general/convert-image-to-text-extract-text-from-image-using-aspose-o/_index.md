@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: इमेज को जल्दी टेक्स्ट में बदलें—जानें कैसे इमेज से टेक्स्ट निकालें और
   Aspose OCR का उपयोग करके Python में PNG से टेक्स्ट पहचानें। चरण‑दर‑चरण गाइड।
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

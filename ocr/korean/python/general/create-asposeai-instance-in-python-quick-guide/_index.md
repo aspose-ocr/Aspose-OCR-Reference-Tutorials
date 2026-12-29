@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Python에서 AsposeAI 인스턴스를 쉽게 생성하세요. 기본 설정과 선택적 로깅 콜백을 사용하여 Aspose AI 라이브러리를
   설정하는 방법을 알아보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Преобразуйте изображение в текст с помощью Python OCR — пошаговый пример
   OCR на Python, показывающий, как извлекать текст из изображения и распознавать текст
   из JPG.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

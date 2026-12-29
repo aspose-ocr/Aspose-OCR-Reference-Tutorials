@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: PythonでローカルのAIモデルを素早く一覧表示します。初期化の確認方法、自動モデルダウンロードのトリガー、モデルディレクトリのチェック方法を、分かりやすいコード例とともに学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

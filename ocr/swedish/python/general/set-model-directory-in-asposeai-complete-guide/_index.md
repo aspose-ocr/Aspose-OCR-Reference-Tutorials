@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Ställ in modellkatalog och ladda ner modeller automatiskt med AsposeAI.
   Lär dig hur du cachelagrar modeller effektivt på bara några steg.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

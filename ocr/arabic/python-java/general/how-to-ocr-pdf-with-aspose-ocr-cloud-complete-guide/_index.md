@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: كيفية التعرف الضوئي على النص في PDF باستخدام Aspose OCR Cloud. تعلم استخراج
   النص من PDF، تحويل صفحة PDF إلى PNG، وحفظ صور صفحات PDF باستخدام Python.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

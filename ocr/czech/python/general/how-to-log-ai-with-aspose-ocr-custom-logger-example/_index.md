@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Naučte se, jak zaznamenávat AI pomocí Aspose OCR s vlastním loggerem.
   Tento průvodce zahrnuje příklad vlastního loggeru, jak importovat Aspose OCR a nastavit
   vlastní logger.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Känn igen handskriven text med Pythons OCR-motor. Lär dig hur du extraherar
   text från en bild, slår på handskriftsläge och snabbt läser handskrivna anteckningar.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

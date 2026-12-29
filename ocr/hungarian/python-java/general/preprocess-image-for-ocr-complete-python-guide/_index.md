@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Előfeldolgozd a képet OCR-hez Pythonban a pontosság növelése érdekében.
   Tanulj meg egy teljes képelőfeldolgozási folyamatot, javítsd az OCR eredményeket,
   és nyerd ki a szöveget cirill betűs képekről.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

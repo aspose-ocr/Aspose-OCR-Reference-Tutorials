@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: วิธีทำหลังการประมวลผลผลลัพธ์ OCR และดึงข้อความพร้อมพิกัด เรียนรู้วิธีแก้ปัญหาแบบขั้นตอนโดยใช้ผลลัพธ์เชิงโครงสร้างและการแก้ไขด้วย
   AI.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

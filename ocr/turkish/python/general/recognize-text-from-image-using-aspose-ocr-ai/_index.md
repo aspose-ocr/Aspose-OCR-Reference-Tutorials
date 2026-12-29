@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Aspose OCR ile görüntüden metin tanıma – OCR için görüntüyü nasıl yükleyeceğinizi
   ve Python’da AI sonrası işleme kullanarak görüntüde OCR nasıl yapacağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

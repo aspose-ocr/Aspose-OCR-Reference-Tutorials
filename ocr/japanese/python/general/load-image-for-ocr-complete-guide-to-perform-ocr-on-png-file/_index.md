@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: aocr を使用したステップバイステップの Python チュートリアルで、OCR 用に画像を読み込み、PNG に対して OCR を実行します。デバッグ、ロギング、ベストプラクティスを学びましょう。
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

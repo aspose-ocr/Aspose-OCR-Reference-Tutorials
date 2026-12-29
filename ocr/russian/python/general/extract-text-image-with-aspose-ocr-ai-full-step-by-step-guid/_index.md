@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Извлечение текста из изображения с помощью Aspose OCR и ИИ. Узнайте,
   как загружать изображение для OCR, повышать точность OCR, исправлять ошибки OCR
   и эффективно освобождать ресурсы ИИ.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

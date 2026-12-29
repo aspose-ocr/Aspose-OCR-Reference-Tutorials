@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何在扫描的PDF上使用OCR，提取PDF文本，运行PDF的OCR，并在几步内将扫描的PDF转换为可搜索的文件。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

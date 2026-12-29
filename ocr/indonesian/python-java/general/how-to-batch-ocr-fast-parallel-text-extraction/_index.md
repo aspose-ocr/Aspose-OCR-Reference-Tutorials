@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: cara melakukan OCR batch secara efisien menggunakan Python—pelajari cara
   mengekstrak teks dari gambar dan konversi OCR PDF dengan pemrosesan paralel.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Laden Sie das Hugging‑Face‑Modell herunter, um die OCR‑Genauigkeit zu
   steigern. Erfahren Sie, wie der KI‑Nachbearbeiter für korrekte Rechtschreibung funktioniert
   und wie Sie OCR‑Ergebnisse in Python verbessern können.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai

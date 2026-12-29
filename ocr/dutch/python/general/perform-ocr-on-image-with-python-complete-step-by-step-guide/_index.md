@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Voer OCR uit op een afbeelding met Python. Leer hoe je een afbeelding
   naar tekst converteert met Python, een afbeelding laadt voor OCR en Cyrillische
   tekst uit een afbeelding haalt in enkele minuten.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

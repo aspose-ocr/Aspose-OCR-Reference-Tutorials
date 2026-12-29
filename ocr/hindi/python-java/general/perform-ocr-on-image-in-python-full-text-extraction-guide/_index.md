@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Python की OCR लाइब्रेरी का उपयोग करके छवि पर OCR करें। सीखें कि छवि से
   टेक्स्ट कैसे पहचानें, JPEG से टेक्स्ट कैसे डिटेक्ट करें, और स्कैन की गई छवि से टेक्स्ट
   को प्रभावी ढंग से निकालें।
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

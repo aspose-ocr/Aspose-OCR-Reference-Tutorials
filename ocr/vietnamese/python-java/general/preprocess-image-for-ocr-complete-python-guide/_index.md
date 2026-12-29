@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Tiền xử lý hình ảnh cho OCR bằng Python để tăng độ chính xác. Học quy
   trình tiền xử lý hình ảnh toàn diện, cải thiện kết quả OCR và trích xuất văn bản
   từ hình ảnh Cyrillic.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

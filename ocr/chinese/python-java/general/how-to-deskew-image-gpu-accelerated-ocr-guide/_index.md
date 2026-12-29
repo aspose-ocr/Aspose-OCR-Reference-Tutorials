@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-02
 description: 学习如何校正图像倾斜并提升图像对比度，以快速获取纯文本。包括逐步的 Python 代码和提取文本的技巧。
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

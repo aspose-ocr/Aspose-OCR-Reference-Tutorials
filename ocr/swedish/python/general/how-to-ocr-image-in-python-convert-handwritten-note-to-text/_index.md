@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hur man OCR:ar en bild i Python och extraherar text från bilden. Lär
   dig att konvertera anteckningar till text med ett Python OCR‑exempel med Aspose
   OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

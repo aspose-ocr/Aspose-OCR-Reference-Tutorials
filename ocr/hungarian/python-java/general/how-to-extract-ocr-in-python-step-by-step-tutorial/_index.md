@@ -4,7 +4,7 @@ date: 2026-04-26
 description: hogyan lehet OCR-t kinyerni képekből Python használatával – egy python
   OCR példa, amely bemutatja, hogyan töltsünk be képet OCR-hez, és hogyan nyerjünk
   ki szöveget egy nyugtából.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

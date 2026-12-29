@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: 이미지를 왜곡 보정하는 방법, 이미지에서 텍스트를 인식하는 방법, 스캔에서 노이즈를 제거하고 스캔된 이미지를 텍스트로 변환하는
   이미지 전처리 파이프라인을 구축하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

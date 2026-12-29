@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: เรียนรู้วิธีตรวจจับภาษาจากภาพและดึงข้อความด้วย OCR ใน Python บทเรียนทีละขั้นตอนที่ครอบคลุมการตรวจจับภาษาอัตโนมัติและการสกัดข้อความ
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

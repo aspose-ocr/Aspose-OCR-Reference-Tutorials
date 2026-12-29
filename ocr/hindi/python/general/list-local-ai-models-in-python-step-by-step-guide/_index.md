@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Python में स्थानीय AI मॉडल जल्दी से सूचीबद्ध करें। प्रारंभिक सत्यापन
   कैसे करें, स्वचालित मॉडल डाउनलोड को ट्रिगर करना, और स्पष्ट कोड उदाहरणों के साथ मॉडल
   डायरेक्टरी की जाँच करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Hoe OCR te gebruiken om handgeschreven tekst in afbeeldingen te herkennen.
   Leer handgeschreven tekst te extraheren, handgeschreven afbeeldingen te converteren
   en snel schone resultaten te krijgen.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

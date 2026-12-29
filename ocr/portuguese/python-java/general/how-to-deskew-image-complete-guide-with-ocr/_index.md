@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Aprenda a corrigir a inclinação de imagens, reconhecer texto a partir
   de imagens e criar um pipeline de pré‑processamento de imagens para remover ruído
   de digitalizações e converter imagens escaneadas em texto.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

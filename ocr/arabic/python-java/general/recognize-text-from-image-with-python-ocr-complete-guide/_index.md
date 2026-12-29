@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: التعرف على النص من الصورة باستخدام محرك OCR بلغة بايثون – تعلم كيفية
   استخراج النص من الإيصال وتحسين دقة OCR في دقائق.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

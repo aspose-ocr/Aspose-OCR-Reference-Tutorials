@@ -4,7 +4,7 @@ date: 2026-03-26
 description: تعلّم كيفية تنفيذ التعرف الضوئي على الأحرف (OCR) في بايثون والتعرف على
   النص من ملفات الصور. يوضح هذا الدليل كيفية استخراج النص من ملفات PNG وتحويل الصورة
   إلى نص بسرعة.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

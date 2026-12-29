@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Ekstrak teks dari gambar Python menggunakan Aspose OCR. Pelajari cara
   mengubah gambar yang dipindai menjadi teks dengan kode async dalam hitungan menit.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text

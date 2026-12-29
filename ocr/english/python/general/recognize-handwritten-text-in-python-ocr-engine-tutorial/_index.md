@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: recognize handwritten text using Python's OCR engine. Learn how to extract
   text from image, turn on handwritten mode, and read handwritten notes quickly.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

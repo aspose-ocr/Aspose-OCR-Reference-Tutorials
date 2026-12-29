@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: 使用 Aspose AI 快速載入 Python 的 GGUF 模型，並學習在配置 Hugging Face 模型時如何提升模型上下文大小，以達致最佳效能。
-draft: false
+draft: true
 keywords:
 - load gguf model python
 - increase model context size

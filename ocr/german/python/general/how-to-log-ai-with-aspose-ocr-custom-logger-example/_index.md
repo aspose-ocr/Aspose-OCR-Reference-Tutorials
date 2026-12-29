@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Erfahren Sie, wie Sie KI mit Aspose OCR und einem benutzerdefinierten
   Logger protokollieren. Dieser Leitfaden behandelt ein Beispiel für einen benutzerdefinierten
   Logger, wie man Aspose OCR importiert und den benutzerdefinierten Logger einstellt.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

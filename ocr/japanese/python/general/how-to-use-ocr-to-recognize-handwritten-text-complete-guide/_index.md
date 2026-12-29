@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-28
 description: 画像内の手書きテキストを認識するためのOCRの使い方。手書きテキストの抽出、手書き画像の変換、そして迅速にきれいな結果を得る方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

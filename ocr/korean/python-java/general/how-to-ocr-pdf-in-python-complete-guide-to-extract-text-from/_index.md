@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Python에서 PDF 파일을 OCR하는 방법, PDF에서 텍스트를 추출하는 방법, 스트림 기반 접근 방식을 사용해 PDF를
   텍스트로 변환하는 방법을 배워보세요. 스캔된 PDF를 처리하기 위한 간단한 단계.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

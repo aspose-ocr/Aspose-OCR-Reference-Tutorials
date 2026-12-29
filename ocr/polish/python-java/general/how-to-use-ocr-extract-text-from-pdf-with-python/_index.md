@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: jak używać OCR na zeskanowanych PDF-ach, wyodrębniać tekst z PDF, uruchamiać
   OCR w PDF i konwertować zeskanowany PDF na pliki przeszukiwalne w kilku krokach
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

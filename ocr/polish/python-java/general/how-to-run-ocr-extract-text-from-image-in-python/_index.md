@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Jak uruchomić OCR na pliku PNG i wyodrębnić tekst z obrazu przy użyciu
   własnego słownika w celu zwiększenia dokładności OCR. Dowiedz się, jak szybko wczytać
   obraz do OCR.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Ismerje fel a kézírásos szöveget a Python OCR motorjával. Tanulja meg,
   hogyan lehet szöveget kinyerni a képből, bekapcsolni a kézírási módot, és gyorsan
   elolvasni a kézírásos jegyzeteket.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

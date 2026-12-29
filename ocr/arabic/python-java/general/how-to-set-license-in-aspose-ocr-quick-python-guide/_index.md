@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: تعلم كيفية تعيين الترخيص في Aspose OCR وكيفية التحقق من صحة الترخيص باستخدام
   برنامج Python مختصر. اتبع التعليمات خطوة بخطوة لتفعيل سهل وخالٍ من المتاعب.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

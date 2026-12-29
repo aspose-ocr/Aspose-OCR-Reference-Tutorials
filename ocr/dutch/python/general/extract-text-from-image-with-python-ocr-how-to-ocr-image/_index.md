@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Tekst uit een afbeelding extraheren met de aocr‑bibliotheek van Python.
   Leer hoe je een afbeelding OCR't, een afbeelding laadt voor OCR, en speciale tekens
   herkent in slechts een paar regels.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

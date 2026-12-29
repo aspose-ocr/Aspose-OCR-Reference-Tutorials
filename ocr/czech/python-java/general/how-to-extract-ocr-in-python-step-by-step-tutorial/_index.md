@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: jak extrahovat OCR z obrázků pomocí Pythonu – příklad OCR v Pythonu,
   který ukazuje, jak načíst obrázek pro OCR a extrahovat text z účtenky.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

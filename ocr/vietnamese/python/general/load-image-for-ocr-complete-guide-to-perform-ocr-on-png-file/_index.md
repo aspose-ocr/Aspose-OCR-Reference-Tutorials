@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Tải ảnh để OCR và thực hiện OCR trên PNG với hướng dẫn Python từng bước
   sử dụng aocr. Học cách gỡ lỗi, ghi log và các thực tiễn tốt nhất.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

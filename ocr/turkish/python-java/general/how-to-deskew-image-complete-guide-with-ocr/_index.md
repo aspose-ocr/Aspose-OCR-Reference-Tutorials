@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Görüntünün eğriliğini nasıl düzelteceğinizi, görüntüden metni nasıl tanıyacağınızı
   öğrenin ve taramadan gelen gürültüyü kaldırmak ve taranmış görüntüyü metne dönüştürmek
   için bir görüntü ön işleme hattı oluşturun.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

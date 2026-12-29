@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Trích xuất văn bản từ hình ảnh bằng Python OCR. Tìm hiểu cách tải hình
   ảnh cho OCR, thực hiện OCR trong Python và chuyển đổi biên lai sang JSON trong vài
   bước đơn giản.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

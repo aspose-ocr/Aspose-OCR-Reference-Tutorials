@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Cách thiết lập ngôn ngữ trong Aspose OCR Python và trích xuất văn bản
   từ hình ảnh bằng từ điển tùy chỉnh. Hướng dẫn từng bước cho các nhà phát triển.
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image

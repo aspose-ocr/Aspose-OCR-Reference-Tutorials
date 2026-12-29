@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Διαμορφώστε το μοντέλο Aspose OCR και μάθετε πώς να ενεργοποιήσετε την
   αυτόματη λήψη του μοντέλου σε Python. Αναλυτικός οδηγός βήμα‑βήμα με πλήρη κώδικα
   και συμβουλές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Ekstrak teks dari gambar menggunakan Python OCR. Pelajari cara mengenali
   teks dari gambar, memuat gambar untuk OCR, dan mengatur bahasa OCR dalam beberapa
   baris saja.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Python में ऑटो‑रोटेट, बाइनराइज़ेशन और डीनॉइज़िंग के साथ OCR के लिए छवि
   को प्रीप्रोसेस करें। OCR इंजन का उपयोग करके संरचित JSON आउटपुट प्राप्त करें।
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

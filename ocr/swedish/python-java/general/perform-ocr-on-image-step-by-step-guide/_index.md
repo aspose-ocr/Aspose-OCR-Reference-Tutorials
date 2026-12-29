@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Utför OCR på en bild för att snabbt extrahera text från bilden. Lär dig
   hur du laddar bilden för OCR, skapar OCR-motorn och förbättrar OCR‑noggrannheten
   med språkalternativ.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

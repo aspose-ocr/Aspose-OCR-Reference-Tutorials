@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Szybko wczytaj OCR obrazu w Pythonie. Dowiedz się, jak stworzyć silnik
   OCR, obsługiwać błędy i wyodrębniać tekst w instrukcji krok po kroku.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

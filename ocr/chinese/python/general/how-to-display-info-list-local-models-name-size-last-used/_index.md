@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 学习如何通过列出本地模型、显示模型名称、大小和最近使用时间戳，在清晰的 Python 示例中展示 AsposeAI 的信息。
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

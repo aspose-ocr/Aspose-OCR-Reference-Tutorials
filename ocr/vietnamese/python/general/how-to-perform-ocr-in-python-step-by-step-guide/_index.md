@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Cách thực hiện OCR và chuyển đổi hình ảnh thành văn bản nhanh chóng.
   Tìm hiểu cách nhận dạng ký tự đặc biệt, trích xuất văn bản từ hình ảnh và tải hình
   ảnh cho OCR với một ví dụ Python đầy đủ.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

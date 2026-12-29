@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Rozpoznávejte ručně psaný text rychle pomocí Aocr. Naučte se, jak povolit
   doplněk pro ručně psaný text, načíst obrázek pro OCR a extrahovat text z obrázku.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

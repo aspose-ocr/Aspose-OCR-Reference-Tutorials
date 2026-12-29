@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Ekstrak teks dari gambar menggunakan OCR Python. Pelajari cara memuat
   gambar untuk OCR, melakukan OCR di Python, dan mengonversi struk menjadi JSON dalam
   beberapa langkah sederhana.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

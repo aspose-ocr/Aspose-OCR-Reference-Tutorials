@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: CPU पर मॉडल चलाएँ और Aspose AI में GPU लेयर्स को कॉन्फ़िगर करके GPU मेमोरी
   उपयोग को कम करना सीखें। कोड स्निपेट्स के साथ चरण‑दर‑चरण गाइड।
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

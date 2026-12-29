@@ -4,7 +4,7 @@ date: 2026-06-25
 description: استخراج النص من الصور باستخدام مكتبة Python aocr – تعلم التعرف الضوئي
   على الحروف (OCR) الدفعي، ضبط وضعية التعرف على النص المطبوع، وإضافة معالج ما بعد
   الذكاء الاصطناعي.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

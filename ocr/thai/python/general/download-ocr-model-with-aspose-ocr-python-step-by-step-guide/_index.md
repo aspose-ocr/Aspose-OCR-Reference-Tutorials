@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: ดาวน์โหลดโมเดล OCR อย่างรวดเร็วด้วย Aspose OCR Python. เรียนรู้วิธีตั้งค่าไดเรกทอรีโมเดล,
   กำหนดเส้นทางโมเดล, และวิธีดาวน์โหลดโมเดลในไม่กี่บรรทัด.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model

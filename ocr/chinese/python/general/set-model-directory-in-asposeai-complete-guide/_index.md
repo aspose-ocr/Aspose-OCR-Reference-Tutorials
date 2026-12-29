@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 使用 AsposeAI 设置模型目录并自动下载模型。了解如何仅通过几个步骤高效缓存模型。
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

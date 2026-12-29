@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Define la región de interés en OCR para extraer texto en español de tarjetas
   de identificación. Aprende cómo cargar la imagen para OCR y especificar la ROI de
   manera eficiente.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

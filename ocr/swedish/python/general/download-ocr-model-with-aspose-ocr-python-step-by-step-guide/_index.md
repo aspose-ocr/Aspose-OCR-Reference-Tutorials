@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Ladda ner OCR-modell snabbt med Aspose OCR Python. Lär dig hur du ställer
   in modellkatalog, konfigurerar modellens sökväg och hur du laddar ner modellen på
   några rader.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model

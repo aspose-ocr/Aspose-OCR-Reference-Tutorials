@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Dakikalar içinde Python OCR ile görüntüden metin çıkarın. Çok dilli görüntü
   OCR'ını keşfedin, otomatik dil tespiti OCR'ını ve OCR metnini doğru bir şekilde
   nasıl çıkaracağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

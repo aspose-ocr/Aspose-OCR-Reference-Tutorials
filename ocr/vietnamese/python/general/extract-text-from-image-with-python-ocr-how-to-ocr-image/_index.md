@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Trích xuất văn bản từ hình ảnh bằng thư viện aocr của Python. Tìm hiểu
   cách OCR hình ảnh, tải hình ảnh cho OCR và nhận dạng các ký tự đặc biệt chỉ trong
   vài dòng.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

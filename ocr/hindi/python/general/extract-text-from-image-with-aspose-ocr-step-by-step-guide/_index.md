@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Aspose OCR का उपयोग करके Python में OCR त्रुटियों को सुधारना और छवि से
   टेक्स्ट निकालना सीखें। यह गाइड दिखाता है कि OCR के लिए छवि कैसे लोड करें और परिणामों
   को साफ़ करें।
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Cómo ejecutar OCR en un archivo PNG y extraer texto de la imagen con
   un diccionario personalizado para mejorar la precisión del OCR. Aprende a cargar
   la imagen para OCR rápidamente.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

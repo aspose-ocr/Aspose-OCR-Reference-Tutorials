@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Come utilizzare l'OCR in Python per convertire rapidamente i file TIFF
   in testo. Scopri i passaggi della libreria OCR per Python per estrarre testo dalle
   immagini TIFF e creare un motore OCR in Python.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - ocr library python

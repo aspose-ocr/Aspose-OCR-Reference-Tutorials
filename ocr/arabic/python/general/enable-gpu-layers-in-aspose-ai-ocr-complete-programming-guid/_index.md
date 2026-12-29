@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: تمكين طبقات GPU لتسريع Aspose AI OCR. تعلّم كيفية تنزيل النموذج من HuggingFace،
   وتكوين نموذج LLM، وتحسين دقة OCR باستخدام المعالجة اللاحقة.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace

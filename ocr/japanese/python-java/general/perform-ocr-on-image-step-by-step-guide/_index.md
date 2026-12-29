@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-18
 description: 画像に対してOCRを実行し、テキストを素早く抽出します。OCR用に画像を読み込む方法、OCRエンジンの作成方法、そして言語オプションでOCR精度を向上させる方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

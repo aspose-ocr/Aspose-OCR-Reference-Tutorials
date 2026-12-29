@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: 如何使用 Aspose OCR 校正 OCR 輸出並對圖像執行 OCR，然後使用 Hugging Face 模型修正錯誤。學習如何識別文字並載入圖像以進行
   OCR。
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

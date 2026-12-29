@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: التعرف على النص المكتوب بخط اليد في بايثون باستخدام aocr – دليل خطوة
   بخطوة لتحويل الملاحظات المكتوبة بخط اليد وإجراء OCR على الصورة.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

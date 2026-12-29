@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Tekst extraheren uit afbeelding met Python en Aspose OCR. Leer hoe je
   een gescande afbeelding naar tekst kunt converteren met asynchrone code in slechts
   enkele minuten.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text

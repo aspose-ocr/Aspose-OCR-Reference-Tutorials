@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Jak provádět OCR rychle a přesně. Naučte se spustit OCR na dokumentu,
   extrahovat text z TIFF, načíst obrázek pro OCR a nastavit jazyk OCR v Pythonu.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

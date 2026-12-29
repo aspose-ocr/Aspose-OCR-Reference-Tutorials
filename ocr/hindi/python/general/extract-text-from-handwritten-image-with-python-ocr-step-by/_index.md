@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python OCR का उपयोग करके हस्तलिखित छवि से टेक्स्ट निकालें। सीखें कि कैसे
   हस्तलिखित फोटो को तेज़ी और भरोसेमंद तरीके से टेक्स्ट में बदलें।
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Tarama yapılan PDF'lerde OCR kullanma, PDF'den metin çıkarma, PDF'de
   OCR çalıştırma ve taranmış PDF'yi birkaç adımda aranabilir dosyalara dönüştürme.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

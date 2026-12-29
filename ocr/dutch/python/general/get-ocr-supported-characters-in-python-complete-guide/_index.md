@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Krijg snel OCR‑ondersteunde tekens met de aocr‑bibliotheek. Leer hoe
   je OCR‑tekens kunt opsommen, talen kunt instellen en je OCR‑engine in Python kunt
   debuggen.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

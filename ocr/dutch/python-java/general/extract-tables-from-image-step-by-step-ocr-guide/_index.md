@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tabellen uit een afbeelding extraheren en de afbeelding omzetten naar
   een spreadsheet met Python OCR. Leer hoe je een afbeelding laadt voor OCR, tabellen
   leest en tabelgegevens extraheert.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

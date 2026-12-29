@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: как извлечь OCR из изображений с помощью Python – пример OCR на Python,
   показывающий, как загрузить изображение для OCR и извлечь текст из чека.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

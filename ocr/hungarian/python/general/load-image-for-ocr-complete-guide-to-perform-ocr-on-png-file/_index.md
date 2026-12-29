@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Tölts be képet OCR-hez, és végezz OCR-t PNG-n egy lépésről‑lépésre Python
   oktatóval az aocr használatával. Tanulj hibakeresést, naplózást és a legjobb gyakorlatokat.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

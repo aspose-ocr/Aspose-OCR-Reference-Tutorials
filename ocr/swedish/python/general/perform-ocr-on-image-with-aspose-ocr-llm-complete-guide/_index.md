@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Utför OCR på bild med Aspose OCR och en Hugging Face‑modell. Lär dig
   hur du laddar ner Hugging Face‑modellen, extraherar text från en faktura och frigör
   GPU‑resurser.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

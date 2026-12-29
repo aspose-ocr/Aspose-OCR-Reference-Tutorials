@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Hoe AI snel te initialiseren, automatische download in te schakelen,
   het modelpad in te stellen en GPU‑lagen te configureren in Python met AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

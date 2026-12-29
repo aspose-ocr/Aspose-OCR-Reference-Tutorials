@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Pelajari cara mengunduh model HuggingFace Python dan mengekstrak teks
   dari gambar Python sambil meningkatkan akurasi OCR Python dengan Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - download huggingface model python
 - extract text from image python

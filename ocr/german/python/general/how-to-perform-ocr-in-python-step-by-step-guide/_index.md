@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Wie man OCR durchführt und Bilder schnell in Text umwandelt. Lernen Sie,
   Sonderzeichen zu erkennen, Text aus Bildern zu extrahieren und Bilder für OCR zu
   laden – mit einem vollständigen Python‑Beispiel.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

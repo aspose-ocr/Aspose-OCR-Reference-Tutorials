@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Extrair tabelas de imagem e converter a imagem em planilha usando OCR
   em Python. Aprenda como carregar a imagem para OCR, ler tabelas e extrair os dados
   da tabela.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

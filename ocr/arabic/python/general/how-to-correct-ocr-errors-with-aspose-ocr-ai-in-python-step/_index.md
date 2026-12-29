@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: كيفية تصحيح أخطاء OCR باستخدام Aspose OCR AI في بايثون – نموذج int8 سريع
   وتصحيح Qwen2.5 الدقيق موضح للمطورين.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing

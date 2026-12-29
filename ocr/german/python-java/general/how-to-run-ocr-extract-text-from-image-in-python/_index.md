@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Wie man OCR auf einer PNG‑Datei ausführt und Text aus dem Bild mit einem
   benutzerdefinierten Wörterbuch für verbesserte OCR‑Genauigkeit extrahiert. Lernen
   Sie, das Bild für OCR schnell zu laden.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

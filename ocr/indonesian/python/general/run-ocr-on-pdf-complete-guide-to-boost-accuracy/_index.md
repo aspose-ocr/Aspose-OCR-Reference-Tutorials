@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Pelajari cara menjalankan OCR pada PDF dan meningkatkan akurasi OCR menggunakan
   model Hugging Face. Penyiapan langkah demi langkah, memuat PDF untuk OCR, dan mengonfigurasi
   model Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

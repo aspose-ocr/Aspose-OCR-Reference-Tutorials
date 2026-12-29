@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Πώς να εκτελέσετε OCR σε μια σαρωμένη φόρμα, μάθετε πώς να προεπεξεργαστείτε
   την εικόνα για να μειώσετε τον θόρυβο και να εξάγετε κείμενο από την εικόνα γρήγορα.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

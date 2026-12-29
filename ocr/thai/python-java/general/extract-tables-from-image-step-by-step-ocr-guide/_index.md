@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: ดึงตารางจากภาพและแปลงภาพเป็นสเปรดชีตโดยใช้ Python OCR. เรียนรู้วิธีโหลดภาพสำหรับ
   OCR, อ่านตารางและดึงข้อมูลตาราง.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

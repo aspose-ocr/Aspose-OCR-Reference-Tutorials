@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Läs in bild för OCR och utför OCR på PNG med en steg‑för‑steg Python‑handledning
   som använder aocr. Lär dig felsökning, loggning och bästa praxis.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

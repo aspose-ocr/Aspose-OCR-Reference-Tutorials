@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Обрабатывайте рукописные заметки в Python с помощью Aspose OCR — узнайте,
   как быстро извлекать текст из JPG‑изображений.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

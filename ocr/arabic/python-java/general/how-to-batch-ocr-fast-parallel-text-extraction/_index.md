@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: كيفية تنفيذ التعرف الضوئي على الأحرف (OCR) على دفعات بكفاءة باستخدام
   بايثون — تعلم استخراج النص من الصور وتحويل ملفات PDF إلى OCR باستخدام المعالجة المتوازية.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

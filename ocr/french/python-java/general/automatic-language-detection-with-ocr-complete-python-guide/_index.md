@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Détection automatique de la langue dans l’OCR simplifiée. Apprenez comment
   charger une image OCR, activer la détection automatique de la langue et reconnaître
   le texte de l’image en quelques étapes seulement.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

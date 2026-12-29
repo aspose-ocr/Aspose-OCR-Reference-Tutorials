@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Proses catatan tulisan tangan di Python menggunakan Aspose OCR – pelajari
   cara mengekstrak teks dari gambar jpg dengan cepat.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

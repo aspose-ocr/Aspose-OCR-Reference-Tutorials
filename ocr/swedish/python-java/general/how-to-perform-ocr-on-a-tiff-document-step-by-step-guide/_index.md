@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Hur man utför OCR snabbt och exakt. Lär dig att köra OCR på dokument,
   extrahera text från tiff, ladda bild för OCR och ställa in OCR-språk i Python.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

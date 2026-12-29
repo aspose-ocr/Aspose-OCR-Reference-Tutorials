@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Naučte se, jak odstranit zkosení obrázku a zvýšit kontrast, abyste rychle
   získali prostý text. Obsahuje krok za krokem Python kód a tipy pro extrakci textu.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

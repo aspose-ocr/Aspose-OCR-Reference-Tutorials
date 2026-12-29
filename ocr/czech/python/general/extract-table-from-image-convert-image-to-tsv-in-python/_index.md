@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Extrahujte tabulku z obrázku pomocí Python OCR. Naučte se, jak extrahovat
   tabulku, převést obrázek na TSV a ovládnout techniky OCR tabulky v Pythonu.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

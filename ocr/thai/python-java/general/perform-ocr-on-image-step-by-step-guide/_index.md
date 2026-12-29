@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: ทำ OCR บนรูปภาพเพื่อดึงข้อความจากรูปภาพอย่างรวดเร็ว เรียนรู้วิธีโหลดรูปภาพสำหรับ
   OCR สร้างเครื่องมือ OCR และปรับปรุงความแม่นยำของ OCR ด้วยตัวเลือกภาษา
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

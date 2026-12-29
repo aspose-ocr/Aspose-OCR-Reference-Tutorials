@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: extraia texto de imagens usando OCR em Python. Aprenda detecção automática
   de idioma, processamento paralelo e reconhecimento em lote em um tutorial conciso.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: วิธีเริ่มต้น AI อย่างรวดเร็ว, เปิดใช้งานการดาวน์โหลดอัตโนมัติ, ตั้งค่าเส้นทางโมเดล,
   และกำหนดค่าชั้น GPU ใน Python โดยใช้ AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

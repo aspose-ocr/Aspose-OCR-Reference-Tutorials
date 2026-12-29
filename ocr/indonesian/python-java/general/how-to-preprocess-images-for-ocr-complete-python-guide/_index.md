@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Cara memproses gambar untuk OCR menggunakan Python. Pelajari cara membinarisasi
   gambar dengan Otsu, cara memperbaiki kemiringan dokumen yang dipindai, dan meningkatkan
   akurasi OCR untuk teks berbahasa Jerman.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

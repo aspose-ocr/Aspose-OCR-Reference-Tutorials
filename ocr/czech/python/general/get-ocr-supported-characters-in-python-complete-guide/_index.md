@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Získejte rychle podporované znaky OCR pomocí knihovny aocr. Naučte se,
   jak vypsat znaky OCR, nastavit jazyky a ladit svůj OCR engine v Pythonu.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: تعلم كيفية تشغيل OCR على الصورة، تنزيل نموذج Hugging Face تلقائيًا، تنظيف
   نص OCR وتكوين نموذج LLM في بايثون باستخدام Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - download hugging face model

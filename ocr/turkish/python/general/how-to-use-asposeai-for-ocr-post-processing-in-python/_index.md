@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: AsposeAI'yi otomatik model indirme ve özel bir post‑işlemci ile OCR sonuçlarını
   işlemek için nasıl kullanılır. Tam kodla her adımı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

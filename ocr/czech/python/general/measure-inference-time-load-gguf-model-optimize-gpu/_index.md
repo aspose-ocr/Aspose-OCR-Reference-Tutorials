@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Naučte se, jak měřit dobu inference v Pythonu, načíst model GGUF z Hugging
   Face a optimalizovat využití GPU pro rychlejší výsledky.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model

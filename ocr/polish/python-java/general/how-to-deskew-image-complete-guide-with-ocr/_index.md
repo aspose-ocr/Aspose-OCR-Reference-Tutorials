@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Naucz się prostować obraz, rozpoznawać tekst z obrazu i budować pipeline
   przetwarzania obrazu, aby usuwać szumy ze skanu oraz konwertować zeskanowany obraz
   na tekst.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

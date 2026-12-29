@@ -4,7 +4,7 @@ date: 2026-06-16
 description: OCR'de ilgi bölgesini tanımlayarak kimlik kartlarından İspanyolca metni
   çıkarın. OCR için görüntüyü nasıl yükleyeceğinizi ve ROI'yi verimli bir şekilde
   nasıl belirleyeceğinizi öğrenin.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

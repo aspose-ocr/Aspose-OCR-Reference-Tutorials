@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Cara menjalankan OCR pada file PNG dan mengekstrak teks dari gambar dengan
   kamus khusus untuk meningkatkan akurasi OCR. Pelajari cara memuat gambar untuk OCR
   dengan cepat.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

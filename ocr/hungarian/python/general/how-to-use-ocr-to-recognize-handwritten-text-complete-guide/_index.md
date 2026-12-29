@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Hogyan használjunk OCR-t a képekben lévő kézírásos szöveg felismerésére.
   Tanulja meg a kézírásos szöveg kinyerését, a kézírásos kép átalakítását, és gyorsan
   tiszta eredményeket érjen el.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

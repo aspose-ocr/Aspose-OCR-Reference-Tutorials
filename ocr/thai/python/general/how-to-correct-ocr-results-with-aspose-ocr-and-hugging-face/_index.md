@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: วิธีแก้ไขผลลัพธ์ OCR และทำ OCR บนภาพโดยใช้ Aspose OCR จากนั้นใช้โมเดล
   Hugging Face เพื่อแก้ไขข้อผิดพลาด เรียนรู้วิธีจดจำข้อความและโหลดภาพสำหรับ OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

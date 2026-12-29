@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Automatic language detection in OCR made easy. Learn how to load image
   OCR, enable auto language detection, and recognize text image in just a few steps.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

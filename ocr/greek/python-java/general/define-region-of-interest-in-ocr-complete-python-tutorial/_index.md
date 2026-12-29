@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Ορίστε την περιοχή ενδιαφέροντος (ROI) στην OCR για την εξαγωγή ισπανικού
   κειμένου από ταυτότητες. Μάθετε πώς να φορτώνετε εικόνα για OCR και να καθορίζετε
   την ROI αποδοτικά.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

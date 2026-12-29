@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Aspose OCR मॉडल को कॉन्फ़िगर करें और पायथन में मॉडल ऑटो‑डownload को सक्षम
   करने का तरीका सीखें। पूर्ण कोड और टिप्स के साथ चरण‑दर‑चरण ट्यूटोरियल।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

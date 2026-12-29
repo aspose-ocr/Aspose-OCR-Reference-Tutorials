@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python에서 OCR을 수행하는 방법을 배우고, 간단한 OcrEngine을 사용하여 이미지에서 텍스트를 쉽게 추출하고, 스캔에서
   텍스트를 읽으며, 청구서에서 텍스트를 추출하세요.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

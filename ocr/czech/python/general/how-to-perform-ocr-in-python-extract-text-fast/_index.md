@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Naučte se provádět OCR v Pythonu a snadno extrahovat text z obrázku,
   číst text ze skenu nebo extrahovat text z faktury pomocí jednoduchého OcrEngine.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

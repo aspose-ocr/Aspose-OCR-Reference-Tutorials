@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Πώς να εξάγετε κείμενο PDF χρησιμοποιώντας OCR. Μάθετε πώς να φορτώνετε
   το PDF ως εικόνα, να αναγνωρίζετε το κείμενο του PDF και να εξάγετε το κείμενο από
   το PDF με ένα απλό παράδειγμα σε Python.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

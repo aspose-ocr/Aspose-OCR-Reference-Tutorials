@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: Leer hoe je OCR‑resources vrijgeeft en hoe je AI‑modellen op de schijf
   kunt weergeven met Aspose OCR AI in Python. Snelle, volledige gids voor ontwikkelaars.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

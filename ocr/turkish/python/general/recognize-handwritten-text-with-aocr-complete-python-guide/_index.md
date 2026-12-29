@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Aocr kullanarak el yazısı metni hızlı bir şekilde tanıyın. El yazısı
   eklentisini nasıl etkinleştireceğinizi, OCR için görüntüyü nasıl yükleyeceğinizi
   ve görüntüden metni nasıl çıkaracağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

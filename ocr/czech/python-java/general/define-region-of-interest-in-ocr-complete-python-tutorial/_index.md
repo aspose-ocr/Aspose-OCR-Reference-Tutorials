@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Definujte oblast zájmu v OCR pro extrakci španělského textu z občanských
   průkazů. Naučte se, jak načíst obrázek pro OCR a efektivně specifikovat oblast zájmu.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

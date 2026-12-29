@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Как исправить вывод OCR и выполнить OCR изображения с помощью Aspose
   OCR, а затем использовать модель Hugging Face для исправления ошибок. Узнайте, как
   распознавать текст и загружать изображение для OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

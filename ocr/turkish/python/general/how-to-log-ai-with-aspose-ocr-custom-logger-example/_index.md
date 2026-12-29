@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Aspose OCR ile özel bir günlükleyici kullanarak AI'yi nasıl kaydedeceğinizi
   öğrenin. Bu kılavuz, özel bir günlükleyici örneğini, Aspose OCR'yi nasıl içe aktaracağınızı
   ve özel günlükleyiciyi nasıl ayarlayacağınızı kapsar.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Szöveg kinyerése képből Pythonban az Aspose OCR segítségével. Tanulja
   meg, hogyan konvertálhat beolvasott képet szöveggé aszinkron kóddal néhány perc
   alatt.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text

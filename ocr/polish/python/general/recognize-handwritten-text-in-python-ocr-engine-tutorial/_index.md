@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Rozpoznawaj odręczny tekst za pomocą silnika OCR w Pythonie. Dowiedz
   się, jak wyodrębnić tekst z obrazu, włączyć tryb odręczny i szybko odczytywać notatki
   odręczne.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

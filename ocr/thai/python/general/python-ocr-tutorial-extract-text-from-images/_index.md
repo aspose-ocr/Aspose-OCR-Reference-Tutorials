@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: บทเรียน OCR ด้วย Python แสดงวิธีดึงข้อความจากรูปภาพด้วย Aspose OCR Cloud
   เรียนรู้การโหลดรูปภาพสำหรับ OCR และแปลงรูปภาพเป็นข้อความธรรมดาในไม่กี่นาที
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Definiera intresseområde i OCR för att extrahera spansk text från ID‑kort.
   Lär dig hur du laddar bild för OCR och specificerar ROI effektivt.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

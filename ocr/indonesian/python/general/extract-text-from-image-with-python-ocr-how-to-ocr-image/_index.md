@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Ekstrak teks dari gambar menggunakan pustaka aocr Python. Pelajari cara
   melakukan OCR pada gambar, memuat gambar untuk OCR, dan mengenali karakter khusus
   hanya dalam beberapa baris.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

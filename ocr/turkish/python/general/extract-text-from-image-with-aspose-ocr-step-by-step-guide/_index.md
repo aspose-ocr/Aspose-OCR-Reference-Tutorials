@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Aspose OCR'i Python'da kullanarak OCR hatalarını nasıl düzelteceğinizi
   ve görüntüden metin nasıl çıkaracağınızı öğrenin. Bu kılavuz, OCR için görüntünün
   nasıl yükleneceğini ve sonuçların nasıl temizleneceğini gösterir.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Как быстро и надёжно создать OCR. Научитесь извлекать текст из изображения,
   загружать изображение для OCR и выполнять OCR на PNG с пользовательским словарём.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

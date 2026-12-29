@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Как вывести список моделей в Aspose OCR AI с помощью Python — узнайте,
   как получить путь к модели, проверить установленные модели и получить список моделей
   в Python за секунды.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

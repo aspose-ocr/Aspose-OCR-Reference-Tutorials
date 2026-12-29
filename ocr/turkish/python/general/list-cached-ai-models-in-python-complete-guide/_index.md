@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Python'da AI SDK'sını kullanarak önbelleğe alınmış AI modellerini nasıl
   listeleyeceğinizi öğrenin. Model önbellek dizinini almayı ve yerel AI modellerini
   verimli bir şekilde yönetmeyi içeren adımları içerir.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

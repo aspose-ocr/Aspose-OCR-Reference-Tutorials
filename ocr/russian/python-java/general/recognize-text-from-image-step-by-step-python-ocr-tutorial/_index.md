@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Быстро распознавайте текст на изображении, изучив, как загружать изображение
   для OCR и извлекать данные из определённого региона. Следуйте этому практическому
   руководству.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

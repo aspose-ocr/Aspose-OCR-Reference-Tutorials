@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Wie man OCR effizient stapelweise mit Python durchführt – lerne, Text
   aus Bildern und PDFs zu extrahieren und OCR‑Konvertierung mit Parallelverarbeitung.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

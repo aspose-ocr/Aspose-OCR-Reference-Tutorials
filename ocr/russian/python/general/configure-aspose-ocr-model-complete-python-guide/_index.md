@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Настройте модель Aspose OCR и узнайте, как включить автоматическую загрузку
   модели в Python. Пошаговое руководство с полным кодом и советами.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

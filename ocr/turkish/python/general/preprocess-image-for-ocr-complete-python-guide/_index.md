@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Python'da OCR için otomatik döndürme, ikilileştirme ve gürültü giderme
   ile görüntüyü ön işleme. Bir OCR motoru kullanarak yapılandırılmış JSON çıktısı
   alın.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

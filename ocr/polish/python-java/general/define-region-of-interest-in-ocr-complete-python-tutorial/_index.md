@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Zdefiniuj obszar zainteresowania w OCR, aby wyodrębnić hiszpański tekst
   z dowodów tożsamości. Dowiedz się, jak załadować obraz do OCR i efektywnie określić
   ROI.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

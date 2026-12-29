@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Tìm hiểu cách phát hiện ngôn ngữ từ hình ảnh và trích xuất văn bản bằng
   OCR trong Python. Hướng dẫn từng bước bao gồm phát hiện ngôn ngữ tự động và trích
   xuất văn bản.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Python에서 AI SDK를 사용해 캐시된 AI 모델을 나열하는 방법을 배웁니다. 모델 캐시 디렉터리를 가져오는 단계와 로컬
   AI 모델을 효율적으로 관리하는 방법을 포함합니다.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-18
 description: 對圖像執行 OCR，從相片中提取手寫文字。了解如何將手寫圖像轉換、從 jpg 提取文字，以及從相片識別文字。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

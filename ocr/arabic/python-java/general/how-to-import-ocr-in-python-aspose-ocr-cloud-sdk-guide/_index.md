@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: كيفية استيراد OCR في بايثون باستخدام Aspose OCR Cloud SDK. تعلم تثبيت
   SDK وعرض إصداره بسرعة.
-draft: false
+draft: true
 keywords:
 - how to import ocr
 - Aspose OCR Cloud SDK

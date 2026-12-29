@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: распознавать рукописный текст в Python с помощью aocr — пошаговое руководство
   по преобразованию рукописных заметок и выполнению OCR на изображении.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

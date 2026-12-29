@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Chuyển đổi hình ảnh thành văn bản nhanh chóng—tìm hiểu cách trích xuất
   văn bản từ hình ảnh và nhận dạng văn bản từ PNG bằng Aspose OCR trong Python. Hướng
   dẫn từng bước.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

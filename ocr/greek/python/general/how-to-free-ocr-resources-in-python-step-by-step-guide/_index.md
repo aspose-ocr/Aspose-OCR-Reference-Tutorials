@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Μάθετε πώς να ελευθερώνετε πόρους OCR και πώς να καταγράφετε τα μοντέλα
   AI στο δίσκο χρησιμοποιώντας το Aspose OCR AI σε Python. Γρήγορος, πλήρης οδηγός
   για προγραμματιστές.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

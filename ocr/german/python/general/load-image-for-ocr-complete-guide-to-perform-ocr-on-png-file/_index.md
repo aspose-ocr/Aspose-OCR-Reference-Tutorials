@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Bild für OCR laden und OCR auf PNG mit einem Schritt‑für‑Schritt-Python‑Tutorial
   unter Verwendung von aocr durchführen. Lernen Sie Debugging, Logging und bewährte
   Methoden.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

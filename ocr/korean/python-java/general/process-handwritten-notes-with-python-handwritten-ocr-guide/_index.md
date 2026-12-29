@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR을 사용하여 Python에서 손글씨 메모를 처리하세요 – JPG 이미지에서 텍스트를 빠르게 추출하는 방법을
   배워보세요.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

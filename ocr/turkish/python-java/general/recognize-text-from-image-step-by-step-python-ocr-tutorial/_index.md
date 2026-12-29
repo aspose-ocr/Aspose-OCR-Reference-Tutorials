@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Görüntüden metni hızlıca tanıyın; OCR için görüntüyü nasıl yükleyeceğinizi
   öğrenerek ve belirli bir bölgeden veri çıkararak. Bu uygulamalı rehberi izleyin.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

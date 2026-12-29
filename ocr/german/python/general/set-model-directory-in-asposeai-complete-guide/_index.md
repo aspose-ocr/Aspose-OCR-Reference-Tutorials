@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Legen Sie das Modelldirectory fest und laden Sie Modelle automatisch
   mit AsposeAI herunter. Erfahren Sie, wie Sie Modelle in nur wenigen Schritten effizient
   zwischenspeichern.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

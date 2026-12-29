@@ -4,7 +4,7 @@ date: 2026-03-18
 description: قم بإجراء التعرف الضوئي على الأحرف (OCR) على الصورة لاستخراج النص من
   الصورة بسرعة. تعلم كيفية تحميل الصورة للتعرف الضوئي على الأحرف، وإنشاء محرك OCR،
   وتحسين دقة OCR باستخدام خيارات اللغة.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

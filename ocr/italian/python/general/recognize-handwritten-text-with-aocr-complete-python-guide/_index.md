@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Riconosci rapidamente il testo scritto a mano usando Aocr. Scopri come
   abilitare l'add‑on per la scrittura a mano, caricare un'immagine per l'OCR ed estrarre
   il testo dall'immagine.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

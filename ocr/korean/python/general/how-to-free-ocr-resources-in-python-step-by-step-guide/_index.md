@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: Python에서 Aspose OCR AI를 사용하여 OCR 리소스를 해제하고 디스크에 있는 AI 모델을 나열하는 방법을 배웁니다.
   개발자를 위한 빠르고 완전한 가이드.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

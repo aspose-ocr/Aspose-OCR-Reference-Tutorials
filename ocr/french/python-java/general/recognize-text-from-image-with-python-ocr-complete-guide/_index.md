@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Reconnaître le texte d’une image à l’aide d’un moteur OCR Python – apprenez
   à extraire le texte d’un reçu et à améliorer la précision de l’OCR en quelques minutes.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

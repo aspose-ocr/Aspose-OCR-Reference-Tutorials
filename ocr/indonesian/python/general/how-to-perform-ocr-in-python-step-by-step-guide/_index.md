@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Cara melakukan OCR dan mengonversi gambar menjadi teks dengan cepat.
   Pelajari cara mengenali karakter khusus, mengekstrak teks dari gambar, dan memuat
   gambar untuk OCR dengan contoh Python lengkap.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

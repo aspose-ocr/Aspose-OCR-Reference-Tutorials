@@ -4,7 +4,7 @@ date: 2026-01-12
 description: كيفية إجراء التعرف الضوئي على الأحرف (OCR) لصورة في بايثون واستخراج النص
   من الصورة. تعلّم تحويل الملاحظة إلى نص باستخدام مثال OCR في بايثون باستخدام Aspose
   OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

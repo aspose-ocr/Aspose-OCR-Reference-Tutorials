@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Automatyczne wykrywanie języka w OCR stało się proste. Dowiedz się, jak
   wczytać obraz do OCR, włączyć automatyczne wykrywanie języka i rozpoznać tekst na
   obrazie w kilku prostych krokach.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

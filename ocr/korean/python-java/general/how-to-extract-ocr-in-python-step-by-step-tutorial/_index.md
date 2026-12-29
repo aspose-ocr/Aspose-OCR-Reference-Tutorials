@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Python을 사용해 이미지에서 OCR을 추출하는 방법 – OCR을 위해 이미지를 로드하고 영수증에서 텍스트를 추출하는 Python
   OCR 예제.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

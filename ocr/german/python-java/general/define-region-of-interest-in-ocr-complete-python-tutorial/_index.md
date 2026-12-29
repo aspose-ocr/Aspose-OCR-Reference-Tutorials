@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Definieren Sie den Interessensbereich (ROI) in der OCR, um spanischen
   Text von Ausweisen zu extrahieren. Erfahren Sie, wie Sie das Bild für die OCR laden
   und den ROI effizient festlegen.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

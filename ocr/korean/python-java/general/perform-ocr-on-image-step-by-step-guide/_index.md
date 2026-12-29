@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: 이미지에서 텍스트를 빠르게 추출하기 위해 OCR을 수행합니다. OCR을 위한 이미지 로드 방법, OCR 엔진 생성 방법, 언어
   옵션을 활용한 OCR 정확도 향상 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

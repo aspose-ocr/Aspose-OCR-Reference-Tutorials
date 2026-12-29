@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Perform OCR on image using Python's ocr library. Learn how to detect
   text from image, recognize text from jpeg, and extract text from scanned image efficiently.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

@@ -3,7 +3,7 @@ category: general
 date: 2026-12-03
 description: วิธีแก้ไขข้อผิดพลาดของ OCR ด้วย post‑processor ที่กำหนดเองใน Python เรียนรู้การลงทะเบียน
   ทำความสะอาดข้อความ OCR จัดการผลลัพธ์ที่มีโครงสร้าง และปล่อยทรัพยากรของโมเดล
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

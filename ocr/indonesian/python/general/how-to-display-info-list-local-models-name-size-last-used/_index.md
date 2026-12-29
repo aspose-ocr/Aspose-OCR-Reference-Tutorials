@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Pelajari cara menampilkan info dari AsposeAI dengan mencantumkan model
   lokal, menampilkan nama model, ukuran, dan cap waktu terakhir digunakan dalam contoh
   Python yang jelas.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

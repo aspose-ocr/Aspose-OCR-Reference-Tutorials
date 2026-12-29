@@ -4,7 +4,7 @@ date: 2026-06-25
 description: إجراء التعرف الضوئي على الأحرف (OCR) لملف PDF باستخدام بايثون — تعلم
   كيفية تحميل ملف PDF للتعرف الضوئي على الأحرف، استخراج النص من صفحات PDF، ومعاينة
   النص المُعترف به بكفاءة.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

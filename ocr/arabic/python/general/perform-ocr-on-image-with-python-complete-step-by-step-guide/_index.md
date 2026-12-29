@@ -4,7 +4,7 @@ date: 2026-07-05
 description: تنفيذ التعرف الضوئي على الأحرف (OCR) على صورة باستخدام بايثون. تعلم كيفية
   تحويل الصورة إلى نص بايثون، تحميل الصورة للتعرف الضوئي على الأحرف واستخراج النص
   السيريلي من الصورة في دقائق.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Εξάγετε κείμενο από εικόνες χρησιμοποιώντας Python OCR. Μάθετε αυτόματη
   ανίχνευση γλώσσας, παράλληλη επεξεργασία και αναγνώριση σε παρτίδες σε ένα σύντομο
   σεμινάριο.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

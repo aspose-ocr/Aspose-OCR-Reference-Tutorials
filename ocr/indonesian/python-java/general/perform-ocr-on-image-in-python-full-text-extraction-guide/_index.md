@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Lakukan OCR pada gambar menggunakan pustaka OCR Python. Pelajari cara
   mendeteksi teks dari gambar, mengenali teks dari JPEG, dan mengekstrak teks dari
   gambar yang dipindai secara efisien.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Képből táblázatok kinyerése és a kép táblázatfájllá konvertálása Python
   OCR használatával. Tanulja meg, hogyan töltsön be képet OCR-hez, olvassa be a táblázatokat
   és nyerje ki a táblázat adatait.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

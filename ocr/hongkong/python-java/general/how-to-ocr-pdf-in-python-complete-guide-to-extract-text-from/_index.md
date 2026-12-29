@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: 學習如何在 Python 中對 PDF 檔案進行 OCR，從 PDF 中提取文字，並使用串流式方法將 PDF 轉換為文字。簡單步驟處理掃描
   PDF。
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

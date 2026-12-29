@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Afbeelding naar tekst converteren met Python OCR – een stapsgewijs Python
   OCR‑voorbeeld dat laat zien hoe je tekst uit een afbeelding kunt halen en tekst
   uit een jpg kunt herkennen.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

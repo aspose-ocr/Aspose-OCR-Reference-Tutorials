@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Tabelle aus Bild mit Python OCR extrahieren. Erfahren Sie, wie Sie Tabellen
   extrahieren, das Bild in TSV umwandeln und OCR‑Tabellen‑Python‑Techniken meistern.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

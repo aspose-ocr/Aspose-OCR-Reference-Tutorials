@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Utwórz przeszukiwalny PDF w Pythonie przy użyciu OCR – dowiedz się, jak
   konwertować obraz na PDF, rozpoznawać tekst w PDF i automatyzować swój przepływ
   pracy.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf

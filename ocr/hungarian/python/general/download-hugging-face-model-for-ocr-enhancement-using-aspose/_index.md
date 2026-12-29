@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Töltsd le a Hugging Face modellt az OCR pontosságának növeléséhez. Ismerd
   meg a helyesírási AI utófeldolgozót, és tanuld meg, hogyan javíthatod az OCR eredményeket
   Pythonban.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai

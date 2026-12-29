@@ -4,7 +4,7 @@ date: 2026-04-26
 description: πώς να χρησιμοποιήσετε OCR σε σαρωμένα PDF, να εξάγετε κείμενο από PDF,
   να εκτελέσετε OCR σε PDF και να μετατρέψετε το σαρωμένο PDF σε αναζητήσιμα αρχεία
   σε λίγα βήματα.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

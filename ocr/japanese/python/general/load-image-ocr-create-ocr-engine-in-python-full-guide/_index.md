@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: Pythonで画像OCRを素早く読み込む。OCRエンジンの作成方法、エラー処理、テキスト抽出をステップバイステップのチュートリアルで学びましょう。
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

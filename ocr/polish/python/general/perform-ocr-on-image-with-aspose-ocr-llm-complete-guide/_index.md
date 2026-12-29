@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Wykonaj OCR na obrazie przy użyciu Aspose OCR i modelu Hugging Face.
   Dowiedz się, jak pobrać model Hugging Face, wyodrębnić tekst z faktury i zwolnić
   zasoby GPU.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: วิธีใช้ OCR กับ PDF ที่สแกน, ดึงข้อความจาก PDF, ทำ OCR บน PDF, และแปลง
   PDF ที่สแกนให้เป็นไฟล์ที่สามารถค้นหาได้ในไม่กี่ขั้นตอน.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

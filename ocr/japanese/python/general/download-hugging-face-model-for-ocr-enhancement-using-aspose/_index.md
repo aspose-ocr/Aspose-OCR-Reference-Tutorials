@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: OCR精度を向上させるためにHugging Faceモデルをダウンロードし、正しいスペルのAIポストプロセッサを学び、PythonでOCR結果を強化する方法を習得しましょう。
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai

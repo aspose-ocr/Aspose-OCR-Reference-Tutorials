@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 学习如何在 Python 中进行 OCR 并识别图像文件中的文本。本指南展示了如何快速从 PNG 中提取文本并将图像转换为文本。
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

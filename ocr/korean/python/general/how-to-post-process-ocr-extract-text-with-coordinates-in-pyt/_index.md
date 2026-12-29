@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: OCR 결과를 후처리하고 좌표와 함께 텍스트를 추출하는 방법. 구조화된 출력과 AI 교정을 활용한 단계별 솔루션을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Wie man Bilder stapelweise mit Aspose OCR und KI‑Rechtschreibprüfung
   verarbeitet. Lernen Sie, Text aus Bildern zu extrahieren, Rechtschreibprüfung anzuwenden,
   KI‑Ressourcen kostenlos zu nutzen und OCR‑Fehler zu korrigieren.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

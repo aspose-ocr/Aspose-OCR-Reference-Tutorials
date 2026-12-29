@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Lär dig hur du räta upp bilden och ökar bildkontrasten för att snabbt
   få ren text. Inkluderar steg‑för‑steg Python‑kod och tips för att extrahera text.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

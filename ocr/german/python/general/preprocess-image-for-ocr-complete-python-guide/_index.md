@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Bild für OCR mit automatischer Drehung, Binarisierung und Rauschunterdrückung
   in Python vorverarbeiten. Strukturierte JSON‑Ausgabe mit einer OCR‑Engine erhalten.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

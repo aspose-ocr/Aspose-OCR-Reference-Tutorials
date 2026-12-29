@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 学习如何在 Python 中使用 OCR 检测图像中的语言并提取文本。一步步教程，涵盖自动语言检测和文本提取。
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

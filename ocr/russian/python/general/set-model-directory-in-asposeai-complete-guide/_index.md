@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Установите каталог моделей и автоматически загружайте модели с помощью
   AsposeAI. Узнайте, как эффективно кэшировать модели всего за несколько шагов.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

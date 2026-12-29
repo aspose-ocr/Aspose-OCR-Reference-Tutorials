@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: كيفية تشغيل OCR على ملف PNG واستخراج النص من الصورة باستخدام قاموس مخصص
   لتحسين دقة OCR. تعلم كيفية تحميل الصورة لـ OCR بسرعة.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

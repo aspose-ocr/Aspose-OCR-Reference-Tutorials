@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 快速辨識圖像文字，學習如何載入圖像進行 OCR，並從特定區域提取資料。請跟隨此實作指南。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

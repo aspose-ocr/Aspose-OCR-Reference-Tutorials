@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Αναγνώριση χειρόγραφου κειμένου σε Python χρησιμοποιώντας το aocr – βήμα‑βήμα
   οδηγός για τη μετατροπή χειρόγραφων σημειώσεων και την εκτέλεση OCR σε εικόνα.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

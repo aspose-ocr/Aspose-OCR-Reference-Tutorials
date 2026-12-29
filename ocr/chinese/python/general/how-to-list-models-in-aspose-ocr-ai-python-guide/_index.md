@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: 如何使用 Python 列出 Aspose OCR AI 中的模型——学习获取模型路径、检查已安装的模型，并在几秒钟内获取 Python
   模型列表。
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

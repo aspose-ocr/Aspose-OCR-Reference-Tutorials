@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Görüntü üzerinde OCR çalıştırmayı ve yapılandırılmış OCR tanıma kullanarak
   koordinatlarla metin çıkarmayı öğrenin. Adım adım Python kodu dahil.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

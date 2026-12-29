@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Hogyan inicializáljuk gyorsan az AI-t, engedélyezzük az automatikus letöltést,
   beállítsuk a modell útvonalát, és konfiguráljuk a GPU rétegeket Pythonban az AsposeAI
   használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

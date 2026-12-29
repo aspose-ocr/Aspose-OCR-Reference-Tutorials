@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Узнайте, как загрузить модель из Hugging Face с помощью Aspose AI и настроить
   слои GPU для более быстрой инференции. Полный пример на Python с пошаговым объяснением.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

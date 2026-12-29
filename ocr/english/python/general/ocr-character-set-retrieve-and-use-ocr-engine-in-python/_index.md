@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'OCR character set guide: learn how to use OCR engine to list supported
   characters for Latin and Cyrillic scripts with full Python examples.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

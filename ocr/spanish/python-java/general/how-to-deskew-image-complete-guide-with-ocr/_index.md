@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Aprende a enderezar imágenes, reconocer texto a partir de una imagen
   y crear una cadena de preprocesamiento para eliminar el ruido del escaneo y convertir
   la imagen escaneada en texto.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

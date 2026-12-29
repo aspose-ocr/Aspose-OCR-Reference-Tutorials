@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: تعلم كيفية اكتشاف اللغة من الصورة واستخراج النص باستخدام OCR في بايثون.
   دليل خطوة بخطوة يغطي الكشف التلقائي عن اللغة واستخراج النص.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

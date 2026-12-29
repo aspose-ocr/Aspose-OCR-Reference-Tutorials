@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python을 사용해 PDF에 OCR을 수행하기—OCR을 위해 PDF를 로드하는 방법, PDF 페이지에서 텍스트를 추출하는
   방법, 그리고 인식된 텍스트를 효율적으로 미리 보는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

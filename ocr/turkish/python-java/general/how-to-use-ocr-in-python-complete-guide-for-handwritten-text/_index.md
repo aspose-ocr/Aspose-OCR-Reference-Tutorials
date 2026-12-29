@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Görüntülerden el yazısı metni çıkarmak için OCR nasıl kullanılır. El
   yazısı metni tanıma, görüntü dosyalarında OCR çalıştırma ve yüksek güvenilirlik
   sonuçlarını filtreleme konularında adım adım öğrenin.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

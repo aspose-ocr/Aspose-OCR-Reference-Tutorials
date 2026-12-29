@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: Python の aocr ライブラリを使用して画像からテキストを抽出します。数行のコードで画像の OCR 方法、OCR 用画像の読み込み、特殊文字の認識を学びましょう。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

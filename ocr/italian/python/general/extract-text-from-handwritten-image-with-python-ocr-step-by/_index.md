@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Estrai il testo da un'immagine scritta a mano usando OCR in Python. Scopri
   come convertire rapidamente e in modo affidabile una foto di scrittura a mano in
   testo.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: HuggingFace मॉडल पायथन को डाउनलोड करना और पायथन में इमेज से टेक्स्ट निकालना
   सीखें, साथ ही Aspose OCR क्लाउड के साथ OCR सटीकता को पायथन में सुधारें।
-draft: false
+draft: true
 keywords:
 - download huggingface model python
 - extract text from image python

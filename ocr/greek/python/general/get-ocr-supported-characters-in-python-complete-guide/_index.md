@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Αποκτήστε γρήγορα τους χαρακτήρες που υποστηρίζονται από το OCR χρησιμοποιώντας
   τη βιβλιοθήκη aocr. Μάθετε πώς να καταγράψετε τους χαρακτήρες OCR, να ορίσετε γλώσσες
   και να εντοπίσετε σφάλματα στη μηχανή OCR σας σε Python.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

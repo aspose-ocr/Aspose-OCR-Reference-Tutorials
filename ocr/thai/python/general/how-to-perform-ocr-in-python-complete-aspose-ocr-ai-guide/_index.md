@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: เรียนรู้วิธีทำ OCR ด้วย Python และค้นหาวิธีที่ดีที่สุดในการโหลดภาพสำหรับ
   OCR จากนั้นเพิ่มความแม่นยำด้วยการประมวลผลหลังจาก Aspose AI
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR

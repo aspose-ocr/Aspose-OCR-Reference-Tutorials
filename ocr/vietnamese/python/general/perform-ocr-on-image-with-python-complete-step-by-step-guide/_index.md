@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Thực hiện OCR trên hình ảnh bằng Python. Học cách chuyển đổi hình ảnh
   thành văn bản bằng Python, tải hình ảnh cho OCR và trích xuất văn bản Cyrillic từ
   hình ảnh trong vài phút.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

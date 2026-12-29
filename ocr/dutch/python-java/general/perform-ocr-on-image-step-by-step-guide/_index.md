@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Voer OCR uit op een afbeelding om snel tekst uit de afbeelding te extraheren.
   Leer hoe je een afbeelding laadt voor OCR, een OCR‑engine maakt en de OCR‑nauwkeurigheid
   verbetert met taalopties.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

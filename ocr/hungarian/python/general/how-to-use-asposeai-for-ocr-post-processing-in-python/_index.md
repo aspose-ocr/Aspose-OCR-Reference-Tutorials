@@ -4,7 +4,7 @@ date: 2026-09-19
 description: Hogyan használjuk az AsposeAI-t OCR-eredmények feldolgozásához automatikus
   modellletöltéssel és egy egyedi utófeldolgozóval. Tanulja meg minden lépést teljes
   kóddal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

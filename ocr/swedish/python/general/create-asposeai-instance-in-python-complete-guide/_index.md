@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Skapa en AsposeAI‑instans i Python snabbt, med standardmodellkonfiguration
   och en anpassad loggningscallback för bättre insikt.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

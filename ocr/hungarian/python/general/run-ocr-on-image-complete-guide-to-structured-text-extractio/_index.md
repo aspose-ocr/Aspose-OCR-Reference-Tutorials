@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Tanulja meg, hogyan hajtson végre OCR-t egy képen, és hogyan nyerjen
   ki szöveget koordinátákkal a strukturált OCR felismerés segítségével. Lépésről lépésre
   Python kód is mellékelve.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

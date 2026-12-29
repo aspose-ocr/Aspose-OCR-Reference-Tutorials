@@ -4,7 +4,7 @@ date: 2026-06-22
 description: شغّل النموذج على وحدة المعالجة المركزية وتعلم كيفية تقليل استهلاك ذاكرة
   وحدة معالجة الرسومات عن طريق تكوين طبقات GPU في Aspose AI. دليل خطوة بخطوة مع مقاطع
   شفرة.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: 配置 Aspose OCR 模型并学习如何在 Python 中启用模型自动下载。一步一步的教程，包含完整代码和技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

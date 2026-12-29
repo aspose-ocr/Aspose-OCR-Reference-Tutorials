@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Apprenez comment effectuer la reconnaissance optique de caractères (OCR)
   en Python, découvrez la meilleure façon de charger une image pour l’OCR, puis améliorez
   la précision grâce au post‑traitement Aspose AI.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR

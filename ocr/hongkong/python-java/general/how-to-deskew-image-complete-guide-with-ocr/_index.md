@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 學習如何校正圖像傾斜、辨識圖像文字，並建立影像前置處理流程以去除掃描噪點，將掃描圖像轉換為文字。
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

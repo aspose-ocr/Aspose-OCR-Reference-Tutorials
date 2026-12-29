@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Извлечение таблицы из изображения с помощью Python OCR. Узнайте, как
   извлечь таблицу, преобразовать изображение в TSV и освоить техники OCR таблиц в
   Python.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

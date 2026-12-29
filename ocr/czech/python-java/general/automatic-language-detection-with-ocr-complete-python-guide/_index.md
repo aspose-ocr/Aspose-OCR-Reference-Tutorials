@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Automatické rozpoznávání jazyka v OCR je snadné. Naučte se, jak načíst
   obrázek pro OCR, povolit automatické rozpoznávání jazyka a rozpoznat text na obrázku
   během několika kroků.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

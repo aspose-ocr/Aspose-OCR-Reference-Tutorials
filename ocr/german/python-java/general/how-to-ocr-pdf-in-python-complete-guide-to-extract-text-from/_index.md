@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Erfahren Sie, wie Sie PDF‑Dateien in Python mit OCR verarbeiten, Text
   aus PDFs extrahieren und PDFs mithilfe eines streambasierten Ansatzes in Text umwandeln.
   Einfache Schritte zur Verarbeitung gescannter PDFs.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

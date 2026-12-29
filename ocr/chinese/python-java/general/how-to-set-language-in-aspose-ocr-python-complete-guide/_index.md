@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 如何在 Aspose OCR Python 中设置语言并使用自定义词典从图像中提取文本。面向开发者的逐步教程。
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image

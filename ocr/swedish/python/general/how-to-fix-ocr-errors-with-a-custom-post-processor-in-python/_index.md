@@ -3,7 +3,7 @@ category: general
 date: 2026-12-03
 description: Hur man åtgärdar OCR‑fel med en anpassad efterprocessor i Python. Lär
   dig att registrera, rensa OCR‑text, hantera strukturerad output och frigöra modellresurser.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

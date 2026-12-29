@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Πώς να εκτελέσετε OCR και να μετατρέψετε γρήγορα μια εικόνα σε κείμενο.
   Μάθετε να αναγνωρίζετε ειδικούς χαρακτήρες, να εξάγετε κείμενο από εικόνα και να
   φορτώνετε εικόνα για OCR με ένα πλήρες παράδειγμα Python.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

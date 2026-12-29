@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Aspose AI OCR को तेज़ करने के लिए GPU लेयर्स सक्षम करें। जानें कि HuggingFace
   से मॉडल कैसे डाउनलोड करें, LLM मॉडल को कॉन्फ़िगर करें, और पोस्ट‑प्रोसेसिंग के साथ
   OCR की सटीकता कैसे बढ़ाएँ।
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace

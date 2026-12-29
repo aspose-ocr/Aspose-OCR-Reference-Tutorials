@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Rozpoznávejte text z PNG pomocí Aspose OCR v Pythonu – naučte se, jak
   načíst obrázek pro OCR, převést obrázek na text a rychle přečíst text z obrázku.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text

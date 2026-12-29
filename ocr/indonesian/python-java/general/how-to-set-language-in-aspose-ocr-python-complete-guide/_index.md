@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: cara mengatur bahasa di Aspose OCR Python dan mengekstrak teks dari gambar
   menggunakan kamus khusus. tutorial langkah demi langkah untuk pengembang.
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image

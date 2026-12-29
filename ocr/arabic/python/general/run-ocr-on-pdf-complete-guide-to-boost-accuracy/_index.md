@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: تعرّف على كيفية تشغيل OCR على ملفات PDF وتحسين دقة OCR باستخدام نموذج
   من Hugging Face. إعداد خطوة بخطوة، تحميل PDF للـ OCR، وتكوين نموذج Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

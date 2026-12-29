@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 使用 Aspose OCR 将图像转换为文本，并以 Python 方式清理 OCR 文本。了解如何在单个脚本中提取图像文本并进行后处理。
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

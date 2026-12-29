@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Ubah gambar menjadi teks dengan cepat—pelajari cara mengekstrak teks
   dari gambar dan mengenali teks dari PNG menggunakan Aspose OCR di Python. Panduan
   langkah demi langkah.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

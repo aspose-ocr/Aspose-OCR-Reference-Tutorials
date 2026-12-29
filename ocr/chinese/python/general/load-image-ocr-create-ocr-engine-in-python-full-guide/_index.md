@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 使用 Python 快速加载图像 OCR。学习如何创建 OCR 引擎、处理错误以及在一步步的教程中提取文本。
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Tạo thể hiện AsposeAI trong Python một cách dễ dàng. Tìm hiểu cách thiết
   lập thư viện Aspose AI với các cài đặt mặc định và một callback ghi log tùy chọn.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

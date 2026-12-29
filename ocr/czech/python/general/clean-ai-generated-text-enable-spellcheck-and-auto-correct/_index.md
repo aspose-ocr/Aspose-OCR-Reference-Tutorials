@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Okamžitě vyčistěte AI generovaný text pomocí vestavěné kontroly pravopisu.
   Naučte se, jak povolit kontrolu pravopisu, použít postprocesor a automaticky opravit
   AI text během několika minut.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

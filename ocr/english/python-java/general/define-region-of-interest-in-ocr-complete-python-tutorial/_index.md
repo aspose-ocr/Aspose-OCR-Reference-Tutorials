@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Define region of interest in OCR to extract Spanish text from ID cards.
   Learn how to load image for OCR and specify ROI efficiently.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

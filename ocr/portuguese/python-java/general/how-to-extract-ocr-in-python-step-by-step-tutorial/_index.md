@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: como extrair OCR de imagens usando Python – um exemplo de OCR em Python
   que mostra como carregar a imagem para OCR e extrair texto de um recibo.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

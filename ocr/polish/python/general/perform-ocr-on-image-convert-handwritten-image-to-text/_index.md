@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Wykonaj OCR na obrazie i wyodrębnij odręczny tekst ze zdjęcia. Dowiedz
   się, jak przetworzyć odręczny obraz, wyodrębnić tekst z pliku JPG i rozpoznać tekst
   ze zdjęcia.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: วิธีการเตรียมภาพล่วงหน้าสำหรับ OCR ด้วย Python เรียนรู้การทำไบนาไรซ์ภาพด้วย
   Otsu วิธีการแก้เอียงเอกสารสแกน และเพิ่มความแม่นยำของ OCR สำหรับข้อความภาษาเยอรมัน
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

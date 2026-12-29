@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Выполните OCR на изображении и извлеките рукописный текст с фотографии.
   Узнайте, как преобразовать рукописное изображение, извлечь текст из JPG и распознать
   текст с фотографии.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

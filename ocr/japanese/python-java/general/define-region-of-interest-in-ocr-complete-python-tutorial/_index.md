@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: IDカードからスペイン語テキストを抽出するために、OCRの関心領域（ROI）を定義します。OCR用に画像を読み込む方法と、ROIを効率的に指定する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

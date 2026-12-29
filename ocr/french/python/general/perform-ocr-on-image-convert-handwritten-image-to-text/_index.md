@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Effectuez la reconnaissance optique de caractères (OCR) sur une image
   et extrayez le texte manuscrit d’une photo. Apprenez comment convertir une image
   manuscrite, extraire le texte d’un JPG et reconnaître le texte d’une photo.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Cách sử dụng OCR trong Python – học cách tải ảnh cho OCR, nhận dạng văn
   bản trong vùng và trích xuất nhanh văn bản vùng.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

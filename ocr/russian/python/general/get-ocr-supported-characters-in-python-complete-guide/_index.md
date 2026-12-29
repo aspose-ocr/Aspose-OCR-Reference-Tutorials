@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Быстро получайте поддерживаемые OCR‑символы с помощью библиотеки aocr.
   Узнайте, как вывести список OCR‑символов, установить языки и отладить ваш OCR‑движок
   в Python.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Unduh model Hugging Face untuk meningkatkan akurasi OCR. Pelajari post‑processor
   AI ejaan yang benar dan cara meningkatkan hasil OCR dengan Python.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai

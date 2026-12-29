@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Hogyan használjuk az OCR-t kézírásos szöveg kinyerésére a képekből. Tanulja
   meg lépésről lépésre, hogyan ismerje fel a kézírásos szöveget, hogyan futtassa az
   OCR-t képfájlokon, és hogyan szűrje ki a magas bizalomú eredményeket.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

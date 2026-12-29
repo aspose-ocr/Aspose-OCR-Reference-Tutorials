@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Hogyan lehet hatékonyan kötegelt OCR-t végezni Pythonban — tanulj meg
   szöveget kinyerni képekből és PDF-ekből OCR-konverzióval párhuzamos feldolgozás
   segítségével.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

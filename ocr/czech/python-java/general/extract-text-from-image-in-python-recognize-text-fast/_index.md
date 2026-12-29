@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Extrahujte text z obrázku pomocí Python OCR. Naučte se, jak rozpoznat
   text z obrázku, načíst obrázek pro OCR a nastavit jazyk OCR během několika řádků.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

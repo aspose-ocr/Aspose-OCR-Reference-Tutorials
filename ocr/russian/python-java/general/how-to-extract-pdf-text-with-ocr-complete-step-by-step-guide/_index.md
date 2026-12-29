@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Как извлечь текст из PDF с помощью OCR. Узнайте, как загрузить PDF как
   изображение, распознать текст в PDF и извлечь его с простым примером на Python.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

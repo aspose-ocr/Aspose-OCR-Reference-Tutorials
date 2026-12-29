@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Cách batch OCR hình ảnh bằng Aspose OCR và kiểm tra chính tả AI. Học
   cách trích xuất văn bản từ hình ảnh, áp dụng kiểm tra chính tả, sử dụng tài nguyên
   AI miễn phí và sửa lỗi OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

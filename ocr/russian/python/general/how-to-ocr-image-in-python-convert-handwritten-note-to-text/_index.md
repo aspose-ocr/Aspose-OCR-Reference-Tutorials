@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Как выполнить OCR изображения в Python и извлечь текст из изображения.
   Узнайте, как преобразовать заметку в текст с помощью примера OCR на Python, используя
   Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

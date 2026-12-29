@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python에서 OCR을 위한 이미지를 로드하고 이미지에서 텍스트를 추출하는 방법을 배워보세요. 이 단계별 튜토리얼은 OCR
   라이브러리를 효율적으로 사용하는 방법을 보여줍니다.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

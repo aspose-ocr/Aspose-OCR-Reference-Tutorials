@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: أنشئ كائن AsposeAI في بايثون بسهولة. تعلم كيفية إعداد مكتبة Aspose AI بالإعدادات
   الافتراضية وإضافة رد اتصال تسجيل اختياري.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

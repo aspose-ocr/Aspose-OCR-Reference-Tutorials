@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 'Python में OCR कैसे करें: बुनियादी OCR उदाहरण का उपयोग करके छवि से टेक्स्ट
   निकालना और TIFF फ़ाइल को पढ़ना सीखें। तेज़, चलाने योग्य कोड शामिल है।'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

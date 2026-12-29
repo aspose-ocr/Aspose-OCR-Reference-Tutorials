@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Dowiedz się, jak wyświetlić zbuforowane modele AI przy użyciu AI SDK
   w Pythonie. Zawiera kroki umożliwiające pobranie katalogu pamięci podręcznej modeli
   oraz efektywne zarządzanie lokalnymi modelami AI.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

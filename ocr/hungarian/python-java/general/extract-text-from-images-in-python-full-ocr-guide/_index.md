@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Képek szövegének kinyerése Python OCR segítségével. Ismerje meg az automatikus
   nyelvfelismerést, a párhuzamos feldolgozást és a kötegelt felismerést egy tömör
   útmutatóban.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

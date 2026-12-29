@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Scopri come registrare l'IA usando Aspose OCR con un logger personalizzato.
   Questa guida copre un esempio di logger personalizzato, come importare Aspose OCR
   e impostare un logger personalizzato.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

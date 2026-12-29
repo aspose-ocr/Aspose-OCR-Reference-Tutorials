@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 如何對 PNG 檔案執行 OCR，並使用自訂字典從圖片中擷取文字，以提升 OCR 準確度。學習快速載入圖片進行 OCR。
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

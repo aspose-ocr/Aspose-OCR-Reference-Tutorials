@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: วิธีใช้ OCR เพื่อจดจำข้อความลายมือในภาพ เรียนรู้การสกัดข้อความลายมือ,
   แปลงภาพลายมือ, และได้ผลลัพธ์ที่สะอาดและรวดเร็ว
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

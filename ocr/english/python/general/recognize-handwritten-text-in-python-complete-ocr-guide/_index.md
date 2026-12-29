@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: recognize handwritten text in Python using aocr – step-by-step guide
   to convert handwritten notes and perform OCR on image.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

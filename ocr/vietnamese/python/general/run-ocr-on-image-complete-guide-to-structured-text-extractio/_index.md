@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Tìm hiểu cách chạy OCR trên hình ảnh và trích xuất văn bản cùng tọa độ
   bằng nhận dạng OCR có cấu trúc. Bao gồm mã Python từng bước.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

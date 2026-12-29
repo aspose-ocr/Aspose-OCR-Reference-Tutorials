@@ -4,7 +4,7 @@ date: 2026-06-25
 description: How to use OCR to extract handwritten text from images. Learn step‑by‑step
   how to recognize handwritten text, run OCR on image files, and filter high‑confidence
   results.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

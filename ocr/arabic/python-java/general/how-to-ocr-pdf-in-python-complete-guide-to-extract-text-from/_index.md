@@ -4,7 +4,7 @@ date: 2026-06-22
 description: تعلم كيفية التعرف الضوئي على النص (OCR) لملفات PDF باستخدام بايثون، استخراج
   النص من PDF، وتحويل PDF إلى نص باستخدام نهج يعتمد على التدفق. خطوات بسيطة لمعالجة
   ملفات PDF الممسوحة ضوئياً.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

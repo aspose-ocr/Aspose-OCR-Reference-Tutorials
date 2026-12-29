@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: วิธีทำ OCR รูปภาพใน Python และดึงข้อความจากรูปภาพ เรียนรู้การแปลงบันทึกเป็นข้อความด้วยตัวอย่าง
   OCR ใน Python โดยใช้ Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

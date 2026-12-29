@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Führen Sie OCR auf einem Bild aus, um Text schnell aus dem Bild zu extrahieren.
   Erfahren Sie, wie Sie ein Bild für OCR laden, eine OCR‑Engine erstellen und die
   OCR‑Genauigkeit mit Sprachoptionen verbessern.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 使用 Python OCR 從影像中提取表格並將影像轉換為試算表。學習如何載入影像進行 OCR、讀取表格以及提取表格資料。
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

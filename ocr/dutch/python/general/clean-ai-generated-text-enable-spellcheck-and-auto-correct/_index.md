@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Maak AI‑gegenereerde tekst direct schoon met ingebouwde spellingscontrole.
   Leer hoe je spellingscontrole inschakelt, een postprocessor toepast en AI‑tekst
   automatisch corrigeert in enkele minuten.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

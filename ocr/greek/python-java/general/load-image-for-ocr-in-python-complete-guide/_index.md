@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Μάθετε πώς να φορτώνετε εικόνα για OCR σε Python και να εξάγετε κείμενο
   από την εικόνα με στυλ Python. Αυτός ο οδηγός βήμα‑βήμα δείχνει πώς να χρησιμοποιείτε
   τη βιβλιοθήκη OCR αποδοτικά.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

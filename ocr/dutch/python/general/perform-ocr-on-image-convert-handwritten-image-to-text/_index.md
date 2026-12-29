@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Voer OCR uit op een afbeelding en haal handgeschreven tekst uit een foto.
   Leer hoe je een handgeschreven afbeelding kunt converteren, tekst uit een jpg kunt
   extraheren en tekst uit een foto kunt herkennen.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

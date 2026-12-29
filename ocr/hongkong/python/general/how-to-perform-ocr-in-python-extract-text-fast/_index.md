@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 學習如何在 Python 中執行 OCR，並輕鬆從圖像提取文字、讀取掃描檔文字，或使用簡易 OcrEngine 從發票中提取文字。
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

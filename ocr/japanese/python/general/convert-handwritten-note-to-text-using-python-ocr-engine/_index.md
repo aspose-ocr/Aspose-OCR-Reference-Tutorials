@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: Pythonで手書きメモをすばやくテキストに変換。OCRを使って画像から文字を抽出し、数ステップで手書き認識を有効にする方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

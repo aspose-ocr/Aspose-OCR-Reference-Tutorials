@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Dapatkan karakter yang didukung OCR dengan cepat menggunakan pustaka
   aocr. Pelajari cara menampilkan daftar karakter OCR, mengatur bahasa, dan men-debug
   mesin OCR Anda di Python.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

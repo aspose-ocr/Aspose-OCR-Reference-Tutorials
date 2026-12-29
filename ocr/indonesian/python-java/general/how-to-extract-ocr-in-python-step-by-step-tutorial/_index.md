@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: cara mengekstrak OCR dari gambar menggunakan Python – contoh OCR Python
   yang menunjukkan cara memuat gambar untuk OCR dan mengekstrak teks dari struk.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

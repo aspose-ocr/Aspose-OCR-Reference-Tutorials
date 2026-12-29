@@ -4,7 +4,7 @@ date: 2026-07-05
 description: PDF mit Python OCR in Text umwandeln. Erfahren Sie, wie Sie Text aus
   PDFs extrahieren, eine Batch‑OCR‑Verarbeitung durchführen und PDFs für OCR in wenigen
   einfachen Schritten laden.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

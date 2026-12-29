@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Extrahujte text z obrázku pomocí Aspose OCR a AI. Naučte se načíst obrázek
   pro OCR, zlepšit přesnost OCR, opravit chyby OCR a efektivně uvolňovat AI zdroje.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

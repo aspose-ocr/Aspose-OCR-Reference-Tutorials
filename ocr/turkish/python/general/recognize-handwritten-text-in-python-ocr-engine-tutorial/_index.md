@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Python'un OCR motorunu kullanarak el yazısı metni tanıyın. Görüntüden
   metin nasıl çıkarılır, el yazısı modu nasıl açılır ve el yazısı notları nasıl hızlıca
   okunur öğrenin.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

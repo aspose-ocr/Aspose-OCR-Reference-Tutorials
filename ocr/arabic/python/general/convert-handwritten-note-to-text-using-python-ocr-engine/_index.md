@@ -4,7 +4,7 @@ date: 2026-06-19
 description: حوّل الملاحظة المكتوبة يدوياً إلى نص بسرعة باستخدام بايثون. تعلّم كيفية
   استخراج النص من الصورة باستخدام تقنية OCR وتمكين التعرف على الكتابة اليدوية في بضع
   خطوات.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Rozpoznawaj odręczny tekst w Pythonie przy użyciu aocr – krok po kroku
   przewodnik, jak konwertować odręczne notatki i wykonywać OCR na obrazie.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

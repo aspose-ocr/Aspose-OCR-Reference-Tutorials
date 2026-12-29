@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Lernen Sie, wie man Handschrift mit Python OCR erkennt. Dieses Python‑OCR‑Beispiel
   führt Sie durch das Extrahieren handschriftlichen Textes und das Laden von Bildern
   für OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

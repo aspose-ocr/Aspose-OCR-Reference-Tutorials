@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Узнайте, как выполнять OCR на изображении и извлекать текст с координатами,
   используя структурированное распознавание OCR. Включён пошаговый код на Python.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

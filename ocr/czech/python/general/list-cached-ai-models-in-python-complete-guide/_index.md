@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Naučte se, jak vypsat uložené AI modely pomocí AI SDK v Pythonu. Obsahuje
   kroky pro získání adresáře mezipaměti modelů a efektivní správu lokálních AI modelů.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

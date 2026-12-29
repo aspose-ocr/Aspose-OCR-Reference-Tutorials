@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cách chạy OCR trên mẫu quét, học cách tiền xử lý hình ảnh để giảm nhiễu
   và trích xuất văn bản từ hình ảnh một cách nhanh chóng.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

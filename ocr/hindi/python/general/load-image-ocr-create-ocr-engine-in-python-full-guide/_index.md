@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python के साथ तेज़ी से इमेज OCR लोड करें। जानें कि OCR इंजन कैसे बनाएं,
   त्रुटियों को कैसे संभालें, और चरण‑दर‑चरण ट्यूटोरियल में टेक्स्ट कैसे निकालें।
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

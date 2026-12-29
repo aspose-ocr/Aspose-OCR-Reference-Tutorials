@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: recognize text from image quickly by learning how to load image for OCR
   and extract data from a specific region. Follow this hands‑on guide.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

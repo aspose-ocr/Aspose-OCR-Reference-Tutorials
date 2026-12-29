@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Könnyen hozzon létre AsposeAI példányt Pythonban. Ismerje meg, hogyan
   állíthatja be az Aspose AI könyvtárat alapértelmezett beállításokkal és egy opcionális
   naplózási visszahívással.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Как предобрабатывать изображения для OCR с помощью Python. Узнайте, как
   бинаризовать изображение методом Отсу, как исправлять наклон отсканированных документов
   и повышать точность OCR для немецкого текста.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

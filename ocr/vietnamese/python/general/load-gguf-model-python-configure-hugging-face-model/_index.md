@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Tải mô hình GGUF cho Python nhanh chóng với Aspose AI, và tìm hiểu cách
   tăng kích thước ngữ cảnh của mô hình khi cấu hình mô hình Hugging Face để đạt hiệu
   suất tối ưu.
-draft: false
+draft: true
 keywords:
 - load gguf model python
 - increase model context size

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Learn how to display info from AsposeAI by listing local models, showing
   model name, size, and last‑used timestamp in a clear Python example.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

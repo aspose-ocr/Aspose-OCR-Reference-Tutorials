@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Maak eenvoudig een AsposeAI‑instantie in Python. Leer hoe je de Aspose
   AI‑bibliotheek instelt met standaardinstellingen en een optionele log‑callback.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

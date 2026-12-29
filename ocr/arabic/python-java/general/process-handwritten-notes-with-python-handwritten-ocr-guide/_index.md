@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: معالجة الملاحظات المكتوبة بخط اليد في بايثون باستخدام Aspose OCR – تعلم
   كيفية استخراج النص من صور JPG بسرعة.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

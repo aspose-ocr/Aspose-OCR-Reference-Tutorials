@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hogyan végezzünk OCR-t gyorsan és pontosan. Tanulja meg, hogyan futtasson
   OCR-t dokumentumon, hogyan nyerjen ki szöveget TIFF-ből, hogyan töltsön be képet
   OCR-hez, és hogyan állítsa be az OCR nyelvet Pythonban.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

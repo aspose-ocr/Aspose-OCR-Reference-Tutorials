@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Automatische taaldetectie in OCR eenvoudig gemaakt. Leer hoe je afbeelding‑OCR
   laadt, automatische taaldetectie inschakelt en tekst in een afbeelding herkent in
   slechts een paar stappen.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

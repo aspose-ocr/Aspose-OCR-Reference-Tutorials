@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hoe OCR snel en nauwkeurig uit te voeren. Leer OCR op een document uit
   te voeren, tekst uit TIFF te extraheren, een afbeelding voor OCR te laden en de
   OCR-taal in Python in te stellen.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

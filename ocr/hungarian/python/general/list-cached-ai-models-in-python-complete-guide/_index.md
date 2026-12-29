@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Tanulja meg, hogyan listázhatja a gyorsítótárazott AI modelleket az AI
   SDK Pythonban. Tartalmaz lépéseket a modell gyorsítótár könyvtárának lekéréséhez
   és a helyi AI modellek hatékony kezeléséhez.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

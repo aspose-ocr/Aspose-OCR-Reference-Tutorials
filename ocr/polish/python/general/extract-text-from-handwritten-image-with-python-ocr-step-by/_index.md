@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Wyodrębnij tekst z obrazu odręcznego przy użyciu OCR w Pythonie. Dowiedz
   się, jak szybko i niezawodnie przekształcić zdjęcie odręczne w tekst.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

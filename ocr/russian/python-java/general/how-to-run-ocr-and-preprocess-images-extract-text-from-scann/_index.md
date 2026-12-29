@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Как выполнить OCR на отсканированной форме, узнать, как предварительно
   обработать изображение для снижения шума, и быстро извлечь текст из изображения.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

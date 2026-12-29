@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Aspose OCR을 사용해 이미지를 텍스트로 변환하고 파이썬 방식으로 OCR 텍스트를 정리합니다. 단일 스크립트에서 이미지
   텍스트를 추출하고 후처리하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

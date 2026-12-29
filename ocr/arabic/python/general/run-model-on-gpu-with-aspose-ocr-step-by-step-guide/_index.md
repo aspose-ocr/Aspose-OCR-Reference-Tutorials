@@ -4,7 +4,7 @@ date: 2026-03-26
 description: تشغيل النموذج على وحدة معالجة الرسومات باستخدام Aspose OCR. تعلّم كيفية
   تنزيل مستودع Hugging Face، ضبط طبقات GPU، استيراد Aspose OCR وتحميل نموذج Qwen2.5
   في دقائق.
-draft: false
+draft: true
 keywords:
 - run model on gpu
 - download hugging face repo

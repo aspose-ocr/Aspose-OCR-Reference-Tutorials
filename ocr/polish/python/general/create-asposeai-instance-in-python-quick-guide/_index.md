@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Łatwo utwórz instancję AsposeAI w Pythonie. Dowiedz się, jak skonfigurować
   bibliotekę Aspose AI z domyślnymi ustawieniami i opcjonalnym wywołaniem zwrotnym
   logowania.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

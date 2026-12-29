@@ -4,7 +4,7 @@ date: 2026-06-25
 description: aocr kütüphanesini kullanarak OCR destekli karakterleri hızlıca alın.
   OCR karakterlerini listelemeyi, dilleri ayarlamayı ve Python'da OCR motorunuzu hata
   ayıklamayı öğrenin.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Aspose OCR와 사용자 정의 로거를 사용하여 AI를 로깅하는 방법을 배웁니다. 이 가이드는 사용자 정의 로거 예제, Aspose
   OCR 가져오기 및 사용자 정의 로거 설정을 다룹니다.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

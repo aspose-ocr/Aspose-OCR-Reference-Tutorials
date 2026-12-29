@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 如何在 Python 中對圖片進行 OCR 並提取文字。學習使用 Aspose OCR Cloud 的 Python OCR 範例將筆記轉換為文字。
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

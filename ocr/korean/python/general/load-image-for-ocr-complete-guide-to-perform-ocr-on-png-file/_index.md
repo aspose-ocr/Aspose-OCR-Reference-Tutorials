@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: aocr를 사용한 단계별 파이썬 튜토리얼로 OCR용 이미지를 로드하고 PNG에 대해 OCR을 수행하세요. 디버깅, 로깅 및
   모범 사례를 배웁니다.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

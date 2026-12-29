@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Nhận dạng văn bản từ hình ảnh nhanh chóng bằng cách học cách tải hình
   ảnh cho OCR và trích xuất dữ liệu từ một khu vực cụ thể. Hãy theo dõi hướng dẫn
   thực hành này.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: 在 OCR 中轻松实现自动语言检测。了解如何加载图像 OCR、启用自动语言检测，并仅需几步即可识别文本图像。
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

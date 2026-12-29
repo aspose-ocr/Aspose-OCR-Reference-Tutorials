@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Извлекайте текст из изображений с помощью библиотеки Python aocr — изучите
   пакетный OCR, установите режим распознавания «печать» и добавьте AI‑постпроцессор.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

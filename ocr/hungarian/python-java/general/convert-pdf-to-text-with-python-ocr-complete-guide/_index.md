@@ -4,7 +4,7 @@ date: 2026-07-05
 description: PDF konvertálása szöveggé Python OCR segítségével. Tanulja meg, hogyan
   nyerhet ki szöveget PDF-ből, hajthat végre kötegelt OCR-feldolgozást, és tölthet
   be PDF-et OCR-hez néhány egyszerű lépésben.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

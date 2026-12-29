@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python을 사용하여 PDF를 OCR하고, PDF에서 텍스트를 추출하며, 스캔된 PDF 텍스트를 변환하고, 몇 줄의 코드만으로
   OCR 언어를 변경하는 방법.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

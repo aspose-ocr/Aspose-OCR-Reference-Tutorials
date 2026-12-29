@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: ऑटोमैटिक मॉडल डाउनलोड और कस्टम पोस्ट‑प्रोसेसर के साथ OCR परिणामों को
   प्रोसेस करने के लिए AsposeAI का उपयोग कैसे करें। पूर्ण कोड के साथ प्रत्येक चरण सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

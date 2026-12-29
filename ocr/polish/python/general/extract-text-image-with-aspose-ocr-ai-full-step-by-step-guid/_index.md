@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Wyodrębnij tekst z obrazu przy użyciu Aspose OCR i AI. Dowiedz się, jak
   wczytać obraz do OCR, poprawić dokładność OCR, korygować błędy OCR oraz efektywnie
   zwalniać zasoby AI.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

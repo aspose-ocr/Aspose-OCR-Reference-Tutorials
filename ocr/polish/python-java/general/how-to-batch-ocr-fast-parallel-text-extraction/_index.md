@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Jak efektywnie przetwarzać OCR wsadowo w Pythonie — dowiedz się, jak
   wyodrębniać tekst z obrazów i konwertować PDF przy użyciu OCR z równoległym przetwarzaniem.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

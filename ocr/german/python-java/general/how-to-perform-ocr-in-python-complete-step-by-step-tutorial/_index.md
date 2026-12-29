@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Erfahren Sie, wie Sie OCR in Python durchführen und Text aus Bilddateien
   erkennen. Dieser Leitfaden zeigt, wie Sie Text aus PNG extrahieren und Bilder schnell
   in Text umwandeln.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

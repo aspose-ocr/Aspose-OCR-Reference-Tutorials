@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: Pythonで簡単にAsposeAIインスタンスを作成します。デフォルト設定とオプションのロギングコールバックを使用したAspose AIライブラリのセットアップ方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

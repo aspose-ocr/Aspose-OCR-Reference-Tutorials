@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Aspose OCR ve AI kullanarak metin görüntüsü çıkarın. Görüntü OCR'sini
   yüklemeyi, OCR doğruluğunu artırmayı, OCR hatalarını düzeltmeyi ve AI kaynaklarını
   verimli bir şekilde serbest bırakmayı öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

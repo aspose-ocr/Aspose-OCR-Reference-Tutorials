@@ -4,7 +4,7 @@ date: 2026-07-05
 description: PDF üzerinde OCR çalıştırmayı ve Hugging Face modeli kullanarak OCR doğruluğunu
   artırmayı öğrenin. Adım adım kurulum, OCR için PDF yükleme ve Hugging Face modelini
   yapılandırma.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

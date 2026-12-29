@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'OCR 문자 집합 가이드: OCR 엔진을 사용하여 라틴어와 키릴 문자 스크립트에 대한 지원 문자를 전체 Python 예제로
   확인하는 방법을 배웁니다.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

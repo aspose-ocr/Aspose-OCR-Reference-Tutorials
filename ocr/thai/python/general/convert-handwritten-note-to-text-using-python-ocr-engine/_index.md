@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: แปลงบันทึกมือเป็นข้อความอย่างรวดเร็วด้วย Python. เรียนรู้วิธีดึงข้อความจากภาพโดยใช้
   OCR และเปิดใช้งานการจดจำลายมือในไม่กี่ขั้นตอน.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

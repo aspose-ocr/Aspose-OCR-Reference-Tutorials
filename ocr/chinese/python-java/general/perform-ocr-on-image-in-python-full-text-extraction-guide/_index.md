@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 使用 Python 的 OCR 库对图像进行 OCR。学习如何从图像中检测文本、从 JPEG 中识别文本，以及高效地从扫描图像中提取文本。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

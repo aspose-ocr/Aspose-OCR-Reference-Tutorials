@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Как быстро и точно выполнять OCR. Узнайте, как запускать OCR на документе,
   извлекать текст из TIFF, загружать изображение для OCR и задавать язык OCR в Python.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

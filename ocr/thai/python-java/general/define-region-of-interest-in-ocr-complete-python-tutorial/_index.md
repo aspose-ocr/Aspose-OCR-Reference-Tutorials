@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: กำหนดพื้นที่สนใจใน OCR เพื่อดึงข้อความสเปนจากบัตรประจำตัว เรียนรู้วิธีโหลดภาพสำหรับ
   OCR และระบุ ROI อย่างมีประสิทธิภาพ
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

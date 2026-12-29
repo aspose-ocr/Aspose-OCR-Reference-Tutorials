@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Dowiedz się, jak prostować obraz i zwiększyć kontrast, aby szybko uzyskać
   czysty tekst. Zawiera krok po kroku kod w Pythonie oraz wskazówki dotyczące wyodrębniania
   tekstu.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: 如何在 Python 中使用 OCR 快速将 TIFF 转换为文本。学习 OCR 库 Python 的步骤，以从 TIFF 图像中提取文本并构建
   Python OCR 引擎。
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - ocr library python

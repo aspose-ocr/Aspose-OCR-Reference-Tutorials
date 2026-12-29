@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Cách sử dụng AsposeAI để xử lý kết quả OCR với việc tải mô hình tự động
   và bộ xử lý hậu kỳ tùy chỉnh. Tìm hiểu từng bước cùng mã đầy đủ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

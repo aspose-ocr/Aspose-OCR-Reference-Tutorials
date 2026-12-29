@@ -4,7 +4,7 @@ date: 2026-01-12
 description: How to perform OCR and convert image to text quickly. Learn to recognize
   special characters, extract text from image, and load image for OCR with a complete
   Python example.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

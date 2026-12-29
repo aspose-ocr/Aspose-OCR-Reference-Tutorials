@@ -5,7 +5,7 @@ description: Hogyan listázhatók a modellek az Aspose AI-val, engedélyezhető 
   letöltés, és letölthető a Hugging Face modell Pythonban. Kövesse ezt a lépésről‑lépésre
   útmutatót a gyorsítótár beállításához, és kezdje el használni az Aspose AI-t még
   ma.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何使用 Python 从图像中提取 OCR —— 一个 Python OCR 示例，展示如何加载图像进行 OCR 并从收据中提取文本。
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

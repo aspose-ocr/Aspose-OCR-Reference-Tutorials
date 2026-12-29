@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Εξάγετε κείμενο από εικόνα με Python χρησιμοποιώντας το Aspose OCR. Μάθετε
   πώς να μετατρέπετε σκαναρισμένη εικόνα σε κείμενο με ασύγχρονο κώδικα σε λίγα λεπτά.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text

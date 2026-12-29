@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Hur man efterbehandlar OCR‑resultat och extraherar text med koordinater.
   Lär dig en steg‑för‑steg‑lösning med strukturerad output och AI‑korrigering.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

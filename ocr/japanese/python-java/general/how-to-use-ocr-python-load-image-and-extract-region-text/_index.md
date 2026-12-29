@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: PythonでOCRを使用する方法 – OCR用に画像を読み込む方法、領域内のテキストを認識する方法、そして領域のテキストを素早く抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

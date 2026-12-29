@@ -5,7 +5,7 @@ description: Comment effectuer une reconnaissance OCR par lots d’images avec A
   OCR et la vérification orthographique IA. Apprenez à extraire le texte des images,
   appliquer la vérification orthographique, libérer les ressources IA et corriger
   les erreurs d’OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

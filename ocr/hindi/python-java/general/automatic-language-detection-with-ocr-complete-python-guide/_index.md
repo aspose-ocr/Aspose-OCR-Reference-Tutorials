@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: ऑसीआर में स्वचालित भाषा पहचान को आसान बनाया गया है। सीखें कैसे इमेज ओसीआर
   लोड करें, ऑटो भाषा पहचान सक्षम करें, और कुछ ही चरणों में टेक्स्ट इमेज को पहचानें।
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

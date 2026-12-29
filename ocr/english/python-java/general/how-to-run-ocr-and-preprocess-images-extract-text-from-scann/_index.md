@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: How to run OCR on a scanned form, learn how to preprocess image to reduce
   noise, and extract text from image quickly.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

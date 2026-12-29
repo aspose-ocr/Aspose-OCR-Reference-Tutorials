@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: reconnaître le texte manuscrit en Python avec aocr – guide étape par
   étape pour convertir des notes manuscrites et effectuer une OCR sur une image.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

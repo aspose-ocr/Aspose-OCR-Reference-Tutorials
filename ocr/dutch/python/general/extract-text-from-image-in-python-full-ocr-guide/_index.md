@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Haal tekst uit een afbeelding met Python OCR. Leer hoe je een afbeelding
   laadt voor OCR, OCR uitvoert in Python, en een bon converteert naar JSON in een
   paar eenvoudige stappen.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

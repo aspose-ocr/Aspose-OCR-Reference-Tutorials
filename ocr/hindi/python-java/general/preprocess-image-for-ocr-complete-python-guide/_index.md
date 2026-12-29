@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Python के साथ OCR के लिए छवि को पूर्व‑प्रसंस्करण करें ताकि सटीकता बढ़े।
   एक पूर्ण छवि पूर्व‑प्रसंस्करण पाइपलाइन सीखें, OCR परिणामों में सुधार करें, और सिरीलिक
   छवियों से पाठ निकालें।
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

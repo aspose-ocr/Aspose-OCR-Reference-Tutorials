@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: Proveďte OCR na obrázku a extrahujte ručně psaný text z fotografie. Naučte
   se, jak převést ručně psaný obrázek, extrahovat text z JPG a rozpoznat text z fotografie.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

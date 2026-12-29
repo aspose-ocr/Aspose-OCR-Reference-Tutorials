@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Cách OCR PDF bằng Aspose OCR Cloud. Học cách trích xuất văn bản từ PDF,
   chuyển đổi trang PDF sang PNG và lưu hình ảnh các trang PDF bằng Python.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

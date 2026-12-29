@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: OCR के लिए छवि लोड करें और aocr का उपयोग करके PNG पर चरण‑दर‑चरण Python
   ट्यूटोरियल के साथ OCR करें। डिबगिंग, लॉगिंग और सर्वोत्तम प्रथाएँ सीखें।
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

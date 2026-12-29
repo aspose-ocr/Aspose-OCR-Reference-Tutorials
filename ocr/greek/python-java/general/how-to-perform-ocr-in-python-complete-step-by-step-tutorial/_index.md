@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Μάθετε πώς να εκτελείτε OCR στην Python και να αναγνωρίζετε κείμενο από
   αρχεία εικόνας. Αυτός ο οδηγός δείχνει πώς να εξάγετε κείμενο από PNG και να μετατρέψετε
   την εικόνα σε κείμενο γρήγορα.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

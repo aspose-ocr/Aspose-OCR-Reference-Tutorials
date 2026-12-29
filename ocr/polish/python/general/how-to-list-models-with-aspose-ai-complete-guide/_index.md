@@ -5,7 +5,7 @@ description: Jak wyświetlić listę modeli w Aspose AI, włączyć automatyczne
   i pobrać model z Hugging Face w Pythonie. Postępuj zgodnie z tym samouczkiem krok
   po kroku, aby skonfigurować pamięć podręczną i zacząć korzystać z Aspose AI już
   dziś.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Jak povolit GPU v Python OCR enginu s GPU akcelerací. Naučte se převádět
   sken na text a efektivně z něj extrahovat text.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

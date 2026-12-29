@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Wie man KI schnell initialisiert, den automatischen Download aktiviert,
   den Modellpfad festlegt und GPU‑Schichten in Python mit AsposeAI konfiguriert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

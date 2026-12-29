@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python में OCR के लिए छवि कैसे लोड करें और Python शैली में छवि से टेक्स्ट
   निकालें, यह सीखें। यह चरण‑दर‑चरण ट्यूटोरियल दिखाता है कि OCR लाइब्रेरी को प्रभावी
   ढंग से कैसे उपयोग किया जाए।
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Wyodrębniaj tekst z obrazu przy użyciu Aspose OCR w Pythonie. Dowiedz
   się, jak wyodrębniać tekst, konwertować obraz na tekst oraz ładować obraz do OCR
   z obsługą wielu języków.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text

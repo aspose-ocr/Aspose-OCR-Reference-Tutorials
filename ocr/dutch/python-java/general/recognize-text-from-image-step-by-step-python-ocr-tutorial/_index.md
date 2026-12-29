@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Herken snel tekst uit een afbeelding door te leren hoe je een afbeelding
   laadt voor OCR en gegevens uit een specifiek gebied extraheert. Volg deze praktische
   gids.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

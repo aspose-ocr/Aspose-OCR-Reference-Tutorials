@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: 学习如何在 PDF 上运行 OCR，并使用 Hugging Face 模型提升 OCR 准确率。一步一步的设置，加载 PDF 进行 OCR，并配置
   Hugging Face 模型。
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: ตั้งค่าไดเรกทอรีโมเดลและดาวน์โหลดโมเดลโดยอัตโนมัติด้วย AsposeAI เรียนรู้วิธีแคชโมเดลอย่างมีประสิทธิภาพในไม่กี่ขั้นตอน
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

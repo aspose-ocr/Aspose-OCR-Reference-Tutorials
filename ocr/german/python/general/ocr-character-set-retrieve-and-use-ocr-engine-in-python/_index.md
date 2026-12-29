@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'OCR‑Zeichensatz‑Leitfaden: Erfahren Sie, wie Sie die OCR‑Engine nutzen,
   um unterstützte Zeichen für lateinische und kyrillische Schriften aufzulisten, mit
   vollständigen Python‑Beispielen.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

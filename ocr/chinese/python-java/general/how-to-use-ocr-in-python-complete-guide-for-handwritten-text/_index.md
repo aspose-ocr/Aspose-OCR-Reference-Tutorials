@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 如何使用 OCR 从图像中提取手写文本。一步步学习如何识别手写文本、对图像文件运行 OCR，并筛选高置信度的结果。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

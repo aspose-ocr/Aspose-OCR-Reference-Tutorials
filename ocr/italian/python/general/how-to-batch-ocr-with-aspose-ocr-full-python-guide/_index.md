@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Come eseguire OCR batch di immagini usando Aspose OCR e il controllo
   ortografico AI. Impara a estrarre testo dalle immagini, applicare il controllo ortografico,
   risorse AI gratuite e correggere gli errori OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

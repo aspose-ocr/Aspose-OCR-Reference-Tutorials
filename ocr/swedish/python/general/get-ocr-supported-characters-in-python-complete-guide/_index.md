@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Få snabbt OCR‑stödda tecken med aocr‑biblioteket. Lär dig hur du listar
   OCR‑tecken, ställer in språk och felsöker din OCR‑motor i Python.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

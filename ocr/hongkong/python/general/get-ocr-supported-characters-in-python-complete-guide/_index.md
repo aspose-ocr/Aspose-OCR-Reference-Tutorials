@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 使用 aocr 函式庫快速取得 OCR 支援的字元。學習如何列出 OCR 字元、設定語言，以及在 Python 中除錯 OCR 引擎。
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

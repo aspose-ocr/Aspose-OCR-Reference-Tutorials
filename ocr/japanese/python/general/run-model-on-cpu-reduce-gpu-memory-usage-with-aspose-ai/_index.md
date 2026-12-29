@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: CPUでモデルを実行し、Aspose AIでGPUレイヤーを設定してGPUメモリ使用量を削減する方法を学びます。コードスニペット付きのステップバイステップガイド。
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

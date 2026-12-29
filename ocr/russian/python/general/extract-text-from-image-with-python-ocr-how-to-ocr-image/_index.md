@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Извлеките текст из изображения с помощью библиотеки aocr для Python.
   Узнайте, как выполнять OCR изображения, загружать изображение для OCR и распознавать
   специальные символы всего в несколько строк.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

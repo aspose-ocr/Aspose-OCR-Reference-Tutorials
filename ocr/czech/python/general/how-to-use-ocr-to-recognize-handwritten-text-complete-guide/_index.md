@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Jak používat OCR k rozpoznání ručně psaného textu na obrázcích. Naučte
   se extrahovat ručně psaný text, převést ručně psaný obrázek a získat čisté výsledky
   rychle.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Naučte se, jak provádět OCR PDF souborů v Pythonu, extrahovat text z
   PDF a převádět PDF na text pomocí streamového přístupu. Jednoduché kroky pro zpracování
   naskenovaných PDF.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

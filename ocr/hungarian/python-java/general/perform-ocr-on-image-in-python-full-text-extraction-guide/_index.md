@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Végezzen OCR-t képen a Python OCR könyvtárával. Tanulja meg, hogyan lehet
   szöveget észlelni a képen, szöveget felismerni JPEG-ből, és hatékonyan kinyerni
   a szöveget a beolvasott képről.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

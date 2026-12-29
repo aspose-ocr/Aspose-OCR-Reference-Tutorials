@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Perform OCR on image using Python. Learn how to convert image to text
   python, load image for OCR and extract Cyrillic text from image in minutes.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

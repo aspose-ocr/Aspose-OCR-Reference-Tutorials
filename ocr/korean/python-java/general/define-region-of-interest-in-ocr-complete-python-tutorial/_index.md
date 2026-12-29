@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: OCR에서 ID 카드의 스페인어 텍스트를 추출하기 위해 관심 영역을 정의합니다. OCR을 위한 이미지를 로드하고 ROI를 효율적으로
   지정하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

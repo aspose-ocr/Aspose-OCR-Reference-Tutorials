@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Carregue OCR de imagem rapidamente com Python. Aprenda como criar um
   motor OCR, lidar com erros e extrair texto em um tutorial passo a passo.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

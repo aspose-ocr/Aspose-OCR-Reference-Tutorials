@@ -4,7 +4,7 @@ date: 2026-04-26
 description: OCR'yi hızlı ve güvenilir bir şekilde nasıl oluşturacağınızı öğrenin.
   Görüntüden metin çıkarmayı, OCR için görüntüyü yüklemeyi ve özel bir sözlükle PNG
   üzerinde OCR çalıştırmayı öğrenin.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

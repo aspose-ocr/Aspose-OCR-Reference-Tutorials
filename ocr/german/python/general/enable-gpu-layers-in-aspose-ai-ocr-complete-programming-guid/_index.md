@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Aktivieren Sie GPU‑Schichten, um Aspose AI OCR zu beschleunigen. Erfahren
   Sie, wie Sie das Modell von HuggingFace herunterladen, das LLM‑Modell konfigurieren
   und die OCR‑Genauigkeit mit Nachbearbeitung verbessern.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace

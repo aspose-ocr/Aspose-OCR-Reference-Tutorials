@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Képet gyorsan szöveggé alakít—tudja meg, hogyan lehet szöveget kinyerni
   a képből, és szöveget felismerni PNG-ből az Aspose OCR Pythonban. Lépésről‑lépésre
   útmutató.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Hoe modellen weer te geven in Aspose OCR AI met Python – leer hoe je
   het modelpad krijgt, geïnstalleerde modellen controleert en in enkele seconden een
   Python‑modellijst ophaalt.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

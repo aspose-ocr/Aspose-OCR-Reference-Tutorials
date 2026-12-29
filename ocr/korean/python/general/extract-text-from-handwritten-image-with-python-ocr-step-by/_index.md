@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python OCR을 사용하여 손글씨 이미지에서 텍스트를 추출합니다. 손글씨 사진을 빠르고 신뢰성 있게 텍스트로 변환하는 방법을
   배워보세요.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

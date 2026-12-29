@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Python kullanarak OCR için görüntüleri nasıl ön işleme alacağınızı öğrenin.
   Otsu yöntemiyle görüntüyü ikili hale getirmeyi, taranmış belgeleri nasıl düzleştireceğinizi
   ve Almanca metin için OCR doğruluğunu nasıl artıracağınızı keşfedin.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

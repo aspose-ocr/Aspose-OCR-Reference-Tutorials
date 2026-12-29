@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: How to use OCR to recognize handwritten text in images. Learn to extract
   handwritten text, convert handwritten image, and get clean results fast.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

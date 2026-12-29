@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: تحويل PDF إلى نص باستخدام OCR في بايثون. تعلّم كيفية استخراج النص من
   PDF، إجراء معالجة OCR على دفعات، وتحميل PDF للـ OCR في بضع خطوات سهلة.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

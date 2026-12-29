@@ -4,7 +4,7 @@ date: 2026-06-19
 description: قم بإجراء التعرف الضوئي على الأحرف (OCR) على الصورة باستخدام مكتبة OCR
   في بايثون. تعلّم كيفية اكتشاف النص من الصورة، التعرف على النص من ملف JPEG، واستخراج
   النص من الصورة الممسوحة ضوئياً بكفاءة.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

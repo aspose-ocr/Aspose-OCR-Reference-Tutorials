@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Выполняйте OCR на изображении, чтобы быстро извлекать текст. Узнайте,
   как загрузить изображение для OCR, создать OCR‑движок и повысить точность распознавания
   с помощью языковых настроек.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

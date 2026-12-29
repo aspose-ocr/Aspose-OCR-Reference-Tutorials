@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Cara menjalankan OCR pada formulir yang dipindai, pelajari cara memproses
   gambar terlebih dahulu untuk mengurangi noise, dan mengekstrak teks dari gambar
   dengan cepat.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

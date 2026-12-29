@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python을 사용하여 이미지에서 OCR을 수행합니다. 이미지에서 텍스트로 변환하는 방법, OCR을 위한 이미지 로드 및 몇
   분 안에 이미지에서 키릴 문자 텍스트를 추출하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

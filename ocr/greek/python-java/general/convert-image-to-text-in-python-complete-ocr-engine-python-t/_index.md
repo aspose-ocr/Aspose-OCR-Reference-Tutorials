@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Μετατρέψτε την εικόνα σε κείμενο με Python OCR – ένα βήμα‑προς‑βήμα παράδειγμα
   Python OCR που δείχνει πώς να εξάγετε κείμενο από εικόνα και να αναγνωρίσετε κείμενο
   από jpg.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

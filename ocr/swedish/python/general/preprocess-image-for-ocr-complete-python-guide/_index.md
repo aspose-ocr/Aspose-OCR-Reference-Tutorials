@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Förbehandla bild för OCR med automatisk rotation, binarisering och brusreducering
   i Python. Få strukturerad JSON‑utdata med en OCR‑motor.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

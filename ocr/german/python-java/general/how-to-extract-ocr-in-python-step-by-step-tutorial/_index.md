@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Wie man OCR aus Bildern mit Python extrahiert – ein Python‑OCR‑Beispiel,
   das zeigt, wie man ein Bild für OCR lädt und Text von einer Quittung extrahiert.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

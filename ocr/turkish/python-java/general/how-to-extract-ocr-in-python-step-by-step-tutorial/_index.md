@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Python kullanarak görüntülerden OCR nasıl çıkarılır – OCR için görüntüyü
   nasıl yükleyeceğinizi ve bir makbuzdan metin çıkaracağınızı gösteren bir Python
   OCR örneği.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

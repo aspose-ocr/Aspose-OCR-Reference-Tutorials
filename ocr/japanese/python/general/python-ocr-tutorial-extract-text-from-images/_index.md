@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: Aspose OCR Cloud を使用した Python OCR チュートリアルです。Python で画像からテキストを抽出する方法を示します。OCR
   用に画像を読み込み、数分で画像をプレーンテキストに変換する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python

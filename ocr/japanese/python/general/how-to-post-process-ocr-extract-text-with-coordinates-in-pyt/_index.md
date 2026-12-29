@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: OCR結果を後処理し、座標付きテキストを抽出する方法。構造化出力とAI補正を用いたステップバイステップの解決策を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

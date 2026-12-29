@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Python का उपयोग करके OCR के लिए छवियों की पूर्व-प्रसंस्करण कैसे करें।
   Otsu विधि से छवि को बाइनराइज़ करना, स्कैन किए गए दस्तावेज़ों को डेस्क्यू करना, और
   जर्मन टेक्स्ट के लिए OCR की सटीकता सुधारना सीखें।
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

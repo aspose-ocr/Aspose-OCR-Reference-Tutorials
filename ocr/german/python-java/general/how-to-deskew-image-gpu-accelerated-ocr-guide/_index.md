@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Erfahren Sie, wie Sie Bilder entzerren und den Bildkontrast erhöhen,
   um schnell Klartext zu erhalten. Enthält Schritt‑für‑Schritt‑Python‑Code und Tipps
   zur Textextraktion.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

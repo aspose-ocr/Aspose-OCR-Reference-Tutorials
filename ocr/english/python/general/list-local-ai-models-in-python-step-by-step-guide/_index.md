@@ -4,7 +4,7 @@ date: 2026-08-15
 description: List local AI models in Python quickly. Learn how to verify initialization,
   trigger automatic model download, and check the model directory with clear code
   examples.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

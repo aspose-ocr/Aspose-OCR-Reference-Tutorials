@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Rozpoznawaj tekst z obrazu szybko, ucząc się, jak wczytać obraz do OCR
   i wyodrębnić dane z określonego obszaru. Skorzystaj z tego praktycznego przewodnika.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: AsposeAI'dan bilgi görüntülemeyi, yerel modelleri listeleyerek, model
   adını, boyutunu ve son kullanılan zaman damgasını net bir Python örneğiyle öğrenin.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

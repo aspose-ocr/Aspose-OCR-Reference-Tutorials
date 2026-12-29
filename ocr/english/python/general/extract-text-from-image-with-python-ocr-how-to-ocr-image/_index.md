@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Extract text from image using Python's aocr library. Learn how to OCR
   image, load image for OCR, and recognize special characters in just a few lines.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

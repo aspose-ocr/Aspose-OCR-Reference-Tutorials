@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cómo ejecutar OCR en un formulario escaneado, aprender a preprocesar
   la imagen para reducir el ruido y extraer texto de la imagen rápidamente.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

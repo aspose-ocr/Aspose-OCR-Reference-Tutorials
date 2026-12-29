@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: OCRでの自動言語検出が簡単に。画像OCRの読み込み方法、自動言語検出の有効化、テキスト画像の認識を数ステップで学びましょう。
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

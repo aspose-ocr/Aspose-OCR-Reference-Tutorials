@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Model dizinini ayarlayın ve AsposeAI ile modelleri otomatik olarak indirin.
   Sadece birkaç adımda modelleri verimli bir şekilde önbelleğe almayı öğrenin.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: حمّل نموذج Hugging Face لتعزيز دقة OCR. تعلّم معالج ما بعد الذكاء الاصطناعي
   لتصحيح الأخطاء الإملائية وكيفية تحسين نتائج OCR باستخدام بايثون.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai

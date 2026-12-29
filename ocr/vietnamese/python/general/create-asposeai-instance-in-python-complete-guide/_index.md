@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Tạo nhanh một thể hiện AsposeAI trong Python, bao gồm cấu hình mô hình
   mặc định và một callback ghi log tùy chỉnh để có cái nhìn sâu hơn.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

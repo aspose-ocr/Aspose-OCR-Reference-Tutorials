@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Jak rychle inicializovat AI, povolit automatické stahování, nastavit
   cestu k modelu a nakonfigurovat vrstvy GPU v Pythonu pomocí AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

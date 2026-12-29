@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: เรียนรู้วิธีทำ OCR ด้วย Python และจดจำข้อความจากไฟล์รูปภาพ คู่มือนี้แสดงวิธีดึงข้อความจากไฟล์
   PNG และแปลงรูปภาพเป็นข้อความอย่างรวดเร็ว.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

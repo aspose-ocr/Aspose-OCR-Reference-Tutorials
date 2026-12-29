@@ -4,7 +4,7 @@ date: 2026-06-22
 description: szöveg felismerése PNG-ből az Aspose OCR Python segítségével – tanulja
   meg, hogyan töltsön be képet OCR-hez, konvertálja a képet szöveggé, és olvassa el
   a szöveget a képről gyorsan.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text

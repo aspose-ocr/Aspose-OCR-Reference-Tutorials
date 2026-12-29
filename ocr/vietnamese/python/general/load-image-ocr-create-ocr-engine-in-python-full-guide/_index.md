@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Tải nhanh OCR hình ảnh bằng Python. Tìm hiểu cách tạo engine OCR, xử
   lý lỗi và trích xuất văn bản trong một hướng dẫn từng bước.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

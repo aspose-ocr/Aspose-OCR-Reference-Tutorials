@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: Pythonで推論時間の測定方法を学び、Hugging FaceからGGUFモデルをロードし、GPUの使用を最適化してより高速な結果を得る方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model

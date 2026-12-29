@@ -5,7 +5,7 @@ description: Effectuez la reconnaissance optique de caractères (OCR) sur une im
   pour extraire rapidement le texte de l'image. Apprenez comment charger une image
   pour l'OCR, créer un moteur OCR et améliorer la précision de l'OCR grâce aux options
   de langue.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

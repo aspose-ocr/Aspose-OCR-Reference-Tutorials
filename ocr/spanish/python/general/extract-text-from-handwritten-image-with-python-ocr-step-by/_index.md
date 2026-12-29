@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Extrae texto de una imagen manuscrita usando OCR de Python. Aprende cómo
   convertir una foto manuscrita a texto de forma rápida y fiable.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

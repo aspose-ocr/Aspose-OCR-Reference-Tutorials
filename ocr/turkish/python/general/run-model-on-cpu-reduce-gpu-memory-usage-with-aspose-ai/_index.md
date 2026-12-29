@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Modeli CPU’da çalıştırın ve Aspose AI’da GPU katmanlarını yapılandırarak
   GPU bellek kullanımını azaltmayı öğrenin. Kod parçacıklarıyla adım adım rehber.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Extrahera text från bild med Python OCR. Lär dig hur du laddar bild för
   OCR, utför OCR i Python och konverterar kvitto till JSON i några enkla steg.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

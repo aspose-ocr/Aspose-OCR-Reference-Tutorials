@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python OCR을 사용하여 이미지에서 텍스트를 추출합니다. OCR을 위한 이미지 로드 방법, Python에서 OCR 수행
   방법, 영수증을 JSON으로 변환하는 간단한 단계들을 배워보세요.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

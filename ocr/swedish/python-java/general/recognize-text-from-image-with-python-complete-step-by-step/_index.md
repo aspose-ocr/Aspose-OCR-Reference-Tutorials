@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Känn igen text från en bild med Python OCR. Lär dig hur du laddar bilden
   för OCR, ställer in hög noggrannhetsläge och kör OCR-igenkänning för att konvertera
   bilden till text.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

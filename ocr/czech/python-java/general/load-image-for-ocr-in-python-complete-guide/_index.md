@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Naučte se, jak načíst obrázek pro OCR v Pythonu a extrahovat text z obrázku
   v pythonovém stylu. Tento krok‑za‑krokem tutoriál ukazuje, jak efektivně používat
   OCR knihovnu.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

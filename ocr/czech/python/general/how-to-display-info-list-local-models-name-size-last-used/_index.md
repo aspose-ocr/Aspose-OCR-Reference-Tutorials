@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Naučte se, jak zobrazit informace z AsposeAI výpisem lokálních modelů,
   zobrazením názvu modelu, velikosti a časového razítka posledního použití v přehledném
   příkladu v Pythonu.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

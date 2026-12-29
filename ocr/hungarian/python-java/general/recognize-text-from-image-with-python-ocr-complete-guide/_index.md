@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Ismerje fel a szöveget a képről egy Python OCR motor segítségével – tanulja
   meg, hogyan nyerjen ki szöveget egy nyugtából, és percek alatt javítsa az OCR pontosságát.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

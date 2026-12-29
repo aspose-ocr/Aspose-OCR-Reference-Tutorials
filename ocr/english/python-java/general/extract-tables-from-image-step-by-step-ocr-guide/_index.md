@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Extract tables from image and convert image to spreadsheet using Python
   OCR. Learn how to load image for OCR, read tables and extract table data.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

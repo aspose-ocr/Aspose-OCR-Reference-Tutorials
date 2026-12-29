@@ -4,7 +4,7 @@ date: 2026-05-03
 description: วิธีทำ OCR รูปภาพเป็นชุดโดยใช้ Aspose OCR และการตรวจสอบการสะกดด้วย AI
   เรียนรู้วิธีดึงข้อความจากรูปภาพ ใช้การตรวจสอบการสะกด แหล่งทรัพยากร AI ฟรี และแก้ไขข้อผิดพลาดของ
   OCR
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

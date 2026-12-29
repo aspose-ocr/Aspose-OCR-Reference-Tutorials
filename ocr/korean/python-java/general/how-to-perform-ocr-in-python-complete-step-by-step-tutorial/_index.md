@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python에서 OCR을 수행하고 이미지 파일의 텍스트를 인식하는 방법을 배워보세요. 이 가이드는 PNG에서 텍스트를 추출하고
   이미지를 빠르게 텍스트로 변환하는 방법을 보여줍니다.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hogyan OCR-eljünk képet Pythonban, és nyerjünk ki szöveget a képből.
   Tanulja meg, hogyan konvertáljon jegyzetet szöveggé egy Python OCR példával az Aspose
   OCR Cloud használatával.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

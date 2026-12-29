@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Πώς να κάνετε OCR σε PDF χρησιμοποιώντας το Aspose OCR Cloud. Μάθετε
   να εξάγετε κείμενο από PDF, να μετατρέπετε σελίδα PDF σε PNG και να αποθηκεύετε
   εικόνες σελίδων PDF με Python.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

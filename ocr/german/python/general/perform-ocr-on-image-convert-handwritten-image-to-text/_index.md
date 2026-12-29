@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Führen Sie OCR auf einem Bild durch und extrahieren Sie handgeschriebenen
   Text aus einem Foto. Lernen Sie, wie man ein handgeschriebenes Bild konvertiert,
   Text aus einer JPG extrahiert und Text aus einem Foto erkennt.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

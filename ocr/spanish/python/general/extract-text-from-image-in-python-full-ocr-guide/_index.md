@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Extrae texto de una imagen usando OCR en Python. Aprende cómo cargar
   la imagen para OCR, realizar OCR en Python y convertir el recibo a JSON en unos
   simples pasos.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

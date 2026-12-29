@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Lokale KI-Modelle in Python schnell auflisten. Lernen Sie, wie Sie die
   Initialisierung überprüfen, den automatischen Modell‑Download auslösen und das Modelldirectory
   mit klaren Codebeispielen prüfen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

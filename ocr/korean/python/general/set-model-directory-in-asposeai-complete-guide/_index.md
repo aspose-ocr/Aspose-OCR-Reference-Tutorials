@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: AsposeAI를 사용하여 모델 디렉터리를 설정하고 모델을 자동으로 다운로드하세요. 몇 단계만으로 모델을 효율적으로 캐시하는
   방법을 배우세요.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

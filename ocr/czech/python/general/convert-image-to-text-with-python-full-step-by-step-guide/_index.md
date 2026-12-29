@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Převod obrázku na text pomocí Aspose OCR a vyčištění OCR textu v Pythonu.
   Naučte se, jak extrahovat text z obrázku a následně jej zpracovat v jednom skriptu.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

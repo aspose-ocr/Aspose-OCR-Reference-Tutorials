@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Python OCR का उपयोग करके छवि से तालिकाएँ निकालें और छवि को स्प्रेडशीट
   में बदलें। जानें कि OCR के लिए छवि कैसे लोड करें, तालिकाएँ पढ़ें और तालिका डेटा
   निकालें।
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

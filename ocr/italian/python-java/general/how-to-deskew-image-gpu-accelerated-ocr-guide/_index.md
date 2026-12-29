@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Scopri come raddrizzare le immagini e aumentare il contrasto per ottenere
   rapidamente testo semplice. Include codice Python passo‑passo e consigli per l'estrazione
   del testo.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

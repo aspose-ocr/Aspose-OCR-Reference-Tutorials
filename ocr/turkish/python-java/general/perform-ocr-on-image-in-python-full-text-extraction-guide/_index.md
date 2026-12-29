@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Python'un OCR kütüphanesini kullanarak görüntüde OCR yapın. Görüntüden
   metin algılamayı, JPEG'den metin tanımayı ve taranmış görüntüden metni verimli bir
   şekilde çıkarmayı öğrenin.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

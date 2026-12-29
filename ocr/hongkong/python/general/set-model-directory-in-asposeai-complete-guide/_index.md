@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 設定模型目錄，並使用 AsposeAI 自動下載模型。只需幾個步驟，即可學習如何有效快取模型。
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

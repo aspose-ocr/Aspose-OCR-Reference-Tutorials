@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python OCR का उपयोग करके छवियों से टेक्स्ट निकालें। स्वचालित भाषा पहचान,
   समानांतर प्रोसेसिंग और बैच पहचान को एक संक्षिप्त ट्यूटोरियल में सीखें।
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

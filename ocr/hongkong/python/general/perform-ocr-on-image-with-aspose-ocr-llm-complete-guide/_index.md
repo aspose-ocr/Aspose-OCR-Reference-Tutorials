@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 使用 Aspose OCR 與 Hugging Face 模型對圖像執行 OCR。了解如何下載 Hugging Face 模型、從發票中提取文字，並釋放
   GPU 資源。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

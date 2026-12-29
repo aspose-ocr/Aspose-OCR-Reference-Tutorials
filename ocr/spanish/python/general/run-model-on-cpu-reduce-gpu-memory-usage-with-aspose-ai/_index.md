@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Ejecute el modelo en CPU y aprenda a reducir el uso de memoria GPU configurando
   capas GPU en Aspose AI. Guía paso a paso con fragmentos de código.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

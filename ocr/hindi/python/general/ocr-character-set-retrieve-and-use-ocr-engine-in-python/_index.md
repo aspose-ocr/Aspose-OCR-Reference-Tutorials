@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'OCR कैरेक्टर सेट गाइड: जानिए कैसे OCR इंजन का उपयोग करके लैटिन और सिरिलिक
   लिपियों के लिए समर्थित अक्षरों की सूची बनाएं, पूर्ण Python उदाहरणों के साथ।'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

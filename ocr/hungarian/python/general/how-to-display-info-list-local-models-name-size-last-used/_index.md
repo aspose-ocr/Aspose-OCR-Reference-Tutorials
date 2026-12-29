@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Tanulja meg, hogyan jelenítheti meg az AsposeAI adatait a helyi modellek
   felsorolásával, a modell nevét, méretét és az utolsó használati időbélyeget egy
   világos Python példában.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

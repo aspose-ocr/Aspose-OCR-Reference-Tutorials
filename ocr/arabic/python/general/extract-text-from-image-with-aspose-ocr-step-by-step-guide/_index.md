@@ -3,7 +3,7 @@ category: general
 date: 2026-02-27
 description: تعلم كيفية تصحيح أخطاء OCR واستخراج النص من الصورة باستخدام Aspose OCR
   في بايثون. يوضح هذا الدليل كيفية تحميل الصورة للـ OCR وتنظيف النتائج.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr

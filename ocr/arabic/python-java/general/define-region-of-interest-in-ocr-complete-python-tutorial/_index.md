@@ -4,7 +4,7 @@ date: 2026-06-16
 description: حدد منطقة الاهتمام في تقنية التعرف الضوئي على الأحرف لاستخراج النص الإسباني
   من بطاقات الهوية. تعلّم كيفية تحميل الصورة للتعرف الضوئي على الأحرف وتحديد منطقة
   الاهتمام بكفاءة.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

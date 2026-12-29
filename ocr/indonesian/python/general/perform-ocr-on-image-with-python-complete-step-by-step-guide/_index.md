@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Lakukan OCR pada gambar menggunakan Python. Pelajari cara mengonversi
   gambar menjadi teks dengan Python, memuat gambar untuk OCR, dan mengekstrak teks
   Cyrillic dari gambar dalam hitungan menit.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

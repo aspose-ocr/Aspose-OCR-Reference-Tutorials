@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-07
 description: 使用 Aspose OCR AI 在 Python 中校正 OCR 錯誤——快速 int8 模型與精準 Qwen2.5 校正說明（開發者專用）
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing

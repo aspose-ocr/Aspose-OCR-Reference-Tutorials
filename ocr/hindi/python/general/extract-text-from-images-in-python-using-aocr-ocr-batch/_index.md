@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python aocr लाइब्रेरी के साथ छवियों से टेक्स्ट निकालें – बैच OCR सीखें,
   पहचान मोड को प्रिंटेड सेट करें, और एक AI पोस्टप्रोसेसर जोड़ें।
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

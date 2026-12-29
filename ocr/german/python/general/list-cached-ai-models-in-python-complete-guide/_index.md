@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Erfahren Sie, wie Sie zwischengespeicherte KI‑Modelle mit dem AI‑SDK
   in Python auflisten. Enthält Schritte zum Abrufen des Modell‑Cache‑Verzeichnisses
   und zur effizienten Verwaltung lokaler KI‑Modelle.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Szybko uzyskaj obsługiwane znaki OCR przy użyciu biblioteki aocr. Dowiedz
   się, jak wyświetlić listę znaków OCR, ustawić języki i debugować silnik OCR w Pythonie.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

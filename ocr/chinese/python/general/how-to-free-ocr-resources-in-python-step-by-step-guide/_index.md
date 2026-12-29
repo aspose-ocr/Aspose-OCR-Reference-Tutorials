@@ -2,7 +2,7 @@
 category: general
 date: 2026-02-09
 description: 学习如何在 Python 中使用 Aspose OCR AI 释放 OCR 资源以及列出磁盘上的 AI 模型。为开发者提供快速、完整的指南。
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

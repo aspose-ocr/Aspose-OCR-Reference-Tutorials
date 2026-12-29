@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: OCR sonuçlarını nasıl son işleme tabi tutar ve koordinatlarla metin çıkarırsınız.
   Yapılandırılmış çıktı ve AI düzeltmesi kullanarak adım adım bir çözüm öğrenin.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: スキャンしたフォームでOCRを実行し、ノイズを減らす画像前処理を学び、画像からテキストを迅速に抽出する方法。
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

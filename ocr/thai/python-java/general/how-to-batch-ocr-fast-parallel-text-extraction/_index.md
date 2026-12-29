@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: วิธีทำ OCR เป็นชุดอย่างมีประสิทธิภาพด้วย Python—เรียนรู้การดึงข้อความจากภาพและการแปลง
   OCR ของ PDF ด้วยการประมวลผลแบบขนาน
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

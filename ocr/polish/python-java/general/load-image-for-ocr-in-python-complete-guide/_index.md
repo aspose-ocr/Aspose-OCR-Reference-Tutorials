@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Dowiedz się, jak wczytać obraz do OCR w Pythonie i wyodrębnić tekst z
   obrazu w stylu Pythona. Ten krok po kroku poradnik pokazuje, jak efektywnie korzystać
   z biblioteki OCR.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

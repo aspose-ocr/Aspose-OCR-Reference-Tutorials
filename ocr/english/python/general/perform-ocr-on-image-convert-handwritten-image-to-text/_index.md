@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Perform OCR on image and extract handwritten text from a photo. Learn
   how to convert handwritten image, extract text from jpg, and recognize text from
   photo.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

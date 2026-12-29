@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Hogyan javítsuk az OCR kimenetet és futtassuk az OCR-t képen az Aspose
   OCR segítségével, majd egy Hugging Face modellt használjunk a hibák kijavításához.
   Tanulja meg, hogyan ismerje fel a szöveget és töltse be a képet az OCR-hez.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: hur man batchar OCR effektivt med Python—lär dig extrahera text från
   bilder och PDF OCR‑konvertering med parallell bearbetning
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

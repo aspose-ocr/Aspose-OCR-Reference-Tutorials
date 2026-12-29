@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Esegui OCR sull'immagine per estrarre rapidamente il testo dall'immagine.
   Scopri come caricare l'immagine per l'OCR, creare il motore OCR e migliorare la
   precisione dell'OCR con le opzioni linguistiche.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

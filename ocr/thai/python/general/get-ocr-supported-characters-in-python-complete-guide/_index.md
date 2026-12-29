@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: รับอักขระที่รองรับ OCR อย่างรวดเร็วด้วยไลบรารี aocr. เรียนรู้วิธีแสดงรายการอักขระ
   OCR, ตั้งค่าภาษา, และดีบักเอนจิน OCR ของคุณใน Python.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

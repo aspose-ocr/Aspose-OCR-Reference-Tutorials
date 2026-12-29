@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Erstelle einfach eine AsposeAI‑Instanz in Python. Erfahre, wie du die
   Aspose‑AI‑Bibliothek mit den Standardeinstellungen und einem optionalen Logging‑Callback
   einrichtest.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: จดจำข้อความจากภาพด้วยเครื่องมือ OCR ของ Python – เรียนรู้วิธีดึงข้อความจากใบเสร็จและเพิ่มความแม่นยำของ
   OCR ภายในไม่กี่นาที.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

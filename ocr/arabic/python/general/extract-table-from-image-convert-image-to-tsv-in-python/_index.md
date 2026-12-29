@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: استخراج جدول من صورة باستخدام OCR في بايثون. تعلم كيفية استخراج الجدول،
   تحويل الصورة إلى TSV، وإتقان تقنيات OCR للجدول باستخدام بايثون.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

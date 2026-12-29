@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Αναγνωρίστε γρήγορα χειρόγραφο κείμενο χρησιμοποιώντας το Aocr. Μάθετε
   πώς να ενεργοποιήσετε το πρόσθετο χειρογράφου, να φορτώσετε εικόνα για OCR και να
   εξάγετε κείμενο από την εικόνα.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

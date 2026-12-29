@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Impara a raddrizzare l'immagine, riconoscere il testo dall'immagine e
   creare una pipeline di pre‑elaborazione delle immagini per rimuovere il rumore dalla
   scansione e convertire l'immagine scansionata in testo.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

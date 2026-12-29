@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Cara memperbaiki kesalahan OCR menggunakan post‑processor khusus di Python.
   Pelajari cara mendaftarkan, membersihkan teks OCR, menangani output terstruktur,
   dan melepaskan sumber daya model.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

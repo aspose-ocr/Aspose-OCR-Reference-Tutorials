@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Cara melakukan OCR gambar di Python dan mengekstrak teks dari gambar.
   Pelajari cara mengubah catatan menjadi teks dengan contoh OCR Python menggunakan
   Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

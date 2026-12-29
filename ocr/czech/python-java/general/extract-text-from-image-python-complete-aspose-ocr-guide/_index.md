@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Extrahujte text z obrázku v Pythonu pomocí Aspose OCR. Naučte se krok
   za krokem tutoriál OCR v Pythonu s podporou smíšených latinských a cyrilických znaků.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python

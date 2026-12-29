@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: 使用 Python OCR 從影像中提取表格。學習如何提取表格、將影像轉換為 TSV，並掌握 OCR 表格影像的 Python 技巧。
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

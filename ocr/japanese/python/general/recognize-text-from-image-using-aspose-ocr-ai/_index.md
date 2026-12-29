@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: Aspose OCRで画像からテキストを認識する – OCR用に画像を読み込む方法と、PythonでAIポストプロセッシングを使用して画像に対してOCRを実行する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

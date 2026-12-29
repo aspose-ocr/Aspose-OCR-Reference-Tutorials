@@ -4,7 +4,7 @@ date: 2026-06-16
 description: herken tekst van een afbeelding met Python OCR. Leer hoe je een afbeelding
   laadt voor OCR, de hoge‑nauwkeurigheidmodus instelt en OCR‑herkenning uitvoert om
   de afbeelding naar tekst te converteren.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

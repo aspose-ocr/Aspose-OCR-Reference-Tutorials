@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: تعلم كيفية قياس زمن الاستدلال في بايثون، وتحميل نموذج GGUF من Hugging
   Face، وتحسين استخدام وحدة معالجة الرسومات للحصول على نتائج أسرع.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model

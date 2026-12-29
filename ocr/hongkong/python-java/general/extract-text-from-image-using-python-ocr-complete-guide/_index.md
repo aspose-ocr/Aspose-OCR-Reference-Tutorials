@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: 使用 Python OCR 在幾分鐘內從圖片中提取文字。探索多語言圖片 OCR、自動偵測語言的 OCR，以及如何準確提取 OCR 文字。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

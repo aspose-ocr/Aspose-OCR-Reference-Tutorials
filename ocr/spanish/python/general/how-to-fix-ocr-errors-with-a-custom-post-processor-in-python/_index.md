@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Cómo corregir errores de OCR usando un post‑procesador personalizado
   en Python. Aprende a registrar, limpiar texto OCR, manejar salida estructurada y
   liberar los recursos del modelo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

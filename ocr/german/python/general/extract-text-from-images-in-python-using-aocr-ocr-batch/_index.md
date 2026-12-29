@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Extrahiere Text aus Bildern mit der Python‑aocr‑Bibliothek – lerne Batch‑OCR,
   setze den Erkennungsmodus auf gedruckt und füge einen KI‑Postprozessor hinzu.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

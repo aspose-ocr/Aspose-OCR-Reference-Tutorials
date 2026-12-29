@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: 使用 Aocr 快速识别手写文本。了解如何启用手写插件、加载 OCR 图像并从图像中提取文本。
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

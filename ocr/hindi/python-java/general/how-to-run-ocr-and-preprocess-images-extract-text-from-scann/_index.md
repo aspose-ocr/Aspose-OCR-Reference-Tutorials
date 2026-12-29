@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: स्कैन किए गए फ़ॉर्म पर OCR कैसे चलाएँ, शोर को कम करने के लिए छवि को कैसे
   प्री‑प्रोसेस करें, और छवि से तेज़ी से टेक्स्ट निकालें।
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Aspose OCR AI'yi Python'da kullanarak OCR kaynaklarını nasıl serbest
   bırakacağınızı ve disk üzerindeki AI modellerini nasıl listeleyeceğinizi öğrenin.
   Geliştiriciler için hızlı ve eksiksiz bir rehber.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

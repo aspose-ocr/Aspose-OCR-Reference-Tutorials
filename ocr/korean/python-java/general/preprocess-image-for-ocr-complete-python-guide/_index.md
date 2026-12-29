@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Python으로 OCR을 위한 이미지 전처리로 정확도를 높이세요. 전체 이미지 전처리 파이프라인을 배우고, OCR 결과를 개선하며,
   키릴 문자 이미지에서 텍스트를 추출합니다.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

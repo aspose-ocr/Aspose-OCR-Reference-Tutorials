@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 使用 Aspose OCR 在 Python 中从图像提取文本。了解如何提取文本、将图像转换为文本，以及加载图像进行 OCR，并支持多语言。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text

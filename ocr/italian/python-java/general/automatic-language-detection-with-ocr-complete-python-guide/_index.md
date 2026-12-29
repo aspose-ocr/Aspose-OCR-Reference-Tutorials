@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Rilevamento automatico della lingua nell'OCR reso semplice. Scopri come
   caricare l'OCR di un'immagine, abilitare il rilevamento automatico della lingua
   e riconoscere il testo dell'immagine in pochi passaggi.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

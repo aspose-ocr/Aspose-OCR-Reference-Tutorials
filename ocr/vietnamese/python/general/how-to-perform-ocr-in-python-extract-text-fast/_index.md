@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Học cách thực hiện OCR trong Python và dễ dàng trích xuất văn bản từ
   hình ảnh, đọc văn bản từ bản quét, hoặc trích xuất văn bản từ hoá đơn bằng OcrEngine
   đơn giản.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

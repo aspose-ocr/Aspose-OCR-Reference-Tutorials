@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Comment utiliser l'OCR pour extraire du texte manuscrit à partir d'images.
   Apprenez pas à pas comment reconnaître le texte manuscrit, exécuter l'OCR sur des
   fichiers image et filtrer les résultats à haute confiance.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR के साथ छवि को टेक्स्ट में बदलें – एक चरण‑दर‑चरण Python OCR
   उदाहरण जो दिखाता है कि छवि से टेक्स्ट कैसे निकालें और JPG से टेक्स्ट कैसे पहचानें।
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

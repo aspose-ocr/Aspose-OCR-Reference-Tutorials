@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: PythonのOCRエンジンを使用して画像からテキストを認識する – レシートからテキストを抽出し、数分でOCR精度を向上させる方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

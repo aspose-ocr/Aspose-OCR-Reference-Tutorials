@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Thực hiện OCR trên hình ảnh bằng thư viện OCR của Python. Tìm hiểu cách
   phát hiện văn bản từ hình ảnh, nhận dạng văn bản từ JPEG và trích xuất văn bản từ
   ảnh quét một cách hiệu quả.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

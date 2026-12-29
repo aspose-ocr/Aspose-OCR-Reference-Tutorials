@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Hogyan postprocesszáljuk az OCR eredményeket és nyerjünk ki szöveget
   koordinátákkal. Tanuljon meg egy lépésről‑lépésre megoldást strukturált kimenet
   és AI‑korrekció használatával.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

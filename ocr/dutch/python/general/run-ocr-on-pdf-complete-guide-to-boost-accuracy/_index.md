@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Leer hoe je OCR op PDF uitvoert en de OCR‑nauwkeurigheid verbetert met
   een Hugging Face‑model. Stapsgewijze installatie, PDF laden voor OCR en het Hugging Face‑model
   configureren.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

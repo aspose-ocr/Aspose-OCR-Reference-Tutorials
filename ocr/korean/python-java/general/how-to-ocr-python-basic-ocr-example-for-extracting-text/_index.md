@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: '파이썬 OCR 방법: 기본 OCR 예제를 사용하여 이미지에서 텍스트를 추출하고 TIFF 파일을 파이썬으로 읽는 방법을 배웁니다.
   빠른 실행 가능한 코드 포함.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

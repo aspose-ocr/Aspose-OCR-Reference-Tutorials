@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Töltsd le gyorsan az OCR modellt az Aspose OCR Python segítségével. Tanuld
   meg, hogyan állítsd be a modell könyvtárát, konfiguráld a modell útvonalát, és hogyan
   töltsd le a modellt néhány sorban.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model

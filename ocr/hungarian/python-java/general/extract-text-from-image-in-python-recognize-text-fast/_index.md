@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Kép szövegének kinyerése Python OCR-rel. Tanulja meg, hogyan ismerje
   fel a szöveget a képen, hogyan töltsön be képet OCR-hez, és hogyan állítsa be az
   OCR nyelvét néhány sorban.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

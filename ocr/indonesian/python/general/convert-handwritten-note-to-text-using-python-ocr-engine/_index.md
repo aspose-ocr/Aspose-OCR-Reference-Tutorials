@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Ubah catatan tulisan tangan menjadi teks dengan cepat menggunakan Python.
   Pelajari cara mengekstrak teks dari gambar menggunakan OCR dan mengaktifkan pengenalan
   tulisan tangan dalam beberapa langkah.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'OCR karakter seti rehberi: OCR motorunu kullanarak Latin ve Kiril alfabeleri
   için desteklenen karakterleri tam Python örnekleriyle nasıl listeleyeceğinizi öğrenin.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

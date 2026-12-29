@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: تعلم كيفية تحرير موارد OCR وكيفية سرد نماذج الذكاء الاصطناعي على القرص
   باستخدام Aspose OCR AI في بايثون. دليل سريع وشامل للمطورين.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

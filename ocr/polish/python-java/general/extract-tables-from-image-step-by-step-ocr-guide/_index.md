@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Wyodrębnij tabele z obrazu i przekształć obraz w arkusz kalkulacyjny
   przy użyciu OCR w Pythonie. Dowiedz się, jak wczytać obraz do OCR, odczytać tabele
   i wyodrębnić dane tabeli.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

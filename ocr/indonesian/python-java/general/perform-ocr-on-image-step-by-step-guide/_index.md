@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Lakukan OCR pada gambar untuk mengekstrak teks dari gambar dengan cepat.
   Pelajari cara memuat gambar untuk OCR, membuat mesin OCR, dan meningkatkan akurasi
   OCR dengan opsi bahasa.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

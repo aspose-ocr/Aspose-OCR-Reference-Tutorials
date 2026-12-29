@@ -4,7 +4,7 @@ date: 2026-06-25
 description: استخراج النص من الصورة باستخدام Aspose OCR والذكاء الاصطناعي. تعلم كيفية
   تحميل صورة للـ OCR، تحسين دقة الـ OCR، تصحيح أخطاء الـ OCR، وتحرير موارد الذكاء
   الاصطناعي بكفاءة.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

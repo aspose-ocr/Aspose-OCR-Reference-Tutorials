@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: วิธีดึงข้อมูลจาก PDF ด้วย OCR ใน Python – บทเรียนทีละขั้นตอนที่ครอบคลุมการดึงข้อความจาก
   PDF, การจดจำข้อความจากภาพ, และตัวอย่าง OCR ด้วย Python
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

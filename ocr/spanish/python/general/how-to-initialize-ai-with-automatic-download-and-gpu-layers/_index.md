@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Cómo inicializar la IA rápidamente, habilitar la descarga automática,
   establecer la ruta del modelo y configurar las capas GPU en Python usando AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: حمّل OCR للصور بسرعة باستخدام بايثون. تعلّم كيفية إنشاء محرك OCR، ومعالجة
   الأخطاء، واستخراج النص في دليل خطوة بخطوة.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

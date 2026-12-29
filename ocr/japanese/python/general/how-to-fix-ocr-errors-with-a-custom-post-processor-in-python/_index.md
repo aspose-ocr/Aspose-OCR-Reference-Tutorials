@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-03
 description: Pythonでカスタムポストプロセッサを使用してOCRエラーを修正する方法。登録方法、OCRテキストのクリーンアップ、構造化出力の処理、モデルリソースの解放を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

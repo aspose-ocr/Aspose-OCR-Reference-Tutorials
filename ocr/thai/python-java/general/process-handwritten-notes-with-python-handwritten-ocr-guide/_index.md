@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: ประมวลผลบันทึกมือใน Python ด้วย Aspose OCR – เรียนรู้วิธีดึงข้อความจากภาพ
   jpg อย่างรวดเร็ว
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

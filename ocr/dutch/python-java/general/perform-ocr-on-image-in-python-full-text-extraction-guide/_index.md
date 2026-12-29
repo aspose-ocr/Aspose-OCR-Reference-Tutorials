@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Voer OCR uit op een afbeelding met behulp van de OCR‑bibliotheek van
   Python. Leer hoe je tekst uit een afbeelding detecteert, tekst uit een JPEG herkent
   en efficiënt tekst uit een gescande afbeelding extraheert.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

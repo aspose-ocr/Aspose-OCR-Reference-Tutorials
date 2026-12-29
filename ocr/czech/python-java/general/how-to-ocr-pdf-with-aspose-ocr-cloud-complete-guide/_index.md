@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Jak provést OCR PDF pomocí Aspose OCR Cloud. Naučte se extrahovat text
   z PDF, převést stránku PDF na PNG a uložit obrázky stránek PDF v Pythonu.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: Python を使って画像の OCR を実行します。画像をテキストに変換する方法、OCR 用に画像を読み込む方法、数分で画像からキリル文字テキストを抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

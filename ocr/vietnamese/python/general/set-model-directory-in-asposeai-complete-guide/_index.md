@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Đặt thư mục mô hình và tải mô hình tự động bằng AsposeAI. Tìm hiểu cách
   lưu trữ mô hình một cách hiệu quả chỉ trong vài bước.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

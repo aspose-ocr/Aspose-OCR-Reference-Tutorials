@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Aspose AI के साथ मॉडल कैसे सूचीबद्ध करें, ऑटो डाउनलोड सक्षम करें, और
   Python में Hugging Face मॉडल डाउनलोड करें। कैश सेट अप करने और आज ही Aspose AI का
   उपयोग शुरू करने के लिए इस चरण‑दर‑चरण ट्यूटोरियल का पालन करें।
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

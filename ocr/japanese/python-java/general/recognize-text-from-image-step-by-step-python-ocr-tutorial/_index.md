@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 画像からテキストを素早く認識するには、OCR用に画像を読み込む方法と特定領域からデータを抽出する方法を学びましょう。この実践的なガイドに従ってください。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

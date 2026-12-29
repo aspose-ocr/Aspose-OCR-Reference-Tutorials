@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تعلم كيفية تصحيح انحراف الصورة، والتعرف على النص من الصورة، وبناء خط
   أنابيب لمعالجة الصور لإزالة الضوضاء من المسح الضوئي وتحويل الصورة الممسوحة إلى نص.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

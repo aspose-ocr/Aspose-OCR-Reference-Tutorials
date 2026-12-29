@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: เรียนรู้วิธีแก้การเอียงของภาพ, แยกข้อความจากภาพและสร้างกระบวนการเตรียมภาพเพื่อกำจัดสัญญาณรบกวนจากการสแกนและแปลงภาพสแกนเป็นข้อความ.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-02
 description: 画像の傾きを補正し、コントラストを強化してテキストを素早く取得する方法を学びましょう。ステップバイステップのPythonコードとテキスト抽出のコツが含まれています。
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

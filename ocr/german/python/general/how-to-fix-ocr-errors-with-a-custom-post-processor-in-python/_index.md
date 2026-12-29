@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Wie man OCR‑Fehler mit einem benutzerdefinierten Post‑Processor in Python
   behebt. Lernen Sie, wie man registriert, OCR‑Text bereinigt, strukturierte Ausgaben
   verarbeitet und Modellressourcen freigibt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

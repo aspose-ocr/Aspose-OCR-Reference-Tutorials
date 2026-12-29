@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Mengenali teks dari gambar dengan Aspose OCR – pelajari cara memuat gambar
   untuk OCR dan melakukan OCR pada gambar menggunakan pemrosesan pasca‑AI di Python.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 学习如何使用 Python 中的 AI SDK 列出缓存的 AI 模型。包括获取模型缓存目录的步骤以及高效管理本地 AI 模型的方法。
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Aspose AI에서 GPU 레이어를 구성하여 GPU 메모리 사용량을 줄이는 방법을 배우고 모델을 CPU에서 실행하세요. 코드
   스니펫이 포함된 단계별 가이드.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

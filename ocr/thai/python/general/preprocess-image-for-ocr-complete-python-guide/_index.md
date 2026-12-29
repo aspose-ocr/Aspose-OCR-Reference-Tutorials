@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: เตรียมภาพสำหรับ OCR ด้วยการหมุนอัตโนมัติ, การทำไบนารีและการลดสัญญาณรบกวนใน
   Python. รับผลลัพธ์ JSON ที่มีโครงสร้างโดยใช้เครื่องมือ OCR.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

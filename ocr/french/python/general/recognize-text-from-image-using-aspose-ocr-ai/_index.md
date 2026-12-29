@@ -4,7 +4,7 @@ date: 2026-06-06
 description: reconnaître le texte d’une image avec Aspose OCR – apprenez comment charger
   une image pour l’OCR et effectuer l’OCR sur l’image en utilisant le post‑traitement
   IA en Python.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python aocr kütüphanesiyle görüntülerden metin çıkarın – toplu OCR öğrenin,
   tanıma modunu basılı olarak ayarlayın ve bir AI sonrası işleyici ekleyin.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: come impostare la lingua in Aspose OCR Python ed estrarre testo da un'immagine
   usando un dizionario personalizzato. Tutorial passo‑passo per sviluppatori.
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image

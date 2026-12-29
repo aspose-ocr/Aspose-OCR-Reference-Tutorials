@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Học cách chỉnh nghiêng ảnh và tăng độ tương phản ảnh để nhanh chóng lấy
   văn bản thuần. Bao gồm mã Python từng bước và các mẹo để trích xuất văn bản.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Végezzen OCR-t a képen, hogy gyorsan kinyerje a szöveget a képből. Tanulja
   meg, hogyan töltsön be képet OCR-hez, hogyan hozza létre az OCR-motort, és hogyan
   javíthatja az OCR pontosságát nyelvi beállításokkal.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

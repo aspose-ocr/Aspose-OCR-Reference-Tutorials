@@ -4,7 +4,7 @@ date: 2026-05-31
 description: ดาวน์โหลดโมเดล Hugging Face เพื่อเพิ่มความแม่นยำของ OCR. เรียนรู้ AI
   post‑processor สำหรับการแก้ไขการสะกดคำที่ถูกต้องและวิธีการปรับปรุงผลลัพธ์ OCR ด้วย
   Python.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai

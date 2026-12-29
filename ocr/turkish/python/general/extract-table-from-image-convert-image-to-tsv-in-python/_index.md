@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python OCR kullanarak görüntüden tablo çıkarın. Tabloyu nasıl çıkaracağınızı,
   görüntüyü TSV’ye nasıl dönüştüreceğinizi öğrenin ve OCR tablo görüntüsü Python tekniklerinde
   uzmanlaşın.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Pelajari cara mengatur lisensi di Aspose OCR dan cara memvalidasi lisensi
   dengan skrip Python yang ringkas. Ikuti petunjuk langkah demi langkah untuk aktivasi
   tanpa masalah.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

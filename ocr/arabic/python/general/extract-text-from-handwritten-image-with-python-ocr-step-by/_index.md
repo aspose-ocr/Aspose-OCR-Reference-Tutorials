@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: استخراج النص من صورة مكتوبة بخط اليد باستخدام OCR في بايثون. تعلم كيفية
   تحويل صورة مكتوبة بخط اليد إلى نص بسرعة وموثوقية.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

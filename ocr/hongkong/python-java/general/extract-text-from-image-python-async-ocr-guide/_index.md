@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 使用 Aspose OCR 於 Python 從圖像提取文字。學習如何在短短幾分鐘內使用非同步程式碼將掃描圖像轉換為文字。
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text

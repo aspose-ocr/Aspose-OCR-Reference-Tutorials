@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Realiza OCR en una imagen y extrae texto manuscrito de una foto. Aprende
   cómo convertir una imagen manuscrita, extraer texto de un JPG y reconocer texto
   de una foto.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

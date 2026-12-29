@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: छवि से भाषा का पता लगाना और पायथन में OCR का उपयोग करके टेक्स्ट निकालना
   सीखें। स्वचालित भाषा पहचान और टेक्स्ट निष्कर्षण को कवर करने वाला चरण‑दर‑चरण ट्यूटोरियल।
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

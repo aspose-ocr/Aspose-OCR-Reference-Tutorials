@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Nhận dạng văn bản từ hình ảnh bằng công cụ OCR Python – học cách trích
   xuất văn bản từ biên lai và cải thiện độ chính xác của OCR trong vài phút.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

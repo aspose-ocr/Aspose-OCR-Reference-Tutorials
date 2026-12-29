@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Cara mengekstrak teks PDF menggunakan OCR. Pelajari cara memuat PDF sebagai
   gambar, mengenali teks PDF, dan mengekstrak teks dari PDF dengan contoh Python sederhana.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

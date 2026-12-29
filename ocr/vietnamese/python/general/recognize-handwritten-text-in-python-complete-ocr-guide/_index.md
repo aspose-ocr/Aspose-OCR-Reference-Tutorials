@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Nhận dạng văn bản viết tay trong Python bằng aocr – hướng dẫn từng bước
   để chuyển đổi ghi chú viết tay và thực hiện OCR trên hình ảnh.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

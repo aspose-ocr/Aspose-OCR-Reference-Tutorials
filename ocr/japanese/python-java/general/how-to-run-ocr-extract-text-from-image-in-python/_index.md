@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: PNGファイルに対してOCRを実行し、カスタム辞書を使用して画像からテキストを抽出し、OCR精度を向上させる方法。OCR用に画像を素早く読み込む方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

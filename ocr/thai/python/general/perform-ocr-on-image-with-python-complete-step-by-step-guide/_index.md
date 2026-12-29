@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: ทำ OCR บนรูปภาพด้วย Python เรียนรู้วิธีแปลงรูปภาพเป็นข้อความด้วย Python
   โหลดรูปภาพสำหรับ OCR และสกัดข้อความซีริลลิกจากรูปภาพในไม่กี่นาที
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

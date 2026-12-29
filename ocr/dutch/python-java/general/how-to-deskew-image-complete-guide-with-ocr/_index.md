@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Leer hoe je een afbeelding kunt rechtzetten, tekst uit een afbeelding
   kunt herkennen en een beeldvoorverwerkingspipeline kunt bouwen om ruis uit een scan
   te verwijderen en een gescande afbeelding naar tekst te converteren.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

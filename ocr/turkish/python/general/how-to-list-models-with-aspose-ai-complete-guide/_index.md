@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Aspose AI ile modelleri nasıl listeleyeceğiniz, otomatik indirmeyi nasıl
   etkinleştireceğiniz ve Python’da Hugging Face modelini nasıl indireceğiniz. Önbelleği
   kurmak ve bugün Aspose AI’ı kullanmaya başlamak için bu adım‑adım öğreticiyi izleyin.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

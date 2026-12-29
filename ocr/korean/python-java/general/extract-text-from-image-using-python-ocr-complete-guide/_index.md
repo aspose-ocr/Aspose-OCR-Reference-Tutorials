@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python OCR로 이미지를 몇 분 안에 텍스트로 추출하세요. 다국어 이미지 OCR, 자동 언어 감지 OCR, 그리고 OCR
   텍스트를 정확하게 추출하는 방법을 알아보세요.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

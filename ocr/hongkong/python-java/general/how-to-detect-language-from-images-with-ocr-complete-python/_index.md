@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 學習如何從圖像偵測語言並使用 Python 進行 OCR 文字擷取。一步一步的教學，涵蓋自動語言偵測與文字擷取。
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Process handwritten notes in Python using Aspose OCR – learn how to extract
   text from jpg images quickly.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

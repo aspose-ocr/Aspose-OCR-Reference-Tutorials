@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Nhanh chóng lấy các ký tự được hỗ trợ bởi OCR bằng thư viện aocr. Tìm
   hiểu cách liệt kê các ký tự OCR, thiết lập ngôn ngữ và gỡ lỗi công cụ OCR của bạn
   trong Python.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: 'Cómo corregir errores de OCR usando Aspose OCR AI en Python: modelo
   int8 rápido y corrección precisa con Qwen2.5 explicada para desarrolladores.'
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing

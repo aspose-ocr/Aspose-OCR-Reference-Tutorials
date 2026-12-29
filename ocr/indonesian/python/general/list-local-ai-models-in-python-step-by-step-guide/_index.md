@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Daftar model AI lokal di Python dengan cepat. Pelajari cara memverifikasi
   inisialisasi, memicu pengunduhan model otomatis, dan memeriksa direktori model dengan
   contoh kode yang jelas.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-01-12
 description: OCR'yi hızlı ve doğru bir şekilde nasıl gerçekleştireceğinizi öğrenin.
   Belge üzerinde OCR çalıştırmayı, TIFF'ten metin çıkarmayı, OCR için görüntü yüklemeyi
   ve Python'da OCR dilini ayarlamayı öğrenin.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

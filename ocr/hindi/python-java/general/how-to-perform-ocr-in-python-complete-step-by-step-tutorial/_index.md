@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Python में OCR कैसे करें और इमेज फ़ाइलों से टेक्स्ट को पहचानें, यह सीखें।
   यह गाइड दिखाता है कि PNG से टेक्स्ट कैसे निकालें और इमेज को जल्दी से टेक्स्ट में
   बदलें।
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image

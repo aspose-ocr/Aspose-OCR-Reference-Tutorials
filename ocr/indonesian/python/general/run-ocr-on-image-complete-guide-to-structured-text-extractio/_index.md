@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Pelajari cara menjalankan OCR pada gambar dan mengekstrak teks beserta
   koordinatnya menggunakan pengenalan OCR terstruktur. Kode Python langkah demi langkah
   disertakan.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

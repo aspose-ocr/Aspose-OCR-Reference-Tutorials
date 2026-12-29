@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Chuyển đổi hình ảnh thành văn bản bằng Python OCR – một ví dụ OCR Python
   từng bước cho thấy cách trích xuất văn bản từ hình ảnh và nhận dạng văn bản từ file
   jpg.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

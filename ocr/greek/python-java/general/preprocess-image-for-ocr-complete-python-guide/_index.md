@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Προεπεξεργασία εικόνας για OCR με Python ώστε να αυξήσετε την ακρίβεια.
   Μάθετε μια πλήρη αλυσίδα προεπεξεργασίας εικόνας, βελτιώστε τα αποτελέσματα του
   OCR και εξάγετε κείμενο από κυριλλικές εικόνες.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

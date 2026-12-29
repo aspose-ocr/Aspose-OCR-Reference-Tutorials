@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: 使用 Python 的 aocr 函式庫從圖像中提取文字。學習如何對圖像進行 OCR、載入圖像進行 OCR，並僅用幾行程式碼即可辨識特殊字元。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

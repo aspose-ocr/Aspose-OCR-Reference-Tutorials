@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python OCR का उपयोग करके छवि से तालिका निकालें। जानें कैसे तालिका निकाली
   जाए, छवि को TSV में परिवर्तित किया जाए, और OCR तालिका छवि Python तकनीकों में निपुण
   बनें।
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

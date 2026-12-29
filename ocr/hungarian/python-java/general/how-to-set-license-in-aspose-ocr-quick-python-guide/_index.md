@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Ismerje meg, hogyan állíthatja be a licencet az Aspose OCR-ben, és hogyan
   ellenőrizheti a licencet egy tömör Python‑szkript segítségével. Kövesse a lépésről‑lépésre
   útmutatót a gondtalan aktiváláshoz.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

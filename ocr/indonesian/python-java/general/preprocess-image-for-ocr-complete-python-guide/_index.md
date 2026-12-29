@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Pra-proses gambar untuk OCR dengan Python guna meningkatkan akurasi.
   Pelajari alur lengkap pra-pemrosesan gambar, tingkatkan hasil OCR, dan ekstrak teks
   dari gambar beraksara Cyrillic.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

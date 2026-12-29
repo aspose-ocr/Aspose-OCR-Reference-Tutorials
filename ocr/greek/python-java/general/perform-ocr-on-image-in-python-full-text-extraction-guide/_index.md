@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Εκτελέστε OCR σε εικόνα χρησιμοποιώντας τη βιβλιοθήκη OCR της Python.
   Μάθετε πώς να εντοπίζετε κείμενο από εικόνα, να αναγνωρίζετε κείμενο από JPEG και
   να εξάγετε κείμενο από σαρωμένη εικόνα αποδοτικά.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

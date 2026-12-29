@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Extract text from images with Python aocr library – learn batch OCR,
   set recognition mode printed, and add an AI postprocessor.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

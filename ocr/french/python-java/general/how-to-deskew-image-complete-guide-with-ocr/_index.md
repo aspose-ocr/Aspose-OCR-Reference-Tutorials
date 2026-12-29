@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Apprenez à redresser une image, à reconnaître le texte d’une image et
   à créer un pipeline de prétraitement d’images pour éliminer le bruit d’un scan et
   convertir l’image numérisée en texte.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

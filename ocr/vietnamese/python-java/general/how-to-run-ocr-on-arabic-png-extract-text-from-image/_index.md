@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Học cách chạy OCR trên các ảnh PNG tiếng Ả Rập và trích xuất văn bản
   tiếng Ả Rập nhanh chóng. Hướng dẫn này trình bày cách chuyển đổi hình ảnh thành
   văn bản với mã Python từng bước.
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text

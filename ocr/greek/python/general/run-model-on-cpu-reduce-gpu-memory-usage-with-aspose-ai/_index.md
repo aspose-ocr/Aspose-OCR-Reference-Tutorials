@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Τρέξτε το μοντέλο στην CPU και μάθετε πώς να μειώσετε τη χρήση μνήμης
   GPU ρυθμίζοντας τα επίπεδα GPU στο Aspose AI. Οδηγός βήμα‑βήμα με αποσπάσματα κώδικα.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

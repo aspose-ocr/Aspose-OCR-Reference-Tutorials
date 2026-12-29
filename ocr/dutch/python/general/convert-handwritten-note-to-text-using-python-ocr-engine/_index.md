@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Zet handgeschreven notities snel om naar tekst met Python. Leer hoe je
   tekst uit een afbeelding kunt halen met OCR en handschriftherkenning in een paar
   stappen.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

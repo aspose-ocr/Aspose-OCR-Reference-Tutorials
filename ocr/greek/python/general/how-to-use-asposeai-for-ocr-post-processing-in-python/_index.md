@@ -4,7 +4,7 @@ date: 2026-09-19
 description: Πώς να χρησιμοποιήσετε το AsposeAI για την επεξεργασία αποτελεσμάτων
   OCR με αυτόματη λήψη μοντέλου και προσαρμοσμένο μετα‑επεξεργαστή. Μάθετε κάθε βήμα
   με πλήρες κώδικα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

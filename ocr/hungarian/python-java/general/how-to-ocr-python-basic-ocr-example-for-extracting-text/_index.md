@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 'hogyan OCR Python: Tanulja meg a szöveg kinyerését képből és a TIFF
   fájl olvasását Pythonban egy egyszerű OCR példával. Gyors, futtatható kód mellékelve.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

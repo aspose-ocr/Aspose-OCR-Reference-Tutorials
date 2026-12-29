@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: كيفية استخدام AsposeAI لمعالجة نتائج OCR مع تنزيل النموذج تلقائيًا ومعالج
   لاحق مخصص. تعلم كل خطوة مع الكود الكامل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

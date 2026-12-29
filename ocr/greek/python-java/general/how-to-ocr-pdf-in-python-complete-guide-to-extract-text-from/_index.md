@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Μάθετε πώς να κάνετε OCR σε αρχεία PDF με Python, να εξάγετε κείμενο
   από PDF και να μετατρέπετε PDF σε κείμενο χρησιμοποιώντας μια προσέγγιση βασισμένη
   σε ροή. Απλά βήματα για την επεξεργασία σαρωμένων PDF.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

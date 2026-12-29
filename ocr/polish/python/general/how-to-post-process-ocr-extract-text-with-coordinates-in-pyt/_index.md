@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak przetwarzać wyniki OCR i wyodrębniać tekst z współrzędnymi. Poznaj
   rozwiązanie krok po kroku, wykorzystujące strukturalny wynik i korektę AI.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

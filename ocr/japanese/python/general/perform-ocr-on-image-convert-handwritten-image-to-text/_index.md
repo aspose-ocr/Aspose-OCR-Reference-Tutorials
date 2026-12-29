@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-18
 description: 画像に対してOCRを実行し、写真から手書きテキストを抽出します。手書き画像の変換方法、JPGからのテキスト抽出、写真からのテキスト認識について学びましょう。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

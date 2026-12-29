@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Tìm hiểu cách giải phóng tài nguyên OCR và cách liệt kê các mô hình AI
   trên đĩa bằng Aspose OCR AI trong Python. Hướng dẫn nhanh, đầy đủ cho các nhà phát
   triển.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

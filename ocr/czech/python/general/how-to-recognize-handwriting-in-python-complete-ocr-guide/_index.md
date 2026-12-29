@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Naučte se rozpoznávat rukopis pomocí Python OCR. Tento příklad Python
   OCR vás provede extrakcí rukopisného textu a načítáním obrázku pro OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

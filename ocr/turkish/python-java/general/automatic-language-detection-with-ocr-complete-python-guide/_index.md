@@ -4,7 +4,7 @@ date: 2026-05-31
 description: OCR'da otomatik dil algılaması artık çok kolay. Görüntü OCR'sini nasıl
   yükleyeceğinizi, otomatik dil algılamasını nasıl etkinleştireceğinizi ve metin görüntüsünü
   sadece birkaç adımda nasıl tanıyacağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

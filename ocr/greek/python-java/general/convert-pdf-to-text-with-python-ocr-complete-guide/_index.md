@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Μετατρέψτε το PDF σε κείμενο χρησιμοποιώντας Python OCR. Μάθετε πώς να
   εξάγετε κείμενο από PDF, να εκτελείτε ομαδική επεξεργασία OCR και να φορτώνετε PDF
   για OCR σε λίγα εύκολα βήματα.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

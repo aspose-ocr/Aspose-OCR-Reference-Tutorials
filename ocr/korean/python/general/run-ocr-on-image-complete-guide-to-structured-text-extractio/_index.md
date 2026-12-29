@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: 구조화된 OCR 인식을 사용하여 이미지에서 OCR을 실행하고 좌표와 함께 텍스트를 추출하는 방법을 배워보세요. 단계별 파이썬
   코드가 포함되어 있습니다.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

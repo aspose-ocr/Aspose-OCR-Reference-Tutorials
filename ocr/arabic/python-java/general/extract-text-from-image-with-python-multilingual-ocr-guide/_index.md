@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: استخراج النص من الصورة باستخدام Aspose OCR في بايثون. تعلم كيفية استخراج
   النص، تحويل الصورة إلى نص، وتحميل الصورة للتعرف الضوئي على الأحرف مع دعم متعدد اللغات.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text

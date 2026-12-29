@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Exécutez le modèle sur GPU en utilisant Aspose OCR. Apprenez comment
   télécharger le dépôt Hugging Face, configurer les couches GPU, importer Aspose OCR
   et charger le modèle Qwen2.5 en quelques minutes.
-draft: false
+draft: true
 keywords:
 - run model on gpu
 - download hugging face repo

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python OCR के साथ मिनटों में छवि से टेक्स्ट निकालें। बहुभाषी इमेज OCR,
   स्वचालित भाषा पहचान OCR, और सटीक OCR टेक्स्ट निकालने के तरीके खोजें।
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

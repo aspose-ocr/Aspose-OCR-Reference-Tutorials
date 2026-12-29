@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Ekstrak tabel dari gambar menggunakan Python OCR. Pelajari cara mengekstrak
   tabel, mengonversi gambar ke TSV, dan kuasai teknik OCR tabel gambar dengan Python.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

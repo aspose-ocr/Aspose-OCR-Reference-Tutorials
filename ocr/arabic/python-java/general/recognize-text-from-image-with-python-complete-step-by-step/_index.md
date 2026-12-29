@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: التعرف على النص من الصورة باستخدام OCR في بايثون. تعلّم كيفية تحميل الصورة
   للـ OCR، وضبط وضع الدقة العالية، وتشغيل التعرف على النص لتحويل الصورة إلى نص.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

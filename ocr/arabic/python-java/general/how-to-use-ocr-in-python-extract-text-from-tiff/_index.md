@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: كيفية استخدام OCR في بايثون لتحويل ملفات TIFF إلى نص بسرعة. تعلّم خطوات
   مكتبة OCR في بايثون لاستخراج النص من صور TIFF وبناء محرك OCR باستخدام بايثون.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - ocr library python

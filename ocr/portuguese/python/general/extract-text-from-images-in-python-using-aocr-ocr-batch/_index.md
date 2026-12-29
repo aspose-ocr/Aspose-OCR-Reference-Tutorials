@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Extrair texto de imagens com a biblioteca Python aocr – aprenda OCR em
   lote, configure o modo de reconhecimento como impresso e adicione um pós-processador
   de IA.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

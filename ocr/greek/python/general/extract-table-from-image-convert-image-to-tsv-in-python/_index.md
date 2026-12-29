@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Εξαγωγή πίνακα από εικόνα χρησιμοποιώντας Python OCR. Μάθετε πώς να εξάγετε
   πίνακα, να μετατρέψετε την εικόνα σε TSV και να κυριαρχήσετε στις τεχνικές OCR πίνακα
   εικόνας με Python.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

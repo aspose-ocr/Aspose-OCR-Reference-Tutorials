@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Hoe afbeeldingen in batch OCR’en met Aspose OCR en AI‑spellingscontrole.
   Leer tekst uit afbeeldingen te extraheren, spellingscontrole toe te passen, AI‑resources
   gratis te gebruiken en OCR‑fouten te corrigeren.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

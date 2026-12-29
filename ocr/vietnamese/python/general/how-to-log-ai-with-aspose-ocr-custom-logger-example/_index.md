@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Tìm hiểu cách ghi lại AI bằng Aspose OCR với bộ ghi nhật ký tùy chỉnh.
   Hướng dẫn này bao gồm ví dụ về bộ ghi nhật ký tùy chỉnh, cách nhập Aspose OCR và
   thiết lập bộ ghi nhật ký tùy chỉnh.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

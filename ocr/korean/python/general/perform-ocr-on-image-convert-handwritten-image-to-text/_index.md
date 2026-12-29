@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: 이미지에 OCR을 수행하고 사진에서 손글씨 텍스트를 추출합니다. 손글씨 이미지를 변환하고, JPG에서 텍스트를 추출하며, 사진에서
   텍스트를 인식하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

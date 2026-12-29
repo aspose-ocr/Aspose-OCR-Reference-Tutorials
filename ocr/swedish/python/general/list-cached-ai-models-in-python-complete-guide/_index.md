@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Lär dig hur du listar cachade AI-modeller med AI‑SDK i Python. Inkluderar
   steg för att hämta modellens cachekatalog och hantera lokala AI-modeller effektivt.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

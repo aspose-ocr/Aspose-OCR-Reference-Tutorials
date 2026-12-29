@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: เรียนรู้วิธีทำ OCR บนภาพและดึงข้อความพร้อมพิกัดโดยใช้การจดจำ OCR แบบโครงสร้าง
   พร้อมโค้ด Python ทีละขั้นตอน.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

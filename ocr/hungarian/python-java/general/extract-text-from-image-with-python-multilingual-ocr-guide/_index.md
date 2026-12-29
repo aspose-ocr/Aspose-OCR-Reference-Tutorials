@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Kép szövegének kinyerése az Aspose OCR használatával Pythonban. Tanulja
   meg, hogyan nyerhet ki szöveget, konvertálhatja a képet szöveggé, és töltheti be
   a képet OCR-hez többnyelvű támogatással.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text

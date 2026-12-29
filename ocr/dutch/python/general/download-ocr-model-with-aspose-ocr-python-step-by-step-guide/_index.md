@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Download OCR‑model snel met Aspose OCR Python. Leer hoe je de modelmap
   instelt, het modelpad configureert en hoe je het model in een paar regels downloadt.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model

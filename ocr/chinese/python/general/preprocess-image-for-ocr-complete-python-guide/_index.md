@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: 在 Python 中对图像进行 OCR 预处理，包括自动旋转、二值化和去噪。使用 OCR 引擎获取结构化的 JSON 输出。
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Tanulja meg, hogyan lehet képről nyelvet felismerni és szöveget kinyerni
   OCR-rel Pythonban. Lépésről‑lépésre útmutató az automatikus nyelvfelismerésről és
   a szövegkinyerésről.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

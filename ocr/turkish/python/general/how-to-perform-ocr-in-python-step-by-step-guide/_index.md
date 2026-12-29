@@ -4,7 +4,7 @@ date: 2026-01-12
 description: OCR nasıl yapılır ve görüntü hızlıca metne dönüştürülür. Özel karakterleri
   tanımayı, görüntüden metin çıkarmayı ve tam bir Python örneğiyle OCR için görüntüyü
   yüklemeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

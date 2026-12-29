@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: アラビア語のPNG画像に対してOCRを実行し、アラビア語テキストを迅速に抽出する方法を学びましょう。このガイドでは、ステップバイステップのPythonコードで画像をテキストに変換する手順を示します。
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text

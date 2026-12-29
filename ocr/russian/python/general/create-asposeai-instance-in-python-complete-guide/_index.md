@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Быстро создайте экземпляр AsposeAI в Python, включив конфигурацию модели
   по умолчанию и пользовательский обратный вызов логирования для лучшего понимания.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 스캔한 PDF에 OCR을 적용하고, PDF에서 텍스트를 추출하며, PDF에 OCR을 실행하고, 스캔한 PDF를 몇 단계만에
   검색 가능한 파일로 변환하는 방법.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

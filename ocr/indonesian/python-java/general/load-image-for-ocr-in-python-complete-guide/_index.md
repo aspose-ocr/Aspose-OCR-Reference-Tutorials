@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Pelajari cara memuat gambar untuk OCR di Python dan mengekstrak teks
   dari gambar dengan gaya Python. Tutorial langkah demi langkah ini menunjukkan cara
   menggunakan perpustakaan OCR secara efisien.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

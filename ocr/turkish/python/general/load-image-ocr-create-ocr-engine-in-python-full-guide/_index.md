@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python ile görüntü OCR'sini hızlıca yükleyin. OCR motoru oluşturmayı,
   hataları yönetmeyi ve adım adım bir öğreticide metin çıkarmayı öğrenin.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

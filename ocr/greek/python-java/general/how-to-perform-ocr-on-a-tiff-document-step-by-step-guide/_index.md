@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Πώς να εκτελέσετε OCR γρήγορα και με ακρίβεια. Μάθετε πώς να τρέχετε
   OCR σε έγγραφο, να εξάγετε κείμενο από tiff, να φορτώνετε εικόνα για OCR και να
   ορίζετε τη γλώσσα OCR στην Python.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cara memproses hasil OCR dan mengekstrak teks dengan koordinat. Pelajari
   solusi langkah demi langkah menggunakan output terstruktur dan koreksi AI.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

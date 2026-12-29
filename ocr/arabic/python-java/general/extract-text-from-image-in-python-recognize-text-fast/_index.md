@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: استخراج النص من الصورة باستخدام OCR في بايثون. تعلّم كيفية التعرف على
   النص من الصورة، تحميل الصورة للـ OCR، وتعيين لغة الـ OCR في بضع أسطر فقط.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

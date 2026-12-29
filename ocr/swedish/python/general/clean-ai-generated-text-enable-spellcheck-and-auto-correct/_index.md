@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Rensa AI‑genererad text omedelbart med inbyggd stavningskontroll. Lär
   dig hur du aktiverar stavningskontrollen, använder efterbehandlingsverktyg och automatiskt
   korrigerar AI‑text på några minuter.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

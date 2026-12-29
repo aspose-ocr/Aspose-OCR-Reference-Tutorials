@@ -4,7 +4,7 @@ date: 2026-01-02
 description: इमेज को डेस्क्यू करने और इमेज कॉन्ट्रास्ट बढ़ाने के तरीकों को सीखें ताकि
   सादा टेक्स्ट जल्दी प्राप्त हो सके। इसमें चरण-दर-चरण पायथन कोड और टेक्स्ट निकालने
   के टिप्स शामिल हैं।
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

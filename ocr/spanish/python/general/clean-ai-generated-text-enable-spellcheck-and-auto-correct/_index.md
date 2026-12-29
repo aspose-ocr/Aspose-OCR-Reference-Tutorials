@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Limpia el texto generado por IA al instante con corrector ortográfico
   integrado. Aprende cómo habilitar la corrección ortográfica, aplicar el post‑procesador
   y autocorregir el texto de IA en minutos.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Jak naprawić błędy OCR przy użyciu własnego postprocesora w Pythonie.
   Dowiedz się, jak zarejestrować, oczyścić tekst OCR, obsługiwać strukturalne wyjście
   i zwolnić zasoby modelu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

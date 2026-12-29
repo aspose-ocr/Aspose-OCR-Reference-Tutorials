@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Làm sạch văn bản do AI tạo ra ngay lập tức với tính năng kiểm tra chính
   tả tích hợp. Tìm hiểu cách bật kiểm tra chính tả, áp dụng bộ xử lý hậu kỳ và tự
   động sửa lỗi văn bản AI trong vài phút.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

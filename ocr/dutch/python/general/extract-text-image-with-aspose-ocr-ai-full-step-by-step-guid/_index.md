@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Tekst uit afbeelding extraheren met Aspose OCR en AI. Leer hoe je afbeelding‑OCR
   laadt, de OCR‑nauwkeurigheid verbetert, OCR‑fouten corrigeert en AI‑resources efficiënt
   vrijmaakt.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

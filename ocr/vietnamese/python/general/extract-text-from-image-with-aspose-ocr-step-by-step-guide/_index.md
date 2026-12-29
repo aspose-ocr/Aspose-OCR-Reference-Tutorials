@@ -3,7 +3,7 @@ category: general
 date: 2026-02-27
 description: Học cách sửa lỗi OCR và trích xuất văn bản từ hình ảnh bằng Aspose OCR
   trong Python. Hướng dẫn này chỉ cách tải hình ảnh để OCR và làm sạch kết quả.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr

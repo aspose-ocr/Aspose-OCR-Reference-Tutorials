@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Μάθετε πώς να εμφανίζετε πληροφορίες από το AsposeAI, καταγράφοντας τα
   τοπικά μοντέλα, εμφανίζοντας το όνομα του μοντέλου, το μέγεθος και την ημερομηνία/ώρα
   τελευταίας χρήσης σε ένα σαφές παράδειγμα Python.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

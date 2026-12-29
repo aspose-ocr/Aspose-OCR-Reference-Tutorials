@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Hoe OCR te gebruiken om handgeschreven tekst uit afbeeldingen te extraheren.
   Leer stap‑voor‑stap hoe je handgeschreven tekst herkent, OCR op afbeeldingsbestanden
   uitvoert en resultaten met hoge zekerheid filtert.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

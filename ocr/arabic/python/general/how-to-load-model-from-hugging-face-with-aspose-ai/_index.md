@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: تعلم كيفية تحميل النموذج من Hugging Face باستخدام Aspose AI وتعيين طبقات
   GPU لتسريع الاستدلال. مثال كامل بلغة Python مع شرح خطوة بخطوة.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

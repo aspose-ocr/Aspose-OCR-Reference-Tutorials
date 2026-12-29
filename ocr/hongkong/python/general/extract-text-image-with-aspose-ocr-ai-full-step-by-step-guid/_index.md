@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 使用 Aspose OCR 與 AI 提取圖像文字。學習載入圖像 OCR、提升 OCR 準確度、校正 OCR 錯誤，並有效釋放 AI 資源。
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

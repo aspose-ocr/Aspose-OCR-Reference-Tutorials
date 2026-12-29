@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'OCR-tekensetgids: leer hoe je de OCR-engine gebruikt om ondersteunde
   tekens voor Latijnse en Cyrillische scripts te tonen met volledige Python‑voorbeelden.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

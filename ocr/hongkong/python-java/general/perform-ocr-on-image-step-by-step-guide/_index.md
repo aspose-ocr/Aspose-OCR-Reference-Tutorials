@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-18
 description: 快速對圖像執行光學字符辨識，提取文字。了解如何載入圖像進行 OCR、建立 OCR 引擎，並透過語言選項提升辨識準確度。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

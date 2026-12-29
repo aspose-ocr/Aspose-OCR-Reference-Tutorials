@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Aspose OCR kullanarak bir görüntüde OCR çalıştırma ve OCR çıktısını düzeltme,
   ardından hataları gidermek için bir Hugging Face modeli kullanma. Metni tanımayı
   ve OCR için görüntüyü yüklemeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

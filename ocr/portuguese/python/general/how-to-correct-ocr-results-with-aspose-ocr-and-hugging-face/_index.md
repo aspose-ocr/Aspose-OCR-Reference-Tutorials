@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Como corrigir a saída de OCR e executar OCR em imagem usando Aspose OCR,
   então usar um modelo Hugging Face para corrigir erros. Aprenda como reconhecer texto
   e carregar a imagem para OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

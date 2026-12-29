@@ -4,7 +4,7 @@ date: 2026-04-26
 description: hoe OCR te gebruiken op gescande PDF's, tekst uit PDF te extraheren,
   OCR op PDF uit te voeren en gescande PDF om te zetten naar doorzoekbare bestanden
   in een paar stappen.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

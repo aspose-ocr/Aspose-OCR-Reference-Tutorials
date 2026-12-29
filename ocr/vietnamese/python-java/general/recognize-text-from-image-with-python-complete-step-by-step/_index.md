@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Nhận dạng văn bản từ hình ảnh bằng Python OCR. Tìm hiểu cách tải hình
   ảnh cho OCR, thiết lập chế độ độ chính xác cao và chạy nhận dạng OCR để chuyển hình
   ảnh thành văn bản.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

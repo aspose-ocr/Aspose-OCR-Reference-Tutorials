@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Maak doorzoekbare PDF in Python met OCR – leer hoe je een afbeelding
   naar PDF converteert, tekst‑PDF herkent en je workflow automatiseert.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf

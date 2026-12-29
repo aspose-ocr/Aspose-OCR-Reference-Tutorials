@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: استخراج النص من صورة باستخدام بايثون و Aspose OCR. تعلم كيفية تحويل الصورة
   الممسوحة ضوئياً إلى نص باستخدام الكود غير المتزامن في دقائق قليلة.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text

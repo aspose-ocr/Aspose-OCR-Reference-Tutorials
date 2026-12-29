@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: วิธีแสดงรายการโมเดลใน Aspose OCR AI ด้วย Python – เรียนรู้การรับเส้นทางโมเดล,
   ตรวจสอบโมเดลที่ติดตั้งและดึงรายการโมเดลด้วย Python ภายในไม่กี่วินาที.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

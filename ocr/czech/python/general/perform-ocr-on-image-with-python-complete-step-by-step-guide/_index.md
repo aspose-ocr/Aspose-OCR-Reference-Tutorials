@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Proveďte OCR na obrázku pomocí Pythonu. Naučte se, jak převést obrázek
   na text v Pythonu, načíst obrázek pro OCR a během několika minut extrahovat cyrilický
   text z obrázku.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

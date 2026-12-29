@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Kép konvertálása szöveggé az Aspose OCR használatával, és az OCR‑szöveg
   tisztítása python‑szerűen. Tanulja meg, hogyan lehet képszöveget kinyerni és egyetlen
   szkriptben utófeldolgozni.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text

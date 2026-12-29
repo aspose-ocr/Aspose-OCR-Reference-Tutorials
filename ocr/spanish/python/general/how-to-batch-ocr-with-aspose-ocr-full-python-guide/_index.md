@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Cómo procesar OCR por lotes de imágenes usando Aspose OCR y corrección
   ortográfica con IA. Aprende a extraer texto de imágenes, aplicar corrección ortográfica,
   recursos de IA gratuitos y corregir errores de OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

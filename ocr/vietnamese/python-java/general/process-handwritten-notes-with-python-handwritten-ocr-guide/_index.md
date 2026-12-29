@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Xử lý ghi chú viết tay trong Python bằng Aspose OCR – tìm hiểu cách trích
   xuất văn bản từ hình ảnh jpg một cách nhanh chóng.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

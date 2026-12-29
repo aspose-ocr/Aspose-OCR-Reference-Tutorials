@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: โหลด OCR รูปภาพอย่างรวดเร็วด้วย Python เรียนรู้วิธีสร้างเครื่องมือ OCR
   จัดการข้อผิดพลาด และสกัดข้อความในบทเรียนแบบทีละขั้นตอน.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

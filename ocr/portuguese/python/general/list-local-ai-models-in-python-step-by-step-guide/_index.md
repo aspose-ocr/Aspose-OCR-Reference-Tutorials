@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Liste rapidamente os modelos de IA locais em Python. Aprenda a verificar
   a inicialização, acionar o download automático do modelo e conferir o diretório
   do modelo com exemplos de código claros.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

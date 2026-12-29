@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Aspose OCR 모델을 구성하고 Python에서 모델 자동 다운로드를 활성화하는 방법을 배우세요. 전체 코드와 팁이 포함된
   단계별 튜토리얼.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

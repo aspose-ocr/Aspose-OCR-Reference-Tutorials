@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Táblázat kinyerése képből Python OCR segítségével. Tanulja meg, hogyan
   nyerjen ki táblázatot, konvertálja a képet TSV formátumba, és sajátítsa el az OCR
   táblázat képek Python technikáit.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table

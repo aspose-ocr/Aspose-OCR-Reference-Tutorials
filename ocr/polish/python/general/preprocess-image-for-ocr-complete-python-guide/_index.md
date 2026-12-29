@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Przetwarzaj obraz pod OCR z automatycznym obracaniem, binaryzacją i odszumianiem
   w Pythonie. Uzyskaj strukturalny wynik w formacie JSON przy użyciu silnika OCR.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

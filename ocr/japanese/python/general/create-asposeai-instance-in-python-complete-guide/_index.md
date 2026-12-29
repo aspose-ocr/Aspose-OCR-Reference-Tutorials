@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: PythonでAsposeAIインスタンスを素早く作成し、デフォルトのモデル構成と、より深い洞察のためのカスタムロギングコールバックをカバーします。
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

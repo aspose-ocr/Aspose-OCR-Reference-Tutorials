@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Ορίστε τον κατάλογο μοντέλων και κατεβάστε τα μοντέλα αυτόματα με το
   AsposeAI. Μάθετε πώς να αποθηκεύετε τα μοντέλα στην κρυφή μνήμη αποδοτικά σε λίγα
   μόνο βήματα.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

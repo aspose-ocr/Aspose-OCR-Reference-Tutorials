@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: PythonでPDFにOCRを実行する—OCR用にPDFを読み込む方法、PDFページからテキストを抽出する方法、そして認識されたテキストを効率的にプレビューする方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

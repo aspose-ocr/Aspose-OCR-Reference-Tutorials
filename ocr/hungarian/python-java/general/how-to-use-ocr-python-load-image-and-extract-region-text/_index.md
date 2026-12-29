@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Hogyan használjunk OCR-t Pythonban – tanulja meg, hogyan töltsön be képet
   OCR-hez, hogyan ismerje fel a szöveget egy területen, és hogyan vonja ki gyorsan
   a terület szövegét.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Chuyển đổi ghi chú viết tay thành văn bản nhanh chóng với Python. Học
   cách trích xuất văn bản từ hình ảnh bằng OCR và kích hoạt nhận dạng viết tay trong
   vài bước.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

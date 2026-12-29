@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: GPU एक्सेलेरेशन के साथ Python OCR इंजन में GPU को कैसे सक्षम करें। स्कैन
   को टेक्स्ट में बदलना और स्कैन से टेक्स्ट को प्रभावी ढंग से निकालना सीखें।
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: كيفية استخدام تقنية OCR على ملفات PDF الممسوحة ضوئياً، استخراج النص من
   PDF، تشغيل OCR على PDF، وتحويل PDF الممسوح إلى ملفات قابلة للبحث في بضع خطوات.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Python में AI SDK का उपयोग करके कैश किए गए AI मॉडल को सूचीबद्ध करना सीखें।
   इसमें मॉडल कैश डायरेक्टरी प्राप्त करने और स्थानीय AI मॉडलों को कुशलतापूर्वक प्रबंधित
   करने के चरण शामिल हैं।
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

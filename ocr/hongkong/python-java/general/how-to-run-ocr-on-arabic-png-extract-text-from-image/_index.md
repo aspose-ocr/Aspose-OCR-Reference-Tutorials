@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 學習如何對阿拉伯語 PNG 圖像執行 OCR，快速提取阿拉伯文字。本指南示範如何使用一步一步的 Python 程式碼將圖像轉換為文字。
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text

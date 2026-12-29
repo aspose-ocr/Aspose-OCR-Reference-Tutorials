@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hoe OCR uit te voeren en een afbeelding snel naar tekst te converteren.
   Leer speciale tekens te herkennen, tekst uit een afbeelding te extraheren en een
   afbeelding te laden voor OCR met een compleet Python‑voorbeeld.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

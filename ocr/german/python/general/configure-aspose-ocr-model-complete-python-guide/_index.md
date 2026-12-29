@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Konfigurieren Sie das Aspose OCR‑Modell und erfahren Sie, wie Sie das
   automatische Herunterladen des Modells in Python aktivieren. Schritt‑für‑Schritt‑Tutorial
   mit vollständigem Code und Tipps.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

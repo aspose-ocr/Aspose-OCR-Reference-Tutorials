@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Texterkennung aus Bildern mit einer Python‑OCR‑Engine – lernen Sie, wie
   Sie Text von Quittungen extrahieren und die OCR‑Genauigkeit in Minuten verbessern.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

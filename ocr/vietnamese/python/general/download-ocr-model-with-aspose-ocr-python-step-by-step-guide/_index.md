@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Tải mô hình OCR nhanh chóng bằng Aspose OCR Python. Tìm hiểu cách đặt
   thư mục mô hình, cấu hình đường dẫn mô hình và cách tải mô hình trong vài dòng.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model

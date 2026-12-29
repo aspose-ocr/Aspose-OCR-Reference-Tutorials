@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: โหลดภาพสำหรับ OCR และทำ OCR บนไฟล์ PNG ด้วยบทเรียน Python ทีละขั้นตอนโดยใช้
   aocr เรียนรู้การดีบัก การบันทึกล็อก และแนวปฏิบัติที่ดีที่สุด
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

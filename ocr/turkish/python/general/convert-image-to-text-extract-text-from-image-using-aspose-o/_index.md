@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Görseli hızlıca metne dönüştürün—Python’da Aspose OCR ile görüntüden
   metin çıkarmayı ve PNG’den metin tanımayı öğrenin. Adım adım kılavuz.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: تحويل الصورة إلى نص باستخدام Python OCR – مثال خطوة بخطوة يوضح كيفية
   استخراج النص من الصورة والتعرف على النص من ملف JPG.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

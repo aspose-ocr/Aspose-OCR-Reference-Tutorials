@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: GPUアクセラレーション対応のPython OCRエンジンでGPUを有効にする方法。スキャン画像をテキストに変換し、効率的にテキストを抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

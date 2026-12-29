@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Come pre‑processare le immagini per OCR usando Python. Impara a binarizzare
   l'immagine con Otsu, a raddrizzare i documenti scansionati e a migliorare l'accuratezza
   OCR per il testo tedesco.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: How to initialize AI quickly, enable automatic download, set model path,
   and configure GPU layers in Python using AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

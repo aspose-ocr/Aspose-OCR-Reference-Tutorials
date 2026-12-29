@@ -4,7 +4,7 @@ date: 2026-04-26
 description: cara menggunakan OCR pada PDF yang dipindai, mengekstrak teks dari PDF,
   menjalankan OCR pada PDF, dan mengonversi PDF yang dipindai menjadi file yang dapat
   dicari dalam beberapa langkah.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

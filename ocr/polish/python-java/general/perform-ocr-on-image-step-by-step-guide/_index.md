@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Wykonaj OCR na obrazie, aby szybko wyodrębnić tekst z obrazu. Dowiedz
   się, jak załadować obraz do OCR, utworzyć silnik OCR i poprawić dokładność OCR dzięki
   opcjom językowym.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

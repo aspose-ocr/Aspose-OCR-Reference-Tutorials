@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR kullanarak Python ile görüntüden metin çıkarın. Tarama görüntüsünü
   metne dönüştürmeyi, asenkron kodla sadece birkaç dakikada öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text

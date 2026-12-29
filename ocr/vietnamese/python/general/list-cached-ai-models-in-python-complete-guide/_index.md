@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Tìm hiểu cách liệt kê các mô hình AI đã được lưu trong bộ nhớ đệm bằng
   AI SDK trong Python. Bao gồm các bước để lấy thư mục bộ nhớ đệm của mô hình và quản
   lý các mô hình AI cục bộ một cách hiệu quả.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: วิธีรัน OCR บนไฟล์ PNG และดึงข้อความจากภาพด้วยพจนานุกรมกำหนดเองเพื่อเพิ่มความแม่นยำของ
   OCR เรียนรู้การโหลดภาพสำหรับ OCR อย่างรวดเร็ว
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

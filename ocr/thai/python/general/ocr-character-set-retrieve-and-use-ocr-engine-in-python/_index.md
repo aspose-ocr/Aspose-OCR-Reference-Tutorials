@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'คู่มือชุดอักขระ OCR: เรียนรู้วิธีใช้เครื่องมือ OCR เพื่อแสดงรายการอักขระที่รองรับสำหรับสคริปต์ละตินและซีริลลิกพร้อมตัวอย่าง
   Python เต็มรูปแบบ.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

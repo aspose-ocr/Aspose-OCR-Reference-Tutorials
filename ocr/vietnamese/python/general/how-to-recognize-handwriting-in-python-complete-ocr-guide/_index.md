@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Học cách nhận dạng chữ viết tay bằng Python OCR. Ví dụ Python OCR này
   hướng dẫn bạn cách trích xuất văn bản viết tay và tải ảnh để thực hiện OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Activez les couches GPU pour accélérer l'OCR Aspose AI. Apprenez comment
   télécharger le modèle depuis HuggingFace, configurer le modèle LLM et améliorer
   la précision de l'OCR avec le post‑traitement.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace

@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Jak przetwarzać obrazy metodą OCR w trybie wsadowym przy użyciu Aspose
   OCR i AI sprawdzania pisowni. Dowiedz się, jak wyodrębniać tekst z obrazów, stosować
   sprawdzanie pisowni, korzystać z darmowych zasobów AI i korygować błędy OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

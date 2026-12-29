@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 画像から手書き文字を抽出するためのOCRの使い方。手書き文字の認識方法、画像ファイルに対するOCRの実行、そして高信頼度の結果をフィルタリングする手順をステップバイステップで学びましょう。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Aspose OCR を使用して画像の OCR を実行し、OCR 出力を修正した後、Hugging Face のモデルでエラーを修正する方法。テキスト認識と
   OCR 用の画像読み込み方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCRで画像をテキストに変換 – 画像からテキストを抽出し、JPGからテキストを認識する方法を示すステップバイステップのPython
   OCR例
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

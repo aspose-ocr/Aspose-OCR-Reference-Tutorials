@@ -4,7 +4,7 @@ date: 2026-06-25
 description: GPU hızlandırmalı OCR ile Python OCR motorunda GPU'yu nasıl etkinleştirirsiniz.
   Tarama dosyasını metne dönüştürmeyi ve taramadan metni verimli bir şekilde çıkarmayı
   öğrenin.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

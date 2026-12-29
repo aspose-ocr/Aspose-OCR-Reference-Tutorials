@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Comment répertorier les modèles avec Aspose AI, activer le téléchargement
   automatique et télécharger un modèle Hugging Face en Python. Suivez ce tutoriel
   étape par étape pour configurer le cache et commencer à utiliser Aspose AI dès aujourd'hui.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

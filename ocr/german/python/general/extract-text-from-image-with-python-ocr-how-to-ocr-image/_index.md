@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Extrahiere Text aus einem Bild mit der Python‑Bibliothek aocr. Lerne,
   wie du ein Bild OCR‑verarbeitest, das Bild für OCR lädst und Sonderzeichen in nur
   wenigen Zeilen erkennst.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

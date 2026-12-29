@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 이미지를 빠르게 OCR에 로드하고 특정 영역에서 데이터를 추출하는 방법을 배워 텍스트를 인식하세요. 이 실습 가이드를 따라보세요.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Pelajari cara mendeteksi bahasa dari gambar dan mengekstrak teks menggunakan
   OCR dalam Python. Tutorial langkah demi langkah yang mencakup deteksi bahasa otomatis
   dan ekstraksi teks.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

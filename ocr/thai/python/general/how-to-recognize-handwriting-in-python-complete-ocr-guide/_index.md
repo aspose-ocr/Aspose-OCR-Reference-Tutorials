@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: เรียนรู้วิธีการจดจำลายมือด้วย Python OCR ตัวอย่าง Python OCR นี้จะพาคุณผ่านขั้นตอนการสกัดข้อความลายมือและการโหลดภาพเพื่อทำ
   OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text

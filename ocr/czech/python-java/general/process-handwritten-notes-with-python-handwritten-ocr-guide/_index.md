@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Zpracovávejte ručně psané poznámky v Pythonu pomocí Aspose OCR – naučte
   se rychle extrahovat text z jpg obrázků.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: كيفية تشغيل OCR على نموذج ممسوح ضوئياً، وتعلم كيفية معالجة الصورة مسبقاً
   لتقليل الضوضاء، واستخراج النص من الصورة بسرعة.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

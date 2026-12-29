@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Aspose OCR के साथ कस्टम लॉगर का उपयोग करके AI को लॉग करना सीखें। यह गाइड
   कस्टम लॉगर का उदाहरण, Aspose OCR को इम्पोर्ट करने और कस्टम लॉगर सेट करने को कवर
   करता है।
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

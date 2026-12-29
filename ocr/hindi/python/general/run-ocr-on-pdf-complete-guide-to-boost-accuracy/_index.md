@@ -4,7 +4,7 @@ date: 2026-07-05
 description: PDF पर OCR चलाना सीखें और Hugging Face मॉडल का उपयोग करके OCR की सटीकता
   बढ़ाएँ। चरण‑दर‑चरण सेटअप, OCR के लिए PDF लोड करें, और Hugging Face मॉडल को कॉन्फ़िगर
   करें।
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

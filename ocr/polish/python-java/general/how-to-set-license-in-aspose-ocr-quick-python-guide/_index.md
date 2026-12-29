@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Dowiedz się, jak ustawić licencję w Aspose OCR i jak zweryfikować licencję
   za pomocą zwięzłego skryptu w Pythonie. Postępuj zgodnie z instrukcjami krok po
   kroku, aby bezproblemowo aktywować.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

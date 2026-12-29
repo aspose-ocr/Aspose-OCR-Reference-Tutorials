@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Bersihkan teks AI yang dihasilkan secara instan dengan pemeriksa ejaan
   bawaan. Pelajari cara mengaktifkan pemeriksa ejaan, menerapkan pemroses pasca, dan
   otomatis memperbaiki teks AI dalam hitungan menit.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: เรียนรู้วิธีโหลดภาพสำหรับ OCR ด้วย Python และสกัดข้อความจากภาพในสไตล์
   Python คำแนะนำทีละขั้นตอนนี้แสดงวิธีใช้ไลบรารี OCR อย่างมีประสิทธิภาพ
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

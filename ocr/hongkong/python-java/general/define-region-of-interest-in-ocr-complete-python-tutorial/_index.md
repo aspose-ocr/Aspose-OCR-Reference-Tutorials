@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: 在 OCR 中定義感興趣區域，以從身分證上提取西班牙文文字。學習如何載入影像以進行 OCR，並有效地指定 ROI。
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

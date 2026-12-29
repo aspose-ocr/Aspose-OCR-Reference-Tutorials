@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: AsposeAI के साथ मॉडल डायरेक्टरी सेट करें और मॉडल को स्वचालित रूप से डाउनलोड
   करें। कुछ ही चरणों में मॉडल को प्रभावी ढंग से कैश करना सीखें।
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

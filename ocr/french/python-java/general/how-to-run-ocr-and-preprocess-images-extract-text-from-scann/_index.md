@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Comment exécuter la reconnaissance optique de caractères (OCR) sur un
   formulaire numérisé, apprendre à prétraiter l'image pour réduire le bruit et extraire
   rapidement le texte de l'image.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

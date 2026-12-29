@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Python का उपयोग करके छवियों से OCR निकालना – एक Python OCR उदाहरण जो
   दिखाता है कि OCR के लिए छवि कैसे लोड करें और रसीद से टेक्स्ट निकालें।
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

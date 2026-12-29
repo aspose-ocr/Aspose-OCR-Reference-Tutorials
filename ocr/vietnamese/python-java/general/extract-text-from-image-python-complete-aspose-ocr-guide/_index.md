@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Trích xuất văn bản từ hình ảnh bằng Python sử dụng Aspose OCR. Học hướng
   dẫn OCR Python từng bước với hỗ trợ hỗn hợp Latin‑Cyrillic.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python

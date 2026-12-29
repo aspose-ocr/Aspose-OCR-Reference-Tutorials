@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: OCR को तेज़ और सटीक रूप से कैसे करें। दस्तावेज़ पर OCR चलाना, TIFF से
   टेक्स्ट निकालना, OCR के लिए इमेज लोड करना और Python में OCR भाषा सेट करना सीखें।
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Jak používat OCR v Pythonu – naučte se, jak načíst obrázek pro OCR, rozpoznat
   text v oblasti a rychle extrahovat text z oblasti.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'دليل مجموعة أحرف OCR: تعلم كيفية استخدام محرك OCR لسرد الأحرف المدعومة
   للخطوط اللاتينية والسيريلية مع أمثلة بايثون كاملة.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

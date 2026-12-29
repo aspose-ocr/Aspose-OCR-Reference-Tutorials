@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: इमेज पर OCR करके जल्दी से टेक्स्ट निकालें। जानिए OCR के लिए इमेज कैसे
   लोड करें, OCR इंजन कैसे बनाएं, और भाषा विकल्पों के साथ OCR की सटीकता कैसे बढ़ाएँ।
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

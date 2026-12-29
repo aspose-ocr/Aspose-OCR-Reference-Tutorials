@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Crea rapidamente un'istanza AsposeAI in Python, includendo la configurazione
   predefinita del modello e una callback di logging personalizzata per una migliore
   comprensione.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

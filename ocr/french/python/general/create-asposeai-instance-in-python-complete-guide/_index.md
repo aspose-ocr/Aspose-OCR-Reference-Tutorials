@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Créez rapidement une instance AsposeAI en Python, en couvrant la configuration
   du modèle par défaut et un rappel de journalisation personnalisé pour une meilleure
   visibilité.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

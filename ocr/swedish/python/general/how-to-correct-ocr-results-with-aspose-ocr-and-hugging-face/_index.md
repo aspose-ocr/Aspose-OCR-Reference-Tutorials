@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Hur man korrigerar OCR‑utdata och kör OCR på en bild med Aspose OCR,
   sedan använder en Hugging Face‑modell för att rätta fel. Lär dig hur man känner
   igen text och laddar bild för OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

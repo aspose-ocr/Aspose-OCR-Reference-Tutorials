@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Rychle rozpoznávejte text z obrázku tím, že se naučíte, jak načíst obrázek
   pro OCR a extrahovat data z konkrétní oblasti. Postupujte podle tohoto praktického
   návodu.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

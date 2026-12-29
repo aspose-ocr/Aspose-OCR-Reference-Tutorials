@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Så här batchar du OCR på bilder med Aspose OCR och AI‑stavningskontroll.
   Lär dig att extrahera text från bilder, tillämpa stavningskontroll, använda gratis
   AI‑resurser och korrigera OCR‑fel.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

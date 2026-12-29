@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: AsposeAI を使用して Python で AI を迅速に初期化し、自動ダウンロードを有効にし、モデルパスを設定し、GPU レイヤーを構成する方法。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

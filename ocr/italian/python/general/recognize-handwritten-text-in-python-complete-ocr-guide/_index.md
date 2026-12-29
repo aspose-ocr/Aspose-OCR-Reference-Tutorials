@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Riconosci il testo scritto a mano in Python usando aocr – guida passo
   passo per convertire appunti scritti a mano ed eseguire OCR su un'immagine.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

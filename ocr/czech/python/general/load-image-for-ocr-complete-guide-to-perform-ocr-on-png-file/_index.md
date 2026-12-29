@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Načtěte obrázek pro OCR a proveďte OCR na PNG pomocí krok‑za‑krokem Python
   tutoriálu s aocr. Naučte se ladění, logování a osvědčené postupy.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

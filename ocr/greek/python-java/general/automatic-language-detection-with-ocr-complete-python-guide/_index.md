@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Η αυτόματη ανίχνευση γλώσσας στο OCR έγινε εύκολη. Μάθετε πώς να φορτώνετε
   εικόνα OCR, να ενεργοποιείτε την αυτόματη ανίχνευση γλώσσας και να αναγνωρίζετε
   κείμενο σε εικόνα σε λίγα μόνο βήματα.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

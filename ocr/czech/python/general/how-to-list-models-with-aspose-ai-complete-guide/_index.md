@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Jak vypsat modely pomocí Aspose AI, povolit automatické stahování a stáhnout
   model z Hugging Face v Pythonu. Postupujte podle tohoto krok‑za‑krokem tutoriálu,
   nastavte mezipaměť a začněte ještě dnes používat Aspose AI.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

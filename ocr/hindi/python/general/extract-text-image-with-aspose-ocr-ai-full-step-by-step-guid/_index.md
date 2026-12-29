@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Aspose OCR और AI का उपयोग करके टेक्स्ट इमेज निकालें। इमेज OCR लोड करना
   सीखें, OCR की सटीकता बढ़ाएँ, OCR त्रुटियों को सुधारें, और AI संसाधनों को कुशलतापूर्वक
   मुक्त करें।
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources

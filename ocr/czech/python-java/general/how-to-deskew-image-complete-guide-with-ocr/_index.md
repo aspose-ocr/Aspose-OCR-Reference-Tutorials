@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Naučte se, jak vyrovnat obrázek, rozpoznat text z obrázku a vytvořit
   pipeline pro předzpracování obrázků, která odstraní šum ze skenu a převede naskenovaný
   obrázek na text.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

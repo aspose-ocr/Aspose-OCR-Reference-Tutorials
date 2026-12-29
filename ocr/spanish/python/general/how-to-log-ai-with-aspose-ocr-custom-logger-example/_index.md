@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Aprenda a registrar IA usando Aspose OCR con un registrador personalizado.
   Esta guía cubre un ejemplo de registrador personalizado, cómo importar Aspose OCR
   y configurar un registrador personalizado.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

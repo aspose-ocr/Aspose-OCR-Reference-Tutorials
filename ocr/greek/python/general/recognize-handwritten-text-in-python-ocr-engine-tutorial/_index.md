@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Αναγνωρίστε χειρόγραφο κείμενο χρησιμοποιώντας τη μηχανή OCR της Python.
   Μάθετε πώς να εξάγετε κείμενο από εικόνα, να ενεργοποιήσετε τη λειτουργία χειρογράφου
   και να διαβάζετε γρήγορα χειρόγραφες σημειώσεις.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

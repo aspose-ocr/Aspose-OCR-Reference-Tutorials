@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Utför OCR på PDF med Python—lär dig hur du laddar PDF för OCR, extraherar
   text från PDF‑sidor och förhandsgranskar erkänd text effektivt.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Cách sử dụng OCR để nhận dạng văn bản viết tay trong hình ảnh. Học cách
   trích xuất văn bản viết tay, chuyển đổi hình ảnh viết tay và nhận kết quả sạch nhanh
   chóng.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

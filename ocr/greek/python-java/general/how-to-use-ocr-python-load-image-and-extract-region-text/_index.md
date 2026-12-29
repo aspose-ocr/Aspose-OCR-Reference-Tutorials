@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Πώς να χρησιμοποιήσετε OCR στην Python – μάθετε πώς να φορτώνετε εικόνα
   για OCR, να αναγνωρίζετε κείμενο σε περιοχή και να εξάγετε γρήγορα το κείμενο της
   περιοχής.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

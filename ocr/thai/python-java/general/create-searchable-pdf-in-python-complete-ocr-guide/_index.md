@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: สร้าง PDF ที่ค้นหาได้ใน Python ด้วย OCR – เรียนรู้วิธีแปลงภาพเป็น PDF,
   แปลงเป็น PDF ที่มีข้อความ, และอัตโนมัติกระบวนการทำงานของคุณ.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf

@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: Aocr を使用して手書きテキストをすばやく認識します。手書きアドオンの有効化方法、OCR 用に画像を読み込む方法、画像からテキストを抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

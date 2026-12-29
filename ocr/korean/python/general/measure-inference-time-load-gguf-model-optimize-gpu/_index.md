@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Python에서 추론 시간을 측정하는 방법을 배우고, Hugging Face에서 GGUF 모델을 로드하며, 더 빠른 결과를
   위해 GPU 사용을 최적화하세요.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Hur man initierar AI snabbt, aktiverar automatisk nedladdning, sätter
   modellens sökväg och konfigurerar GPU‑lager i Python med AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

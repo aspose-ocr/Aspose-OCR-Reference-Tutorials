@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Aspose OCR AI में Python का उपयोग करके मॉडल कैसे सूचीबद्ध करें – मॉडल
   पथ प्राप्त करना, स्थापित मॉडल की जाँच करना और सेकंडों में Python में मॉडल सूची प्राप्त
   करना सीखें।
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

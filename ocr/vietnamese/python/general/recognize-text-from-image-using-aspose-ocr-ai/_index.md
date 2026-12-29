@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR – học cách tải hình ảnh
   để OCR và thực hiện OCR trên hình ảnh bằng xử lý hậu kỳ AI trong Python.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

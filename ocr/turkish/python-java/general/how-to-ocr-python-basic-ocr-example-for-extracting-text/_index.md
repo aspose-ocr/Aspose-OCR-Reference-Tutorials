@@ -4,7 +4,7 @@ date: 2026-04-26
 description: 'Python ile OCR nasıl yapılır: Görüntüden metin çıkarmayı ve temel bir
   OCR örneği kullanarak tiff dosyasını Python ile okumayı öğrenin. Hızlı, çalıştırılabilir
   kod dahil.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

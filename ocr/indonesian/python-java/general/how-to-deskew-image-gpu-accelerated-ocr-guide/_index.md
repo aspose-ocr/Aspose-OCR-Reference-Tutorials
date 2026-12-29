@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Pelajari cara mengoreksi kemiringan gambar dan meningkatkan kontras gambar
   untuk mendapatkan teks biasa dengan cepat. Termasuk kode Python langkah demi langkah
   serta tips untuk mengekstrak teks.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

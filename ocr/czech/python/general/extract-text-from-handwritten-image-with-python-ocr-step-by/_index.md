@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Extrahujte text z ručně psaného obrázku pomocí Python OCR. Naučte se,
   jak rychle a spolehlivě převést ručně psanou fotografii na text.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

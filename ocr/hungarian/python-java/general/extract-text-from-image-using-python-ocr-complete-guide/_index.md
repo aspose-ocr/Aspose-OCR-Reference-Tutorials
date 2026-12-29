@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Néhány perc alatt szöveget nyerj ki képből Python OCR-rel. Fedezd fel
   a többnyelvű képoszályozást, az automatikus nyelvfelismerést, és megtudd, hogyan
   lehet pontosan kinyerni az OCR-szöveget.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text

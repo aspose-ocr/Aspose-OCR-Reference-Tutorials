@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Jak opravit výstup OCR a spustit OCR na obrázku pomocí Aspose OCR, poté
   použít model Hugging Face k opravě chyb. Naučte se, jak rozpoznávat text a načíst
   obrázek pro OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

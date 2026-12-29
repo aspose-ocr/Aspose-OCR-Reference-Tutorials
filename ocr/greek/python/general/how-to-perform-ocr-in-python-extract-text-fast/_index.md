@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Μάθετε πώς να κάνετε OCR στην Python και να εξάγετε εύκολα κείμενο από
   εικόνα, να διαβάζετε κείμενο από σάρωση ή να εξάγετε κείμενο από τιμολόγιο χρησιμοποιώντας
   ένα απλό OcrEngine.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

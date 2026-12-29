@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Cách sửa lỗi OCR bằng bộ xử lý hậu kỳ tùy chỉnh trong Python. Học cách
   đăng ký, làm sạch văn bản OCR, xử lý đầu ra có cấu trúc và giải phóng tài nguyên
   mô hình.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Aspose OCR ve AI imla kontrolü kullanarak toplu OCR görüntüleri nasıl
   işlenir. Görüntülerden metin çıkarmayı, imla kontrolü uygulamayı, ücretsiz AI kaynaklarından
   yararlanmayı ve OCR hatalarını düzeltmeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

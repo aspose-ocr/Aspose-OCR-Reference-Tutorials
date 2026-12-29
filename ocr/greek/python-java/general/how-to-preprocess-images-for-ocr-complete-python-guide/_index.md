@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Πώς να προεπεξεργαστείτε εικόνες για OCR χρησιμοποιώντας Python. Μάθετε
   να δυαδικοποιήσετε την εικόνα με τη μέθοδο Otsu, πώς να διορθώσετε την κλίση των
   σαρωμένων εγγράφων και να βελτιώσετε την ακρίβεια του OCR για γερμανικό κείμενο.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

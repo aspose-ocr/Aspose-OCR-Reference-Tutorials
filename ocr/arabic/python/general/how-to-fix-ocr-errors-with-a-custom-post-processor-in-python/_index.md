@@ -3,7 +3,7 @@ category: general
 date: 2026-12-03
 description: كيفية إصلاح أخطاء OCR باستخدام معالج ما بعد مخصص في بايثون. تعلّم كيفية
   التسجيل، وتنظيف نص OCR، ومعالجة المخرجات المهيكلة، وإطلاق موارد النموذج.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

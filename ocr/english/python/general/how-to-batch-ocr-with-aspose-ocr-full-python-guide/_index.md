@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: How to batch OCR images using Aspose OCR and AI spell‑check. Learn to
   extract text from images, apply spell check, free AI resources and correct OCR errors.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

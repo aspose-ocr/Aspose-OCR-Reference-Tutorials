@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Извлеките текст из изображения с рукописным текстом с помощью Python
   OCR. Узнайте, как быстро и надёжно преобразовать фотографию рукописного текста в
   обычный текст.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

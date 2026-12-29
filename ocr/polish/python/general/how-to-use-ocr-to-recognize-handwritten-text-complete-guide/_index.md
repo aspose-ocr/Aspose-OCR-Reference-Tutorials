@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Jak używać OCR do rozpoznawania odręcznego tekstu na obrazach. Dowiedz
   się, jak wyodrębnić odręczny tekst, przekształcić obraz odręczny i szybko uzyskać
   czyste wyniki.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

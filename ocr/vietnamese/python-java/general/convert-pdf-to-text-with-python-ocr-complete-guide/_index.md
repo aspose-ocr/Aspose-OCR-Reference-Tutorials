@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Chuyển đổi PDF sang văn bản bằng Python OCR. Tìm hiểu cách trích xuất
   văn bản từ PDF, thực hiện xử lý OCR hàng loạt và tải PDF để OCR trong vài bước đơn
   giản.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf

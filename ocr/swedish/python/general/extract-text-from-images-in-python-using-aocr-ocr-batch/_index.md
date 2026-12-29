@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Extrahera text från bilder med Python aocr‑biblioteket – lär dig batch‑OCR,
   sätt igenkänningsläget till tryckt och lägg till en AI‑efterprocessor.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

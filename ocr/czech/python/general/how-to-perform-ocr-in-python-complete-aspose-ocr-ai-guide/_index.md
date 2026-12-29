@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Naučte se, jak provádět OCR v Pythonu, a objevte nejlepší způsob, jak
   načíst obrázek pro OCR, a poté zvýšte přesnost pomocí post‑zpracování Aspose AI.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR

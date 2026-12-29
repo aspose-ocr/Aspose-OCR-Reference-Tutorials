@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Python OCR का उपयोग करके छवि से टेक्स्ट निकालें। जानें कि OCR के लिए
   छवि कैसे लोड करें, Python में OCR कैसे करें, और कुछ सरल चरणों में रसीद को JSON में
   कैसे परिवर्तित करें।
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

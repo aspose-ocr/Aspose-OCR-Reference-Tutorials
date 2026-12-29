@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: हगिंग फेस से मॉडल को Aspose AI के साथ लोड करना और तेज़ इनफ़रेंस के लिए
   GPU लेयर्स सेट करना सीखें। चरण‑दर‑चरण व्याख्या के साथ पूर्ण Python उदाहरण।
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

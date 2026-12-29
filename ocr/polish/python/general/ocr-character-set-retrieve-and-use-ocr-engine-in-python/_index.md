@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Przewodnik po zestawie znaków OCR: dowiedz się, jak używać silnika OCR,
   aby wyświetlić obsługiwane znaki dla skryptów łacińskiego i cyrylicy, z pełnymi
   przykładami w Pythonie.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

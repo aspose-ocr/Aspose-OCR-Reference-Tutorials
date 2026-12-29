@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: cách sử dụng OCR trên PDF đã quét, trích xuất văn bản từ PDF, chạy OCR
   trên PDF và chuyển PDF đã quét thành các tệp có thể tìm kiếm trong vài bước.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

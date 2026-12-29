@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'Hướng dẫn bộ ký tự OCR: học cách sử dụng công cụ OCR để liệt kê các
   ký tự được hỗ trợ cho các bảng chữ Latin và Cyrillic với các ví dụ Python đầy đủ.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Comment utiliser l’OCR sur des PDF numérisés, extraire le texte d’un
   PDF, exécuter l’OCR sur un PDF et convertir un PDF numérisé en fichiers consultables
   en quelques étapes.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

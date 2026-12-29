@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Μάθετε πώς να καταγράφετε τα αποθηκευμένα μοντέλα AI χρησιμοποιώντας
   το AI SDK σε Python. Περιλαμβάνει βήματα για την ανάκτηση του καταλόγου cache μοντέλων
   και τη διαχείριση των τοπικών μοντέλων AI αποδοτικά.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

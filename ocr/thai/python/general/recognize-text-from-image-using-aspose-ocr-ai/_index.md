@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: แยกข้อความจากภาพด้วย Aspose OCR – เรียนรู้วิธีโหลดภาพสำหรับ OCR และทำ
   OCR บนภาพโดยใช้การประมวลผลหลังจาก AI ใน Python.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

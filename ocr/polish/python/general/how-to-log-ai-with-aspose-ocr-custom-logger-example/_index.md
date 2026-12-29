@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Dowiedz się, jak rejestrować AI przy użyciu Aspose OCR z niestandardowym
   loggerem. Ten przewodnik obejmuje przykład niestandardowego loggera, jak zaimportować
   Aspose OCR i ustawić niestandardowy logger.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

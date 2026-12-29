@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Ekstrak teks dari gambar dengan pustaka Python aocr – pelajari OCR batch,
   atur mode pengenalan menjadi cetak, dan tambahkan postprocessor AI.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

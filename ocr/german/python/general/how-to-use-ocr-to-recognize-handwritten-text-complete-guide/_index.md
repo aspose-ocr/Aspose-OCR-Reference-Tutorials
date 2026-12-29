@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Wie man OCR verwendet, um handgeschriebenen Text in Bildern zu erkennen.
   Lernen Sie, handgeschriebenen Text zu extrahieren, handgeschriebene Bilder zu konvertieren
   und schnell saubere Ergebnisse zu erhalten.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

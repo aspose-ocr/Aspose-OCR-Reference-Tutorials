@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Aspose OCR と Hugging Face モデルを使用して画像の OCR を実行します。Hugging Face モデルのダウンロード方法、請求書からテキストを抽出する方法、GPU
   リソースを解放する方法を学びます。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Stel de modelmap in en download modellen automatisch met AsposeAI. Leer
   hoe je modellen efficiënt kunt cachen in slechts een paar stappen.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically

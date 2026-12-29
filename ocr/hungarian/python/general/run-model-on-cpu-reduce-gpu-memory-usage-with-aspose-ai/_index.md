@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Futtassa a modellt CPU-n, és tanulja meg csökkenteni a GPU memóriahasználatot
   az Aspose AI GPU rétegeinek konfigurálásával. Lépésről lépésre útmutató kódrészletekkel.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

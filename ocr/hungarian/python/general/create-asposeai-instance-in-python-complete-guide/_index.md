@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Hozzon létre gyorsan egy AsposeAI példányt Pythonban, amely magában foglalja
   az alapértelmezett modellkonfigurációt és egy egyéni naplózási visszahívást a jobb
   betekintés érdekében.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

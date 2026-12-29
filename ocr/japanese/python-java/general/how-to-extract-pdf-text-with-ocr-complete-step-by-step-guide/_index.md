@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: OCRを使用してPDFテキストを抽出する方法。PDFを画像として読み込み、PDFテキストを認識し、シンプルなPython例でPDFからテキストを抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

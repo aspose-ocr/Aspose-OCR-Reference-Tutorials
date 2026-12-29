@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python으로 손글씨 메모를 빠르게 텍스트로 변환하세요. OCR을 사용해 이미지에서 텍스트를 추출하고 몇 단계만으로 손글씨
   인식을 활성화하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

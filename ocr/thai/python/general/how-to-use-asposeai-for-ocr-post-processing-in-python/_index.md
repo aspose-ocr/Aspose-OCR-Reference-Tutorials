@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: วิธีใช้ AsposeAI เพื่อประมวลผลผลลัพธ์ OCR พร้อมการดาวน์โหลดโมเดลอัตโนมัติและตัวประมวลผลหลังการทำงานแบบกำหนดเอง
   เรียนรู้แต่ละขั้นตอนพร้อมโค้ดเต็ม
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

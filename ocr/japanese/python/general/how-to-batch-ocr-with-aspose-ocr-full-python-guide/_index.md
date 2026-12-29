@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aspose OCR と AI スペルチェックを使用して画像をバッチ OCR する方法。画像からテキストを抽出し、スペルチェックを適用し、AI
   リソースを無料で利用して OCR エラーを修正する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

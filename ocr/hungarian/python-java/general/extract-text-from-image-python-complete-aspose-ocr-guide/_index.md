@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Képről szöveg kinyerése Pythonban az Aspose OCR használatával. Tanulj
   meg egy lépésről‑lépésre Python OCR bemutatót vegyes latin‑cirill támogatással.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python

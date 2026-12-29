@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Przetwarzaj obraz pod OCR w Pythonie, aby zwiększyć dokładność. Poznaj
   kompletny proces przetwarzania obrazu, popraw wyniki OCR i wyodrębnij tekst z obrazów
   w cyrylicy.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

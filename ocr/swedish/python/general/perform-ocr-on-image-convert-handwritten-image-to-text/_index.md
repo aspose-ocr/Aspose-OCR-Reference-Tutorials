@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Utför OCR på en bild och extrahera handskriven text från ett foto. Lär
   dig hur du konverterar en handskriven bild, extraherar text från jpg och känner
   igen text från foto.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

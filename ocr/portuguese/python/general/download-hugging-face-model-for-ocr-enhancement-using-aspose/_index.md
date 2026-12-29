@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Baixe o modelo Hugging Face para melhorar a precisão do OCR. Aprenda
   o pós‑processador de IA de correção ortográfica e como aprimorar os resultados do
   OCR em Python.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 在 Python 中快速创建 AsposeAI 实例，涵盖默认模型配置和自定义日志回调，以获得更好的洞察。
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance

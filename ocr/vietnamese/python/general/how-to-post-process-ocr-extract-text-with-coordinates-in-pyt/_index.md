@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cách xử lý hậu kỳ kết quả OCR và trích xuất văn bản kèm tọa độ. Tìm hiểu
   giải pháp từng bước sử dụng đầu ra có cấu trúc và chỉnh sửa bằng AI.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

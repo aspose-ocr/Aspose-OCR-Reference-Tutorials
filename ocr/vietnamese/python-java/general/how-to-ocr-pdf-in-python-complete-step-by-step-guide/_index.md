@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Cách OCR PDF bằng Python, trích xuất văn bản từ PDF, chuyển đổi văn bản
   PDF đã quét và thay đổi ngôn ngữ OCR chỉ trong vài dòng mã.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

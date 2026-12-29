@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Utför OCR på en bild med Python. Lär dig hur du konverterar en bild till
   text med Python, laddar bilden för OCR och extraherar kyrillisk text från bilden
   på några minuter.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

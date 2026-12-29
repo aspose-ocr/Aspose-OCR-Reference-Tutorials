@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Cách chạy OCR trên tệp PNG và trích xuất văn bản từ hình ảnh bằng từ
   điển tùy chỉnh để cải thiện độ chính xác của OCR. Tìm hiểu cách tải hình ảnh cho
   OCR nhanh chóng.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

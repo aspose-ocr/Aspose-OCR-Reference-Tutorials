@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Esegui OCR su un'immagine usando Python. Impara come convertire un'immagine
   in testo con Python, caricare l'immagine per l'OCR ed estrarre testo cirilico dall'immagine
   in pochi minuti.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

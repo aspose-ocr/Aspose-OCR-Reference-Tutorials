@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: Pythonでaocrを使用して手書きテキストを認識する – 手書きノートを変換し、画像上でOCRを実行するステップバイステップガイド
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

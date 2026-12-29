@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-18
 description: 对图像执行 OCR，以快速提取图像中的文本。了解如何加载图像进行 OCR，创建 OCR 引擎，并通过语言选项提升 OCR 准确性。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

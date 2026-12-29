@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Proveďte OCR na obrázku pomocí knihovny OCR v Pythonu. Naučte se, jak
   detekovat text na obrázku, rozpoznávat text z JPEG a efektivně extrahovat text ze
   skenovaného obrázku.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

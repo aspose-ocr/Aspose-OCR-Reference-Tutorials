@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Jak vypsat modely v Aspose OCR AI pomocí Pythonu – naučte se získat cestu
   k modelu, zkontrolovat nainstalované modely a během několika sekund získat seznam
   modelů v Pythonu.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path

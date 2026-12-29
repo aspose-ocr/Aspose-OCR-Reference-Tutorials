@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-03
 description: 構造化OCR認識を用いて画像上でOCRを実行し、座標付きテキストを抽出する方法を学びましょう。ステップバイステップのPythonコードが含まれています。
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

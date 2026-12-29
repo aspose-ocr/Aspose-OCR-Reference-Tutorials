@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Jak používat AsposeAI k zpracování výsledků OCR s automatickým stažením
   modelu a vlastním postprocesorem. Naučte se každý krok s kompletním kódem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

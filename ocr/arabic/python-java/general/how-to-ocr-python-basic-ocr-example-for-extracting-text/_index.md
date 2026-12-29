@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 'كيفية OCR في بايثون: تعلم استخراج النص من الصورة وقراءة ملف TIFF باستخدام
   بايثون عبر مثال OCR أساسي. كود سريع قابل للتنفيذ مرفق.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

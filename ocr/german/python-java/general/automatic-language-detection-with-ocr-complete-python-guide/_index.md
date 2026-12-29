@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Automatische Spracherkennung in der OCR leicht gemacht. Erfahren Sie,
   wie Sie die Bild‑OCR laden, die automatische Spracherkennung aktivieren und Textbilder
   in nur wenigen Schritten erkennen.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

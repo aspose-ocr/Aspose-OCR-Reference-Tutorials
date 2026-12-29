@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تعلم كيفية إجراء OCR في بايثون واستخراج النص بسهولة من الصورة، قراءة
   النص من الماسح، أو استخراج النص من الفاتورة باستخدام OcrEngine بسيط.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

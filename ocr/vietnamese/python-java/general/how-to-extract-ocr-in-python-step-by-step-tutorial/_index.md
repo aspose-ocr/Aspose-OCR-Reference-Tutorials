@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cách trích xuất OCR từ hình ảnh bằng Python – một ví dụ OCR bằng Python
   cho thấy cách tải hình ảnh để OCR và trích xuất văn bản từ biên lai.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

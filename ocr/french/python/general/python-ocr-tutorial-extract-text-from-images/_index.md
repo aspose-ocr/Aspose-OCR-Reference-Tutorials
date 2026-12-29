@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Tutoriel OCR Python montrant comment extraire du texte d’une image avec
   Aspose OCR Cloud. Apprenez à charger une image pour l’OCR et à convertir l’image
   en texte brut en quelques minutes.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python

@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Az OCR automatikus nyelvfelismerése egyszerű. Tanulja meg, hogyan töltsön
   be képet OCR-hez, engedélyezze az automatikus nyelvfelismerést, és néhány lépésben
   ismerje fel a szöveget a képen.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

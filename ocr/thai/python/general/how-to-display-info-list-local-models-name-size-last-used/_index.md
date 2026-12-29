@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: เรียนรู้วิธีแสดงข้อมูลจาก AsposeAI โดยการแสดงรายการโมเดลในเครื่อง พร้อมชื่อโมเดล
   ขนาด และเวลาที่ใช้ครั้งล่าสุดในตัวอย่าง Python ที่ชัดเจน
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models

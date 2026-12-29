@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: 使用 Aspose OCR 辨識圖片文字 – 學習如何載入圖片進行 OCR，並在 Python 中使用 AI 後處理執行圖片 OCR。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image

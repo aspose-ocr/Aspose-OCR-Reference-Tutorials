@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Buat PDF yang dapat dicari dengan Python menggunakan OCR – pelajari cara
   mengonversi gambar menjadi PDF, mengenali teks PDF, dan mengotomatiskan alur kerja
   Anda.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf

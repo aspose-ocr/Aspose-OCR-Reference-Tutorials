@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Ismerje fel gyorsan a szöveget a képen, megtanulva, hogyan töltsön be
   képet OCR-hez, és hogyan nyerjen ki adatot egy meghatározott területről. Kövesse
   ezt a gyakorlati útmutatót.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

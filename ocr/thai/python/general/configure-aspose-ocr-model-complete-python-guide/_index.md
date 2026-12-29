@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: กำหนดค่าโมเดล OCR ของ Aspose และเรียนรู้วิธีเปิดใช้งานการดาวน์โหลดโมเดลอัตโนมัติใน
   Python คู่มือทีละขั้นตอนพร้อมโค้ดเต็มและเคล็ดลับ
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

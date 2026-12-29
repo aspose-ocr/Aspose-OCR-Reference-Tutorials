@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Hoe PDF te extraheren met OCR in Python – stapsgewijze tutorial over
   het extraheren van tekst uit PDF, het herkennen van tekst uit afbeelding en een
   OCR‑Python‑voorbeeld.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

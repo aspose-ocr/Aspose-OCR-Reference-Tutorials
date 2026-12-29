@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Dowiedz się, jak uruchomić OCR na obrazie i wyodrębnić tekst z współrzędnymi
   przy użyciu strukturalnego rozpoznawania OCR. Dołączony krok po kroku kod w Pythonie.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

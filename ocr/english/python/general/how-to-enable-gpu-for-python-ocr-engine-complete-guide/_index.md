@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: How to enable GPU in a Python OCR engine with GPU acceleration OCR. Learn
   to convert scan to text and extract text from scan efficiently.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

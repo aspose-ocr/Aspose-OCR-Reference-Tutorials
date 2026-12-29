@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Preprocess image for OCR with Python to boost accuracy. Learn a full
   image preprocessing pipeline, improve OCR results, and extract text from Cyrillic
   images.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

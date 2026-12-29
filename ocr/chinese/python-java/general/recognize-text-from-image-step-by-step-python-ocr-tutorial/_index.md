@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 通过学习如何加载图像进行 OCR 并从特定区域提取数据，快速识别图像中的文字。请跟随本实操指南。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

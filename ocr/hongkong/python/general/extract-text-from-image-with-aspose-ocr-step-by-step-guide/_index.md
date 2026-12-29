@@ -2,7 +2,7 @@
 category: general
 date: 2026-02-27
 description: 學習如何修正 OCR 錯誤並使用 Aspose OCR 於 Python 從圖像提取文字。本指南示範如何載入圖像進行 OCR 以及清理結果。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr

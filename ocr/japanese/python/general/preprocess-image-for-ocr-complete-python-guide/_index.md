@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: Pythonで自動回転、二値化、ノイズ除去を行いOCR用に画像を前処理します。OCRエンジンを使用して構造化されたJSON出力を取得します。
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

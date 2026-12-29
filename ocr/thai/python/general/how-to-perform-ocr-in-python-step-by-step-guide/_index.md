@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: วิธีทำ OCR และแปลงภาพเป็นข้อความอย่างรวดเร็ว เรียนรู้การจดจำอักขระพิเศษ
   การดึงข้อความจากภาพ และการโหลดภาพสำหรับ OCR พร้อมตัวอย่าง Python ฉบับสมบูรณ์
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

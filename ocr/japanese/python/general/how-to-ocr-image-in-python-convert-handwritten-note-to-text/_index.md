@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: Pythonで画像をOCRし、画像からテキストを抽出する方法。Aspose OCR Cloudを使用したPython OCRの例で、メモをテキストに変換する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Yerleşik imla denetimiyle AI tarafından oluşturulan metni anında temizleyin.
   İmla denetimini nasıl etkinleştireceğinizi, post işlemciyi nasıl uygulayacağınızı
   ve AI metnini dakikalar içinde otomatik olarak nasıl düzelteceğinizi öğrenin.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

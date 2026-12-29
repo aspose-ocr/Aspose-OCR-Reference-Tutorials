@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Créer un PDF consultable en Python avec OCR – apprenez comment convertir
   une image en PDF, reconnaître le texte du PDF et automatiser votre flux de travail.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf

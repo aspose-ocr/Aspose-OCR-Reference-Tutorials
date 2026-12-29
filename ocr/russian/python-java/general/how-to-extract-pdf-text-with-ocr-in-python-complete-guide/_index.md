@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Как извлечь PDF с помощью OCR в Python – пошаговое руководство, охватывающее
   извлечение текста из PDF, распознавание текста на изображении и пример OCR на Python.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

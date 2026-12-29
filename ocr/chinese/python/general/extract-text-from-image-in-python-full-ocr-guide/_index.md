@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 使用 Python OCR 从图像中提取文本。学习如何加载图像进行 OCR、在 Python 中执行 OCR，以及将收据转换为 JSON，只需几个简单步骤。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

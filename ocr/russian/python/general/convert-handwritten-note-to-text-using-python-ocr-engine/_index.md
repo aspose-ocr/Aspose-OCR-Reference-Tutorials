@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Быстро преобразуйте рукописную заметку в текст с помощью Python. Узнайте,
   как извлекать текст из изображения с помощью OCR и включить распознавание рукописного
   текста за несколько шагов.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr

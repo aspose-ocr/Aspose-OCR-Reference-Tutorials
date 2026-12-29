@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: herken tekst van afbeelding met een Python OCR‑engine – leer hoe je tekst
   van een bon kunt extraheren en de OCR‑nauwkeurigheid in enkele minuten verbetert.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Aspose OCR'de lisansı nasıl ayarlayacağınızı ve kısa bir Python betiğiyle
   lisansı nasıl doğrulayacağınızı öğrenin. Sorunsuz aktivasyon için adım adım talimatları
   izleyin.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

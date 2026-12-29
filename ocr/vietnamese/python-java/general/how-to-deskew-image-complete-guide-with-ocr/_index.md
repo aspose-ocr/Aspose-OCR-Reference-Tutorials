@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Học cách chỉnh nghiêng ảnh, nhận dạng văn bản từ ảnh và xây dựng quy
   trình tiền xử lý ảnh để loại bỏ nhiễu trong bản quét và chuyển ảnh đã quét thành
   văn bản.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image

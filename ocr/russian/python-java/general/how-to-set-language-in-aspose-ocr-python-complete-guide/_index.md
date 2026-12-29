@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: как установить язык в Aspose OCR Python и извлечь текст из изображения
   с использованием пользовательского словаря. пошаговое руководство для разработчиков.
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image

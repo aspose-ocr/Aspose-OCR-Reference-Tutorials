@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: OCR文字セットガイド：OCRエンジンの使い方を学び、ラテン文字とキリル文字のサポート文字を一覧表示する方法を、完全なPython例とともに紹介します。
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

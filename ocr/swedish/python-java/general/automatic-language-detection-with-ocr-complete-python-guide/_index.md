@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Automatisk språkdetektion i OCR gjort enkelt. Lär dig hur du laddar OCR
   för bilder, aktiverar automatisk språkdetektion och känner igen text i bilden på
   bara några steg.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

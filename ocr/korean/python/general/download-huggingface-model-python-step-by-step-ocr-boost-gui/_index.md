@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: HuggingFace 모델 파이썬을 다운로드하고 이미지에서 텍스트를 추출하는 방법을 배우면서 Aspose OCR Cloud를
   사용해 OCR 정확도를 향상시키는 파이썬을 학습하세요.
-draft: false
+draft: true
 keywords:
 - download huggingface model python
 - extract text from image python

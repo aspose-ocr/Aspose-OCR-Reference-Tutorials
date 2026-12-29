@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: เรียนรู้วิธีแสดงรายการโมเดล AI ที่เก็บไว้ในแคชโดยใช้ AI SDK ในภาษา Python
   รวมถึงขั้นตอนการดึงไดเรกทอรีแคชของโมเดลและการจัดการโมเดล AI ในเครื่องอย่างมีประสิทธิภาพ
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory

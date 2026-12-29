@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: कैसे PNG फ़ाइल पर OCR चलाएँ और कस्टम शब्दकोश के साथ इमेज से टेक्स्ट निकालें
   ताकि OCR की सटीकता बढ़े। OCR के लिए इमेज को जल्दी लोड करना सीखें।
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

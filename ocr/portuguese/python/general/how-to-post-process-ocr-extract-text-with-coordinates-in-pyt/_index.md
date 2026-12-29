@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Como pós‑processar resultados de OCR e extrair texto com coordenadas.
   Aprenda uma solução passo a passo usando saída estruturada e correção por IA.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

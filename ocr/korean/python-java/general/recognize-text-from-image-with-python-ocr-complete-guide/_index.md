@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Python OCR 엔진을 사용해 이미지에서 텍스트를 인식하세요 – 영수증에서 텍스트를 추출하고 몇 분 만에 OCR 정확도를
   향상시키는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

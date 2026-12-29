@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Jak spustit OCR na souboru PNG a extrahovat text z obrázku pomocí vlastního
   slovníku pro zlepšení přesnosti OCR. Naučte se rychle načíst obrázek pro OCR.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Hogyan OCR-elj PDF-et az Aspose OCR Cloud segítségével. Tanulja meg,
   hogyan nyerjen ki szöveget PDF-ből, konvertáljon PDF-oldalakat PNG-re, és mentse
   el a PDF-oldalak képeit Pythonban.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

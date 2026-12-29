@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: छवि पर OCR करें और फोटो से हस्तलेखित पाठ निकालें। जानें कि हस्तलेखित
   छवि को कैसे परिवर्तित करें, JPG से पाठ निकालें, और फोटो से पाठ को पहचानें।
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

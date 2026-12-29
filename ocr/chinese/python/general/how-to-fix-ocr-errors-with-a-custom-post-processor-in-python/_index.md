@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-03
 description: 如何使用 Python 中的自定义后处理器修复 OCR 错误。学习注册、清理 OCR 文本、处理结构化输出以及释放模型资源。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

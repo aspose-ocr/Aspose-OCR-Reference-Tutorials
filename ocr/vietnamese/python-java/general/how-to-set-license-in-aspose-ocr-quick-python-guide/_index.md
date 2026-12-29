@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Tìm hiểu cách thiết lập giấy phép trong Aspose OCR và cách xác thực giấy
   phép bằng một script Python ngắn gọn. Thực hiện các hướng dẫn từng bước để kích
   hoạt một cách dễ dàng.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

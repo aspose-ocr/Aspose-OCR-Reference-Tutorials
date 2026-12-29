@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Görselde OCR yapın ve bir fotoğraftan el yazısı metni çıkarın. El yazısı
   görüntüsünü nasıl dönüştüreceğinizi, jpg’den metin çıkarmayı ve fotoğraftan metni
   tanımayı öğrenin.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image

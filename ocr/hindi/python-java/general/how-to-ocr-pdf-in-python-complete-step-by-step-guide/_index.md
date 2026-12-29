@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python का उपयोग करके PDF को OCR कैसे करें, PDF से टेक्स्ट निकालें, स्कैन
   किए गए PDF टेक्स्ट को बदलें, और कुछ ही लाइनों के कोड में OCR भाषा बदलें।
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: เรียนรู้วิธีการทำ OCR บน PDF และเพิ่มความแม่นยำของ OCR ด้วยโมเดล Hugging
   Face ตั้งค่าทีละขั้นตอน โหลด PDF เพื่อทำ OCR และกำหนดค่าโมเดล Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

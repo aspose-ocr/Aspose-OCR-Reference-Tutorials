@@ -4,7 +4,7 @@ date: 2026-04-26
 description: 'cara ocr python: Pelajari cara mengekstrak teks dari gambar dan membaca
   file tiff python menggunakan contoh OCR dasar. Kode cepat yang dapat dijalankan
   disertakan.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

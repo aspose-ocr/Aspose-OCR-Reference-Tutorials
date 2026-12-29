@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Извлекайте текст из изображений с помощью Python OCR. Узнайте об автоматическом
   определении языка, параллельной обработке и пакетном распознавании в кратком руководстве.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

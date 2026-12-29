@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Εξάγετε κείμενο από χειρόγραφη εικόνα χρησιμοποιώντας Python OCR. Μάθετε
   πώς να μετατρέψετε μια χειρόγραφη φωτογραφία σε κείμενο γρήγορα και αξιόπιστα.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

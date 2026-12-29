@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Aocr을 사용하여 손글씨 텍스트를 빠르게 인식합니다. 손글씨 추가 기능을 활성화하고, OCR을 위해 이미지를 로드하며, 이미지에서
   텍스트를 추출하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

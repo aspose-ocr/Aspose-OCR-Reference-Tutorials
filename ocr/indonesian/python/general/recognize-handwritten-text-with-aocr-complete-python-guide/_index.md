@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Mengenali teks tulisan tangan dengan cepat menggunakan Aocr. Pelajari
   cara mengaktifkan add‑on tulisan tangan, memuat gambar untuk OCR, dan mengekstrak
   teks dari gambar.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

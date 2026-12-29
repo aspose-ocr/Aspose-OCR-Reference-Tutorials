@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Aspose OCR とカスタムロガーを使用して AI のログを記録する方法を学びます。このガイドでは、カスタムロガーの例、Aspose
   OCR のインポート方法、そしてカスタムロガーの設定について説明します。
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

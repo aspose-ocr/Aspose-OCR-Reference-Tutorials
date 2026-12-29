@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Jak extrahovat PDF pomocí OCR v Pythonu – krok za krokem tutoriál pokrývající
   extrakci textu z PDF, rozpoznávání textu z obrázku a příklad OCR v Pythonu.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf

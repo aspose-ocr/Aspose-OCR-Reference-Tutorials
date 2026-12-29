@@ -5,7 +5,7 @@ description: Effectuez la reconnaissance optique de caractères (OCR) sur une im
   en utilisant la bibliothèque OCR de Python. Apprenez comment détecter le texte d’une
   image, reconnaître le texte d’un JPEG et extraire le texte d’une image numérisée
   efficacement.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: स्कैन किए गए PDF पर OCR का उपयोग कैसे करें, PDF से टेक्स्ट निकालें, PDF
   पर OCR चलाएँ, और कुछ चरणों में स्कैन किए गए PDF को खोज योग्य फ़ाइलों में बदलें।
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

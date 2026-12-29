@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-02
 description: 學習如何使用 Aspose OCR 與自訂記錄器記錄 AI。本指南涵蓋自訂記錄器範例、如何匯入 Aspose OCR 以及設定自訂記錄器。
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

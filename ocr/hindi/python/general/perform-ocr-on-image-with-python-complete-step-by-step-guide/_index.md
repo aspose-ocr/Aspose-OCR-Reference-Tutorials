@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python का उपयोग करके छवि पर OCR करें। सीखें कि कैसे छवि को टेक्स्ट में
   बदलें, OCR के लिए छवि लोड करें और कुछ ही मिनटों में छवि से सिरिलिक टेक्स्ट निकालें।
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python

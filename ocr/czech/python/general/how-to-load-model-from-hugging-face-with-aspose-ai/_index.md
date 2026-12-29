@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Naučte se, jak načíst model z Hugging Face pomocí Aspose AI a nastavit
   vrstvy GPU pro rychlejší inferenci. Kompletní příklad v Pythonu s podrobným krok‑za‑krokem
   vysvětlením.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

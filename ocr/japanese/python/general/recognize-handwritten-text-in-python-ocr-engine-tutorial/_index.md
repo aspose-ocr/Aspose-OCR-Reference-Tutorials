@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: Python の OCR エンジンを使用して手書き文字を認識します。画像からテキストを抽出する方法、手書きモードをオンにする方法、そして手書きメモを素早く読む方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

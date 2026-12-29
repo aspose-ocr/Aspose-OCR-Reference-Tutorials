@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Bild schnell in Text umwandeln – erfahren Sie, wie Sie Text aus einem
   Bild extrahieren und Text aus PNG mit Aspose OCR in Python erkennen. Schritt‑für‑Schritt‑Anleitung.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

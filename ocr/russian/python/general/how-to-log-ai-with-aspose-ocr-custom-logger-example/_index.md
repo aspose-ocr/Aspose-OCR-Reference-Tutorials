@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Изучите, как вести журнал AI с помощью Aspose OCR, используя пользовательский
   логгер. В этом руководстве рассматривается пример пользовательского логгера, импорт
   Aspose OCR и настройка пользовательского логгера.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger

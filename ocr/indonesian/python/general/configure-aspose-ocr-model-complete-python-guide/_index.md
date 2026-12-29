@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Konfigurasikan model Aspose OCR dan pelajari cara mengaktifkan unduhan
   otomatis model di Python. Tutorial langkah demi langkah dengan kode lengkap dan
   tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

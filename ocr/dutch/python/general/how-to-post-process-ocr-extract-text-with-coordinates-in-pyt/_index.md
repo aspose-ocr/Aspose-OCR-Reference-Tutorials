@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Hoe OCR‑resultaten post‑processen en tekst met coördinaten extraheren.
   Leer een stapsgewijze oplossing met gestructureerde output en AI‑correctie.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates

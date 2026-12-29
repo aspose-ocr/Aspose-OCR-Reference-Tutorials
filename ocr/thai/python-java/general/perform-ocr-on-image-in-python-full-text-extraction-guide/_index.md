@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: ทำ OCR บนภาพโดยใช้ไลบรารี ocr ของ Python เรียนรู้วิธีตรวจจับข้อความจากภาพ,
   จดจำข้อความจากไฟล์ JPEG, และสกัดข้อความจากภาพสแกนอย่างมีประสิทธิภาพ.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

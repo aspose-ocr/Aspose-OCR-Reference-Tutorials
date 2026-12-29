@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: Pythonのaocrライブラリで画像からテキストを抽出 – バッチOCRを学び、認識モードを印刷用に設定し、AIポストプロセッサを追加。
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

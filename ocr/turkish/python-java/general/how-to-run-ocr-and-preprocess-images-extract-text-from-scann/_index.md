@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Tarama yapılan bir formda OCR nasıl çalıştırılır, gürültüyü azaltmak
   için görüntüyü nasıl ön işleme tabi tutacağınızı öğrenin ve görüntüden hızlıca metin
   çıkarın.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

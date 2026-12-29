@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: วิธีทำ OCR อย่างรวดเร็วและแม่นยำ เรียนรู้การรัน OCR บนเอกสาร ดึงข้อความจากไฟล์
   TIFF โหลดภาพสำหรับ OCR และตั้งค่าภาษา OCR ใน Python
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

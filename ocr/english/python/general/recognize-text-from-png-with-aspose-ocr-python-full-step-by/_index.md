@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: recognize text from png using Aspose OCR Python – learn how to load image
   for OCR, convert image to text and read text from image quickly.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text

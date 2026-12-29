@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: ทำการเตรียมภาพสำหรับ OCR ด้วย Python เพื่อเพิ่มความแม่นยำ เรียนรู้กระบวนการเตรียมภาพอย่างเต็มรูปแบบ
   ปรับปรุงผลลัพธ์ของ OCR และสกัดข้อความจากภาพที่เป็นภาษาซิริลิก
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

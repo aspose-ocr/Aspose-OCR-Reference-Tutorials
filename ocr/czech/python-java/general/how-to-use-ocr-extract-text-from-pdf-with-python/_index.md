@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: jak používat OCR na naskenovaných PDF, extrahovat text z PDF, spustit
   OCR na PDF a převést naskenované PDF na prohledávatelné soubory během několika kroků
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

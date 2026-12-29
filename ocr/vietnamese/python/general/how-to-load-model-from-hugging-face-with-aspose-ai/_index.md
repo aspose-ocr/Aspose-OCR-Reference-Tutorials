@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Tìm hiểu cách tải mô hình từ Hugging Face bằng Aspose AI và thiết lập
   các lớp GPU để tăng tốc suy luận. Ví dụ Python đầy đủ kèm giải thích từng bước.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers

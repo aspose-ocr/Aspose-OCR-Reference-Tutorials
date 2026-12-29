@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Proveďte OCR na obrázku a rychle získejte text z obrázku. Naučte se,
   jak načíst obrázek pro OCR, vytvořit OCR engine a zlepšit přesnost OCR pomocí jazykových
   možností.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

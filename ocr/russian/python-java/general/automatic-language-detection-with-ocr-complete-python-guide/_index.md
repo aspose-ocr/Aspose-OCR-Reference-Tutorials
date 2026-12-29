@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Автоматическое определение языка в OCR стало простым. Узнайте, как загрузить
   изображение для OCR, включить автоматическое определение языка и распознать текст
   на изображении всего за несколько шагов.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

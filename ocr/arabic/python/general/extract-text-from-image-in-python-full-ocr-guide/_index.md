@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: استخراج النص من الصورة باستخدام OCR في بايثون. تعلّم كيفية تحميل الصورة
   للـ OCR، إجراء الـ OCR في بايثون، وتحويل الفاتورة إلى JSON في بضع خطوات بسيطة.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

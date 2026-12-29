@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Aocr का उपयोग करके हस्तलेखित पाठ को जल्दी पहचानें। जानें कि हस्तलेखित
   ऐड‑ऑन को कैसे सक्षम करें, OCR के लिए छवि लोड करें, और छवि से पाठ निकालें।
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

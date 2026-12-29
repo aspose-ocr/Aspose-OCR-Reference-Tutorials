@@ -4,7 +4,7 @@ date: 2026-07-05
 description: วิธีแสดงรายการโมเดลด้วย Aspose AI, เปิดใช้งานการดาวน์โหลดอัตโนมัติ, และดาวน์โหลดโมเดลจาก
   Hugging Face ด้วย Python. ทำตามบทแนะนำขั้นตอนต่อขั้นตอนนี้เพื่อกำหนดค่าแคชและเริ่มใช้
   Aspose AI วันนี้.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download

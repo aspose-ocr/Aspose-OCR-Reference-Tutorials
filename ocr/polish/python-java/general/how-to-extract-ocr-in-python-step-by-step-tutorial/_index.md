@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: jak wyodrębnić OCR z obrazów przy użyciu Pythona – przykład OCR w Pythonie,
   który pokazuje, jak załadować obraz do OCR i wyodrębnić tekst z paragonu.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example

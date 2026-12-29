@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Szöveg kinyerése kézírásos képből Python OCR segítségével. Tanulja meg,
   hogyan alakíthatja át a kézírásos fotót szöveggé gyorsan és megbízhatóan.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

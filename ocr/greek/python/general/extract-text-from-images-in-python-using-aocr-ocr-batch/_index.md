@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Εξάγετε κείμενο από εικόνες με τη βιβλιοθήκη Python aocr – μάθετε ομαδική
   OCR, ορίστε τη λειτουργία αναγνώρισης σε έντυπο και προσθέστε έναν AI μετα-επεξεργαστή.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Hogyan engedélyezzük a GPU-t egy Python OCR motorban GPU gyorsítással.
   Tanulja meg, hogyan konvertáljon beolvasást szöveggé, és hogyan nyerjen ki szöveget
   a beolvasásból hatékonyan.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text

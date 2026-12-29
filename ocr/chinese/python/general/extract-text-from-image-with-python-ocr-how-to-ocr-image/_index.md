@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: 使用 Python 的 aocr 库从图像中提取文本。学习如何对图像进行 OCR、加载用于 OCR 的图像，并仅用几行代码识别特殊字符。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

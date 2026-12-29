@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Python'da yerel AI modellerini hızlıca listeleyin. Başlatmayı doğrulamayı,
   otomatik model indirmeyi tetiklemeyi ve net kod örnekleriyle model dizinini kontrol
   etmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

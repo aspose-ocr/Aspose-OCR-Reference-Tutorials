@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python OCR kullanarak el yazısı görüntüsünden metin çıkarın. El yazısı
   fotoğrafını hızlı ve güvenilir bir şekilde metne dönüştürmeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text

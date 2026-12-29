@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-03
 description: 学习如何在图像上运行 OCR 并使用结构化 OCR 识别提取带坐标的文本。附带逐步的 Python 代码。
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Comment créer de l'OCR rapidement et de manière fiable. Apprenez à extraire
   du texte d'une image, à charger une image pour l'OCR, et à exécuter l'OCR sur un
   PNG avec un dictionnaire personnalisé.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image

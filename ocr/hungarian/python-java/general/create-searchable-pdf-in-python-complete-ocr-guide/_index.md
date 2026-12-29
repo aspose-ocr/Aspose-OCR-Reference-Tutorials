@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Készíts kereshető PDF-et Pythonban OCR-rel – tanuld meg, hogyan konvertálj
   képet PDF-be, hogyan ismerj fel szöveget PDF-ben, és automatizáld a munkafolyamatodat.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf

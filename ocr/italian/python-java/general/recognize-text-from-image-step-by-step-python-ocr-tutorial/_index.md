@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Riconosci rapidamente il testo da un'immagine imparando come caricare
   l'immagine per l'OCR ed estrarre i dati da una regione specifica. Segui questa guida
   pratica.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

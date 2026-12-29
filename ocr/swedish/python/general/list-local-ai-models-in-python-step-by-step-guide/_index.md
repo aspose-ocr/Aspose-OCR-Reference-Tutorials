@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Lista lokala AI-modeller i Python snabbt. Lär dig hur du verifierar initiering,
   triggar automatisk modellnedladdning och kontrollerar modellkatalogen med tydliga
   kodexempel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: 使用 Python 進行 OCR 前處理，包括自動旋轉、二值化與去噪。使用 OCR 引擎取得結構化的 JSON 輸出。
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

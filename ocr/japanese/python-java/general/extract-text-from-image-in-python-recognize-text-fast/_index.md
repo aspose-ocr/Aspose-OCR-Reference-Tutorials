@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR を使用して画像からテキストを抽出します。画像からテキストを認識する方法、OCR 用に画像を読み込む方法、そして数行で
   OCR 言語を設定する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

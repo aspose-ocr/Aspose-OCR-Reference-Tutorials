@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python을 사용하여 OCR을 위한 이미지 전처리 방법. Otsu 방법으로 이미지를 이진화하고, 스캔한 문서의 기울기를 보정하는
   방법, 그리고 독일어 텍스트에 대한 OCR 정확도를 향상시키는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

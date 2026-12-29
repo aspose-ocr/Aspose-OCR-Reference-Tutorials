@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: OCR を迅速かつ正確に実行する方法。ドキュメントで OCR を実行し、TIFF からテキストを抽出し、OCR 用に画像を読み込み、Python
   で OCR 言語を設定する方法を学びます。
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python kullanarak PDF'yi OCR'lamak, PDF'den metin çıkarmak, taranmış
   PDF metnini dönüştürmek ve sadece birkaç satır kodla OCR dilini değiştirmek.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf

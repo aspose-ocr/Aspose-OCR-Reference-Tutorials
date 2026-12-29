@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: วิธีใช้ OCR กับแบบฟอร์มที่สแกน, เรียนรู้การเตรียมภาพล่วงหน้าเพื่อลดสัญญาณรบกวน,
   และดึงข้อความจากภาพอย่างรวดเร็ว.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

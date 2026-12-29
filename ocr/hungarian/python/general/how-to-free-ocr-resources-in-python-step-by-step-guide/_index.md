@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Tanulja meg, hogyan szabadítsa fel az OCR erőforrásokat, és hogyan listázhatja
   az AI modelleket a lemezen az Aspose OCR AI Python használatával. Gyors, teljes
   útmutató fejlesztőknek.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai

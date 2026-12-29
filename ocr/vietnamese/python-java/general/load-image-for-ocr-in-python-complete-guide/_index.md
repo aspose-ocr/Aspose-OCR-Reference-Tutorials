@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Học cách tải ảnh để OCR trong Python và trích xuất văn bản từ ảnh theo
   phong cách Python. Hướng dẫn từng bước này cho thấy cách sử dụng thư viện OCR một
   cách hiệu quả.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

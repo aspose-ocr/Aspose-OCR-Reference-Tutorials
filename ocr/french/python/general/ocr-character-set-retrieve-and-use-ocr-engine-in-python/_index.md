@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Guide du jeu de caractères OCR : apprenez à utiliser le moteur OCR pour
   répertorier les caractères pris en charge pour les scripts latin et cyrillique avec
   des exemples Python complets.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

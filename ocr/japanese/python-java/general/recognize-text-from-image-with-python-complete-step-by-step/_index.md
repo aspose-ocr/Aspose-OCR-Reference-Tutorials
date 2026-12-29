@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: Python OCR を使用して画像からテキストを認識します。OCR 用に画像を読み込む方法、高精度モードの設定方法、そして OCR 認識を実行して画像をテキストに変換する方法を学びます。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text

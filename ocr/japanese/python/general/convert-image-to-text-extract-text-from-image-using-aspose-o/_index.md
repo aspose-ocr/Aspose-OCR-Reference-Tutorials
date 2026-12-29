@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-02
 description: 画像を素早くテキストに変換—PythonでAspose OCRを使用して画像からテキストを抽出し、PNGからテキストを認識する方法を学びましょう。ステップバイステップガイド。
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

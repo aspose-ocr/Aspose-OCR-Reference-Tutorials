@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 如何在 Python 中使用 OCR – 學習如何載入圖像進行 OCR、辨識區域文字，並快速提取該區域文字。
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

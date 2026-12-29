@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Wie man OCR bei gescannten PDFs verwendet, Text aus PDFs extrahiert,
   OCR auf PDFs ausführt und gescannte PDFs in durchsuchbare Dateien umwandelt – in
   wenigen Schritten.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

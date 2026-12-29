@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Előfeldolgozza a képet OCR-hez automatikus forgatással, binarizálással
   és zajcsökkentéssel Pythonban. Strukturált JSON kimenetet kap egy OCR motor segítségével.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR

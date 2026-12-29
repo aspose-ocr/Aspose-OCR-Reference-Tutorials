@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تعرّف على النص من الصورة بسرعة من خلال تعلم كيفية تحميل الصورة للتعرف
   الضوئي على الأحرف واستخراج البيانات من منطقة محددة. اتبع هذا الدليل العملي.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr

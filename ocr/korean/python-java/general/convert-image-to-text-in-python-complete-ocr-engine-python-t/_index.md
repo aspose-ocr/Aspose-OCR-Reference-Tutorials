@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR로 이미지에서 텍스트 변환 – 이미지에서 텍스트를 추출하고 JPG에서 텍스트를 인식하는 방법을 보여주는 단계별
   파이썬 OCR 예제.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

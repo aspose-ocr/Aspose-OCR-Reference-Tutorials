@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: OCR を高速に実行し、画像をテキストに変換する方法。特殊文字の認識、画像からのテキスト抽出、OCR 用の画像読み込みを、完全な Python
   の例で学びましょう。
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

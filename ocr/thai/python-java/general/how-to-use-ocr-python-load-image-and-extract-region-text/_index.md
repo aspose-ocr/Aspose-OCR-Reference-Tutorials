@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: วิธีใช้ OCR ใน Python – เรียนรู้วิธีโหลดภาพสำหรับ OCR, จดจำข้อความในพื้นที่,
   และดึงข้อความจากพื้นที่อย่างรวดเร็ว.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr

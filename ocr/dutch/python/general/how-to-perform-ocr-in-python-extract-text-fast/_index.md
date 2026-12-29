@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Leer hoe je OCR in Python kunt uitvoeren en eenvoudig tekst uit een afbeelding
   kunt extraheren, tekst van een scan kunt lezen, of tekst van een factuur kunt extraheren
   met een eenvoudige OcrEngine.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

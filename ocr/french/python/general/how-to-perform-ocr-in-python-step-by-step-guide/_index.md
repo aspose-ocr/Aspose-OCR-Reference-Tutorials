@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Comment effectuer la reconnaissance optique de caractères (OCR) et convertir
   rapidement une image en texte. Apprenez à reconnaître les caractères spéciaux, extraire
   le texte d’une image et charger l’image pour l’OCR avec un exemple complet en Python.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

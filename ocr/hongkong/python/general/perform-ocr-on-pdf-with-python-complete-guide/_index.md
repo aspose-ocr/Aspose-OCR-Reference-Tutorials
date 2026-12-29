@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 使用 Python 對 PDF 進行光學字符辨識（OCR）——學習如何載入 PDF 以執行 OCR、從 PDF 頁面提取文字，並有效預覽辨識結果。
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

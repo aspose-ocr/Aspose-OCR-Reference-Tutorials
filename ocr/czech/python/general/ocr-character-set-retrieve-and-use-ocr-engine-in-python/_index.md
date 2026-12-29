@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'Průvodce znakovou sadou OCR: naučte se, jak použít OCR engine k výpisu
   podporovaných znaků pro latinské a cyrilské skripty s kompletními příklady v Pythonu.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine

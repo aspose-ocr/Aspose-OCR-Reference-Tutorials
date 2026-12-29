@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python'da OCR için görüntüyü nasıl yükleyeceğinizi ve görüntüden metni
   nasıl çıkaracağınızı öğrenin. Bu adım adım öğretici, OCR kütüphanesini verimli bir
   şekilde nasıl kullanacağınızı gösterir.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: ดึงข้อความจากภาพด้วย Python OCR. เรียนรู้วิธีจดจำข้อความจากภาพ, โหลดภาพสำหรับ
   OCR, และตั้งค่าภาษา OCR เพียงไม่กี่บรรทัด.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image

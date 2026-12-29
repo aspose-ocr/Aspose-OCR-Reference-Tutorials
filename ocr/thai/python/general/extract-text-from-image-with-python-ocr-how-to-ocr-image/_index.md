@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: ดึงข้อความจากภาพด้วยไลบรารี aocr ของ Python เรียนรู้วิธีทำ OCR กับภาพ
   โหลดภาพสำหรับ OCR และจดจำอักขระพิเศษได้ในไม่กี่บรรทัด.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

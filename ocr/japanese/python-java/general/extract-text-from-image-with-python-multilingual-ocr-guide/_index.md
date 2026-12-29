@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: PythonでAspose OCRを使用して画像からテキストを抽出します。テキストの抽出方法、画像をテキストに変換する方法、OCR用に画像を読み込む方法を学び、多言語サポートが可能です。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text

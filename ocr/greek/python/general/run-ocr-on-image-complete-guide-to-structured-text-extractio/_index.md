@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Μάθετε πώς να εκτελείτε OCR σε εικόνα και να εξάγετε κείμενο με συντεταγμένες
   χρησιμοποιώντας δομημένη αναγνώριση OCR. Περιλαμβάνεται βήμα‑βήμα κώδικας Python.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates

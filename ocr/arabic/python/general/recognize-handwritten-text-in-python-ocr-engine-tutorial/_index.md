@@ -4,7 +4,7 @@ date: 2026-04-26
 description: التعرف على النص المكتوب بخط اليد باستخدام محرك OCR في بايثون. تعلم كيفية
   استخراج النص من الصورة، وتفعيل وضع الخط اليدوي، وقراءة الملاحظات المكتوبة بخط اليد
   بسرعة.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Definisikan wilayah minat dalam OCR untuk mengekstrak teks bahasa Spanyol
   dari kartu identitas. Pelajari cara memuat gambar untuk OCR dan menentukan ROI secara
   efisien.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Run model on CPU and learn to reduce GPU memory usage by configuring
   GPU layers in Aspose AI. Step-by-step guide with code snippets.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage

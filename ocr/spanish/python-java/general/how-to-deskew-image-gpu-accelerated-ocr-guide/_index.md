@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Aprende a corregir la inclinación de la imagen y a mejorar el contraste
   para obtener texto plano rápidamente. Incluye código Python paso a paso y consejos
   para extraer texto.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

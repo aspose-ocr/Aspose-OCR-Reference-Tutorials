@@ -4,7 +4,7 @@ date: 2026-04-26
 description: как использовать OCR для отсканированных PDF, извлекать текст из PDF,
   запускать OCR на PDF и преобразовывать отсканированный PDF в поисковые файлы за
   несколько шагов.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf

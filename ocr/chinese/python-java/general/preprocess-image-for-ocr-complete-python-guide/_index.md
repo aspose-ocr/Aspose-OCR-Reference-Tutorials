@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: 使用 Python 对图像进行 OCR 预处理以提升准确率。学习完整的图像预处理流程，改善 OCR 结果，并从西里尔字母图像中提取文本。
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

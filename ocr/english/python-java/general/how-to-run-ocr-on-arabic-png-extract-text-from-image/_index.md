@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Learn how to run OCR on Arabic PNG images and extract Arabic text quickly.
   This guide shows converting image to text with step‑by‑step Python code.
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text

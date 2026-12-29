@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: OCR kullanarak Python’da aranabilir PDF oluşturun – görüntüyü PDF’ye
   dönüştürmeyi, metin PDF’sini tanımayı öğrenin ve iş akışınızı otomatikleştirin.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf

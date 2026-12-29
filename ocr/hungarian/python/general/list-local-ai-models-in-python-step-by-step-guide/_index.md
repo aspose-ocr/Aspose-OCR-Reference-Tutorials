@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Gyorsan listázd a helyi AI modelleket Pythonban. Tanuld meg, hogyan ellenőrizheted
   az inicializálást, indíthatsz automatikus modellletöltést, és ellenőrizheted a modell
   könyvtárát világos kódrészletekkel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

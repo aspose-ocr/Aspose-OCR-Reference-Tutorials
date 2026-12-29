@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Cách chỉnh sửa kết quả OCR và chạy OCR trên hình ảnh bằng Aspose OCR,
   sau đó sử dụng mô hình Hugging Face để sửa lỗi. Tìm hiểu cách nhận dạng văn bản
   và tải hình ảnh cho OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text

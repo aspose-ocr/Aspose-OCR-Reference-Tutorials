@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Cara menggunakan OCR untuk mengenali teks tulisan tangan dalam gambar.
   Pelajari cara mengekstrak teks tulisan tangan, mengonversi gambar tulisan tangan,
   dan mendapatkan hasil yang bersih dengan cepat.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

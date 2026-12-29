@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python의 OCR 라이브러리를 사용하여 이미지에서 OCR을 수행합니다. 이미지에서 텍스트를 감지하고, JPEG에서 텍스트를
   인식하며, 스캔한 이미지에서 텍스트를 효율적으로 추출하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg

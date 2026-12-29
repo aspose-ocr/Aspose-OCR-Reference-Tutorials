@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 'how to ocr python: Learn to extract text from image and read tiff file
   python using a basic OCR example. Quick, runnable code included.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image

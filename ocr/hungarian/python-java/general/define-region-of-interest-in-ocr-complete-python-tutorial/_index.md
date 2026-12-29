@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Határozza meg az érdeklődési területet az OCR-ben a spanyol szöveg kinyeréséhez
   a személyi igazolványokról. Tanulja meg, hogyan töltsön be képet az OCR-hez, és
   hatékonyan adja meg az ROI-t.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Ekstrak teks dari gambar menggunakan Aspose OCR di Python. Pelajari cara
   mengekstrak teks, mengonversi gambar menjadi teks, dan memuat gambar untuk OCR dengan
   dukungan multibahasa.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text

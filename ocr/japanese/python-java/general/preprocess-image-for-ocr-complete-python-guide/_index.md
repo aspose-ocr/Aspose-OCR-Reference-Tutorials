@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: Pythonで画像を前処理し、OCRの精度を向上させよう。完全な画像前処理パイプラインを学び、OCR結果を改善し、キリル文字の画像からテキストを抽出します。
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy

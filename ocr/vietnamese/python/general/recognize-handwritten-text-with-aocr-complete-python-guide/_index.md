@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Nhận dạng văn bản viết tay nhanh chóng bằng Aocr. Tìm hiểu cách bật tiện
   ích viết tay, tải hình ảnh để OCR và trích xuất văn bản từ hình ảnh.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

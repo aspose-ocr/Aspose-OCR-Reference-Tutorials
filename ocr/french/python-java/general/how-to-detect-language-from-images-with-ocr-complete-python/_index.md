@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Apprenez à détecter la langue à partir d’une image et à extraire le texte
   à l’aide de l’OCR en Python. Tutoriel pas à pas couvrant la détection automatique
   de la langue et l’extraction du texte.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

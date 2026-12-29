@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: كيفية تهيئة الذكاء الاصطناعي بسرعة، تمكين التحميل التلقائي، تعيين مسار
   النموذج، وتكوين طبقات GPU في بايثون باستخدام AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: igenkänn text från bild med en Python OCR-motor – lär dig hur du extraherar
   text från kvitto och förbättrar OCR‑noggrannheten på några minuter.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt

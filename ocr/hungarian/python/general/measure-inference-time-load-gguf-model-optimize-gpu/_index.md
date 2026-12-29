@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Tanulja meg, hogyan mérje az inferencia időt Pythonban, hogyan töltsön
   be egy GGUF modellt a Hugging Face-ről, és hogyan optimalizálja a GPU használatát
   a gyorsabb eredmények érdekében.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model

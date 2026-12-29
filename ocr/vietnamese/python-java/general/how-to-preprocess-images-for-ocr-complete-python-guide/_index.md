@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Cách tiền xử lý hình ảnh cho OCR bằng Python. Học cách nhị phân hoá hình
   ảnh bằng Otsu, cách chỉnh nghiêng tài liệu đã quét và cải thiện độ chính xác OCR
   cho văn bản tiếng Đức.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu

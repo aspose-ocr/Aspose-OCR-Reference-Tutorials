@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: PNG 파일에서 OCR을 실행하고 사용자 정의 사전을 사용해 이미지에서 텍스트를 추출하여 OCR 정확도를 높이는 방법. OCR을
   빠르게 수행하기 위해 이미지를 로드하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image

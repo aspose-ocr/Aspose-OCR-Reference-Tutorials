@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aspose OCR kullanarak Python ile görüntüden metin çıkarın. Karışık Latin‑Kiril
   desteğiyle adım adım bir Python OCR öğreticisini öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Cargar imagen para OCR y realizar OCR en PNG con un tutorial paso a paso
   de Python usando aocr. Aprende depuración, registro y mejores prácticas.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG

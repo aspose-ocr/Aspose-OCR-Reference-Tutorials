@@ -4,7 +4,7 @@ date: 2026-03-26
 description: نظّف النص المُولَّد بالذكاء الاصطناعي فورًا باستخدام المدقق الإملائي
   المدمج. تعلّم كيفية تفعيل المدقق الإملائي، وتطبيق المعالج اللاحق، وتصحيح النص الذكي
   تلقائيًا في دقائق.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

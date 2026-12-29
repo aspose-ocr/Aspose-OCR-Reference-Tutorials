@@ -4,7 +4,7 @@ date: 2026-06-25
 description: aocr लाइब्रेरी का उपयोग करके OCR समर्थित अक्षर जल्दी प्राप्त करें। जानें
   कि OCR अक्षरों की सूची कैसे बनाएं, भाषाएँ कैसे सेट करें, और Python में अपने OCR
   इंजन को डिबग करें।
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

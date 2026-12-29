@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Μάθετε πώς να μετράτε το χρόνο εκτέλεσης σε Python, να φορτώνετε ένα
   μοντέλο GGUF από το Hugging Face και να βελτιστοποιείτε τη χρήση του GPU για ταχύτερα
   αποτελέσματα.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model

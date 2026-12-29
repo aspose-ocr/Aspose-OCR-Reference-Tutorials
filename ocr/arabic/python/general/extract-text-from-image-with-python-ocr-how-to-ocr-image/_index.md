@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: استخراج النص من الصورة باستخدام مكتبة aocr في بايثون. تعلم كيفية إجراء
   OCR للصورة، تحميل الصورة للـ OCR، والتعرف على الأحرف الخاصة في بضع أسطر فقط.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters

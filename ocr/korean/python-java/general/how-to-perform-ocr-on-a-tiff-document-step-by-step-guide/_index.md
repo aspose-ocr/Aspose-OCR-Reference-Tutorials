@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: OCR을 빠르고 정확하게 수행하는 방법. 문서에서 OCR을 실행하고, TIFF에서 텍스트를 추출하며, OCR용 이미지를 로드하고,
   Python에서 OCR 언어를 설정하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document

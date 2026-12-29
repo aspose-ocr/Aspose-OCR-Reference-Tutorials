@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Python을 사용해 이미지에서 언어를 감지하고 OCR로 텍스트를 추출하는 방법을 배워보세요. 자동 언어 감지와 텍스트 추출을
   다루는 단계별 튜토리얼입니다.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image

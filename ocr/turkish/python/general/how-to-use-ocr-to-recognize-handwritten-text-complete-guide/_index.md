@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Görüntülerde el yazısı metni tanımak için OCR nasıl kullanılır. El yazısı
   metni çıkarmayı, el yazısı görüntüsünü dönüştürmeyi öğrenin ve hızlıca temiz sonuçlar
   elde edin.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Aspose OCR에서 라이선스를 설정하고 간결한 Python 스크립트로 라이선스를 검증하는 방법을 배워보세요. 번거로움 없는
   활성화를 위해 단계별 지침을 따라하세요.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python’da görüntüyü OCR ile nasıl işleyip metni çıkarabilirsiniz. Aspose
   OCR Cloud kullanarak bir Python OCR örneğiyle notu metne dönüştürmeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image

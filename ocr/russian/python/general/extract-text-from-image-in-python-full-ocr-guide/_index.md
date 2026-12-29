@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Извлеките текст из изображения с помощью Python OCR. Узнайте, как загрузить
   изображение для OCR, выполнить OCR в Python и преобразовать чек в JSON за несколько
   простых шагов.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

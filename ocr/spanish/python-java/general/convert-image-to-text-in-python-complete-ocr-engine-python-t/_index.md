@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Convertir imagen a texto con Python OCR – un ejemplo paso a paso de OCR
   en Python que muestra cómo extraer texto de una imagen y reconocer texto de un JPG.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

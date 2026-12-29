@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: OCR에서 자동 언어 감지를 쉽게 할 수 있습니다. 이미지 OCR을 로드하고 자동 언어 감지를 활성화하며 몇 단계만으로 텍스트
   이미지를 인식하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image

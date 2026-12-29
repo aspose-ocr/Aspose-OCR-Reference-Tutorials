@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Jak rychle provést OCR a převést obrázek na text. Naučte se rozpoznávat
   speciální znaky, extrahovat text z obrázku a načíst obrázek pro OCR pomocí kompletního
   příkladu v Pythonu.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text

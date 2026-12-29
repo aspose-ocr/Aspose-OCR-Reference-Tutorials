@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Nhận dạng văn bản từ file PNG bằng Aspose OCR Python – học cách tải ảnh
   cho OCR, chuyển ảnh thành văn bản và đọc văn bản từ ảnh một cách nhanh chóng.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text

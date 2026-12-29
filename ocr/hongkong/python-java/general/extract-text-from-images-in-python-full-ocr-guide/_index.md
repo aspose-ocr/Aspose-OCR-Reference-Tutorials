@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 使用 Python OCR 從圖片提取文字。於簡潔教學中學習自動語言偵測、平行處理與批次辨識。
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library

@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: Python を使って効率的に OCR をバッチ処理する方法 — 画像や PDF からテキストを抽出し、並列処理で OCR 変換を学ぶ。
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images

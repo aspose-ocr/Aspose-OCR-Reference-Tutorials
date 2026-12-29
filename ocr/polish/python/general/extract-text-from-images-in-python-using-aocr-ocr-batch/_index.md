@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Wydobywaj tekst z obrazów przy użyciu biblioteki aocr w Pythonie – poznaj
   przetwarzanie wsadowe OCR, ustaw tryb rozpoznawania na drukowany i dodaj postprocesor
   AI.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch

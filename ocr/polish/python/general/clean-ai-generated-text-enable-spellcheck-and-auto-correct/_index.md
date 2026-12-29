@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Czyszczenie tekstu generowanego przez AI natychmiastowo dzięki wbudowanemu
   sprawdzaniu pisowni. Dowiedz się, jak włączyć sprawdzanie pisowni, zastosować post‑procesor
   i automatycznie poprawić tekst AI w kilka minut.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck

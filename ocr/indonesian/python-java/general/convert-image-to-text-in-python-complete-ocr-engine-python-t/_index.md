@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Konversi gambar menjadi teks dengan Python OCR – contoh OCR Python langkah
   demi langkah yang menunjukkan cara mengekstrak teks dari gambar dan mengenali teks
   dari JPG.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: จดจำข้อความที่เขียนด้วยมืออย่างรวดเร็วโดยใช้ Aocr. เรียนรู้วิธีเปิดใช้งานส่วนเสริมการเขียนด้วยมือ,
   โหลดภาพสำหรับ OCR, และดึงข้อความจากภาพ.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image

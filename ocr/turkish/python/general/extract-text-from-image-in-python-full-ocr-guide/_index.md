@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Python OCR kullanarak görüntüden metin çıkarın. OCR için görüntüyü nasıl
   yükleyeceğinizi, Python’da OCR nasıl yapılacağını ve fişi birkaç basit adımda JSON’a
   nasıl dönüştüreceğinizi öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

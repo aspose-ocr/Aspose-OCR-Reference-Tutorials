@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Thực hiện OCR trên hình ảnh để nhanh chóng trích xuất văn bản từ hình
   ảnh. Tìm hiểu cách tải hình ảnh cho OCR, tạo công cụ OCR và cải thiện độ chính xác
   của OCR bằng các tùy chọn ngôn ngữ.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image

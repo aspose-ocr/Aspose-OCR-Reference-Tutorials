@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 了解如何在 Aspose OCR 中设置许可证以及如何使用简洁的 Python 脚本验证许可证。按照一步一步的说明，轻松完成激活。
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license

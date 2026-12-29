@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Cách sử dụng OCR để trích xuất văn bản viết tay từ hình ảnh. Học từng
   bước cách nhận dạng văn bản viết tay, chạy OCR trên các tệp hình ảnh và lọc các
   kết quả có độ tin cậy cao.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

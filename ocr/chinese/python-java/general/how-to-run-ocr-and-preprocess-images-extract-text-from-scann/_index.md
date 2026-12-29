@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何对扫描表单进行 OCR，学习如何预处理图像以降低噪声，并快速从图像中提取文本。
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image

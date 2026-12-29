@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Cách sử dụng OCR trong Python để chuyển đổi TIFF sang văn bản nhanh chóng.
   Tìm hiểu các bước của thư viện OCR Python để trích xuất văn bản từ hình ảnh TIFF
   và xây dựng một công cụ OCR Python.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - ocr library python

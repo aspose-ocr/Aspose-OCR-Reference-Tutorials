@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Hur man använder OCR för att extrahera handskriven text från bilder.
   Lär dig steg för steg hur du känner igen handskriven text, kör OCR på bildfiler
   och filtrerar resultat med hög säkerhet.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text

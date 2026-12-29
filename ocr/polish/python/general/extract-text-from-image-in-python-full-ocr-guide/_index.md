@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Wyodrębnij tekst z obrazu za pomocą OCR w Pythonie. Dowiedz się, jak
   wczytać obraz do OCR, wykonać OCR w Pythonie i przekształcić paragon do formatu
   JSON w kilku prostych krokach.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR

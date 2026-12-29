@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: احصل على الأحرف المدعومة في OCR بسرعة باستخدام مكتبة aocr. تعلم كيفية
   سرد أحرف OCR، وتعيين اللغات، وتصحيح أخطاء محرك OCR الخاص بك في بايثون.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python

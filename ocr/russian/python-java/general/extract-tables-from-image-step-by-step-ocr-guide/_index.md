@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Извлекать таблицы из изображения и преобразовывать изображение в таблицу
   с помощью OCR на Python. Узнайте, как загрузить изображение для OCR, читать таблицы
   и извлекать данные таблиц.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet

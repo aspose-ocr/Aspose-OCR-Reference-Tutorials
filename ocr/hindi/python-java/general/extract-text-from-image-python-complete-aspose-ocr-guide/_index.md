@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aspose OCR का उपयोग करके Python में छवि से टेक्स्ट निकालें। मिश्रित लैटिन‑सिरिलिक
   समर्थन के साथ चरण‑दर‑चरण Python OCR ट्यूटोरियल सीखें।
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python

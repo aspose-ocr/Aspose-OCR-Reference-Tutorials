@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Thực hiện OCR trên PDF bằng Python — học cách tải PDF để OCR, trích xuất
   văn bản từ các trang PDF và xem trước văn bản đã nhận dạng một cách hiệu quả.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages

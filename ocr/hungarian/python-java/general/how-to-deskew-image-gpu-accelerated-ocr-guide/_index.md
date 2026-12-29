@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Tanulja meg, hogyan korrigálja a kép ferdeségét és növelje a kép kontrasztját,
   hogy gyorsan nyers szöveget kapjon. Tartalmaz lépésről‑lépésre Python kódot és tippeket
   a szöveg kinyeréséhez.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast

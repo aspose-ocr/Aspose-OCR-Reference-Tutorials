@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Tanulja meg, hogyan futtasson OCR-t PDF-en, és javítsa az OCR pontosságát
   egy Hugging Face modell segítségével. Lépésről‑lépésre beállítás, PDF betöltése
   OCR-hez, és a Hugging Face modell konfigurálása.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python으로 이미지를 빠르게 OCR하세요. OCR 엔진을 만드는 방법, 오류를 처리하는 방법, 텍스트를 추출하는 방법을
   단계별 튜토리얼에서 배워보세요.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine

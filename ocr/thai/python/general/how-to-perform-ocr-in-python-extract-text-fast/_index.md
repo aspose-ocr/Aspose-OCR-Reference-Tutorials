@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: เรียนรู้วิธีทำ OCR ด้วย Python และดึงข้อความจากภาพได้อย่างง่ายดาย อ่านข้อความจากการสแกน
   หรือดึงข้อความจากใบแจ้งหนี้โดยใช้ OcrEngine อย่างง่าย
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image

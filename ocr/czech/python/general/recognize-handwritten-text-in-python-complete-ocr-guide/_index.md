@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Rozpoznávejte ručně psaný text v Pythonu pomocí aocr – krok za krokem
   průvodce převodem ručních poznámek a provedením OCR na obrázku.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes

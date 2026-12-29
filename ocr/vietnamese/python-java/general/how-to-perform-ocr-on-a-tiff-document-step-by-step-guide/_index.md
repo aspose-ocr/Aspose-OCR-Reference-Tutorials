@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Cách thực hiện OCR nhanh chóng và chính xác. Học cách chạy OCR trên tài
   liệu, trích xuất văn bản từ tiff, tải hình ảnh cho OCR và thiết lập ngôn ngữ OCR
   trong Python.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document
