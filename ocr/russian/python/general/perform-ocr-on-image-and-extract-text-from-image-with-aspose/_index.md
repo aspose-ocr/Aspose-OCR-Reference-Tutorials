@@ -238,11 +238,3 @@ ai_processor.free_resources()
 * Выполнение OCR для получения сырого текста.
 * (Опционально) настройка лёгкой модели Hugging Face.
 * Добавление 
-
-## Что изучать дальше?
-
-Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
-
-- [Извлечение текста из изображения с Aspose OCR & AI – Полное пошаговое руководство](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [Как исправлять ошибки OCR – Извлечение текста из изображения с Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Извлечение текста из изображения на Python – Полное руководство по Aspose OCR](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

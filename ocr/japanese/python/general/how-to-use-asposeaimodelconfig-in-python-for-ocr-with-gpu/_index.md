@@ -207,6 +207,5 @@ finally:
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Python で OCR のポストプロセッシングに AsposeAI を使用する方法](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [Python で Aspose OCR と AI ポストプロセッサを使用して画像の OCR を実行する方法](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [Python で Aspose OCR の言語設定方法 – 完全ガイド](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

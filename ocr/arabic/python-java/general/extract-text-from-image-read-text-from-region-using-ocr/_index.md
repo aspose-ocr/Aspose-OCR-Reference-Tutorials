@@ -249,6 +249,5 @@ for name, rect in fields.items():
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من الصورة – تحسين OCR مع Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [كيفية استخراج النص من الصورة بإعداد مستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

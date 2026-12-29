@@ -274,6 +274,5 @@ N’hésitez pas à adapter le script à votre environnement, à expérimenter a
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment afficher les informations – Lister les modèles locaux, nom, taille, dernière utilisation](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [Lister les modèles mis en cache – comment voir le dossier cache et afficher le répertoire du cache](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [Comment supprimer des fichiers en Python – tutoriel de nettoyage du cache de modèles](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

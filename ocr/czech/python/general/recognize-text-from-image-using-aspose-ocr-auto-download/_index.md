@@ -100,6 +100,5 @@ Zde se děje magie. Přepnutím několika vlastností instruujete Aspose, aby p�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Jak provést OCR textu obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

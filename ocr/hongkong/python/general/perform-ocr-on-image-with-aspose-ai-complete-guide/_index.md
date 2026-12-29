@@ -231,6 +231,5 @@ ai.free_resources()
 
 以下教學與本指南緊密相關，能進一步擴展你的技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何在圖像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [使用 Aspose OCR 進行多語言文字辨識](/ocr/english/net/ocr-settings/working-with-different-languages/)

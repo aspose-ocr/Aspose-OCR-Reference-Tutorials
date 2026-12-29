@@ -192,6 +192,5 @@ A: 물론입니다. 각 PDF 페이지를 먼저 이미지로 변환(`pdf2image` 
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [폴더에서 OCR 작업을 사용하여 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET을 사용해 ZIP 아카이브에서 텍스트 추출 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)

@@ -251,6 +251,5 @@ Se incontri un problema, lascia un commento qui sotto o consulta la documentazio
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Come Usare Aspose OCR per Risultato JSON nel Riconoscimento Immagine](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Come OCR Testo Immagine con Lingua Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

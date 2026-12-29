@@ -237,11 +237,3 @@ Artık Aspose OCR ile **perform OCR on image** dosyalarını nasıl yapacağı
 * Ham metni elde etmek için OCR çalıştırılması.
 * (Opsiyonel) hafif bir Hugging Face modelinin yapılandırılması.
 * Bir
-
-## What Should You Learn Next?
-
-Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım kod örnekleri içerir.
-
-- [Aspose OCR & AI ile Görüntüden Metin Çıkarma – Tam Adım Adım Kılavuz](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [OCR Hatalarını Düzeltme – Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Python ile Görüntüden Metin Çıkarma – Tam Aspose OCR Kılavuzu](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

@@ -256,6 +256,4 @@ Deze uitbreidingen stellen je in staat om end‑to‑end document‑verwerkings�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeelding naar Tekst Converteren: Tekst extraheren uit afbeelding met Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Hoe OCR op facturen uit te voeren – Tekst extraheren uit afbeelding met Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)

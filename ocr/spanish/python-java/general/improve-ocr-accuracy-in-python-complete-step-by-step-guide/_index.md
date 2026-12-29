@@ -244,6 +244,5 @@ Acabamos de recorrer una receta práctica para **mejorar la precisión del OCR**
 
 ## ¿Qué Deberías Aprender a Continuación?
 
-- [Extraer Texto de Imagen con Aspose OCR – Guía Paso a Paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Cómo Extraer Texto de Imagen Preparando Rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

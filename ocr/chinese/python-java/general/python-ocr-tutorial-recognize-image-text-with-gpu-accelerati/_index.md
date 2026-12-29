@@ -266,6 +266,5 @@ print(final_text)
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 按语言 OCR 图像文字的方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [在 Aspose.OCR 中识别页面矩形以进行 OCR 文本识别的方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)

@@ -344,5 +344,4 @@ This is a test
 以下教程与本指南紧密相关，帮助你进一步掌握相关 API 功能并探索替代实现方式：
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)

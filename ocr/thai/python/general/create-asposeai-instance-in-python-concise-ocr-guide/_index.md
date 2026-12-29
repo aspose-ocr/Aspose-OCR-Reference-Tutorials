@@ -196,6 +196,4 @@ OCR succeeded, detected text length: 42
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [แปลงภาพเป็นข้อความ: ดึงข้อความจากภาพด้วย Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [วิธีบันทึก AI ด้วย Aspose OCR – ตัวอย่าง Custom Logger](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

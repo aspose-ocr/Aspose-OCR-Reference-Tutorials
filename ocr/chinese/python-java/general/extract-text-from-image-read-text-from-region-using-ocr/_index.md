@@ -225,6 +225,5 @@ for name, rect in fields.items():
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步学习。每个资源都包含完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [提取图像文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
 - [如何通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)

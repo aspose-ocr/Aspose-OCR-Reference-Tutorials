@@ -255,6 +255,5 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)

@@ -200,6 +200,4 @@ Jika file tidak ada atau gambar tidak didukung, logger akan mengeluarkan peringa
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi Gambar ke Teks: Ekstrak Teks dari Gambar Menggunakan Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Cara Log AI dengan Aspose OCR – Contoh Logger Kustom](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

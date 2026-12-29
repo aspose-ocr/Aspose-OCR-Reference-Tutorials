@@ -234,11 +234,3 @@ ai_processor.free_resources()
 * 執行 OCR 以取得原始文字。
 * （可選）設定輕量級 Hugging Face 模型。
 * Adding a
-
-## 接下來該學什麼？
-
-以下教學與本指南示範的技術緊密相關，提供完整的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
-
-- [使用 Aspose OCR 與 AI 提取圖像文字 – 完整步驟指南](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [如何校正 OCR 錯誤 – 使用 Aspose OCR 提取圖像文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Python 圖像文字提取 – 完整 Aspose OCR 教學](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

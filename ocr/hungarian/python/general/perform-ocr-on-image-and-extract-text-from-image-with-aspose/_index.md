@@ -237,11 +237,3 @@ Most már tudod, hogyan **perform OCR on image** fájlokon az Aspose OCR segí
 * Az OCR futtatását nyers szöveghez.
 * (Opcionálisan) egy könnyű Hugging Face modell konfigurálását.
 * Egy
-
-## Mit érdemes legközelebb megtanulnod?
-
-A következő tutorialok szorosan kapcsolódó témákat dolgoznak fel, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
-
-- [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

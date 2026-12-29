@@ -216,11 +216,3 @@ ai_helper.free_resources()
 * **性能调优** – 尝试不同的 `gpu_layers` 值，或切换到更大的 transformer 模型以获得更高的准确率。
 
 欢迎将代码适配到您的工作流，并在下方评论区分享您发现的改进。祝编码愉快！
-
-## 接下来您应该学习什么？
-
-以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
-
-- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Guía paso a](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Wie man OCR-Ergebnisse mit Aspose OCR und Hugging Face korrigiert – Schritt‑für‑Schritt‑Anleitung](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

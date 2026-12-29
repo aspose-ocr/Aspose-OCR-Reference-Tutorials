@@ -214,6 +214,5 @@ Below is the complete, ready‑to‑run script that ties everything together. Sa
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在實務專案中替代的實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [使用 Aspose OCR 從影像抽取文字 – 步驟說明](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose OCR 從串流執行影像文字抽取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)

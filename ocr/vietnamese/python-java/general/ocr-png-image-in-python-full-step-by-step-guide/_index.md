@@ -305,6 +305,5 @@ Chúng ta đã lấy một đoạn mã đơn giản và biến nó thành một 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh bằng Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Hình ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Nhận dạng Văn bản ảnh với Aspose OCR cho Nhiều Ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)

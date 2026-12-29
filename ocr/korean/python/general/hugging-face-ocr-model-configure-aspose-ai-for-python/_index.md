@@ -215,11 +215,3 @@ ai_helper.free_resources()
 * **성능 튜닝** – 다양한 `gpu_layers` 값을 실험하거나 더 큰 트랜스포머 모델로 전환해 정확도를 높입니다.
 
 코드를 자유롭게 자신의 워크플로에 맞게 수정하고, 아래 댓글 섹션에 발견한 개선 사항을 공유해 주세요. 즐거운 코딩 되세요!
-
-## 다음에 배워야 할 내용은?
-
-다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
-
-- [Aspose OCR 및 Hugging Face로 OCR 결과를 교정하는 방법 – 단계별](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Aspose OCR 및 Hugging Face로 OCR 결과를 교정하는 방법 – 단계별 가이드](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Aspose OCR 및 Hugging Face로 OCR 결과를 교정하는 방법 – 단계별 안내](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

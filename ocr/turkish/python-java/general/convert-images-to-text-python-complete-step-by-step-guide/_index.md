@@ -247,6 +247,5 @@ Sorularınız mı var, yoksa belirli bir dosya türüyle ilgili bir sorun mu far
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Görüntüden Metin Çıkarma Aspose OCR ile – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -252,6 +252,4 @@ ai.free_resources()
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [이미지를 텍스트로 변환: Aspose OCR (Python) 사용하여 이미지에서 텍스트 추출](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [청구서에서 OCR 실행 방법 – Python으로 이미지에서 텍스트 추출](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [이미지를 텍스트로 변환: Aspose OCR (Python) 사용하여 이미지에서 텍스트 추출](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)

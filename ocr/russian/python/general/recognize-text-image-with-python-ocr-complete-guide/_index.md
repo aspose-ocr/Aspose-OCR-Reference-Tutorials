@@ -241,6 +241,5 @@ Give it a spin with your own screenshots, tinker with image preprocessing, and y
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Извлечение текста из изображения с помощью Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как выполнить извлечение текста из изображения из потока с использованием Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Преобразование изображения в текст – OCR изображения по URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)

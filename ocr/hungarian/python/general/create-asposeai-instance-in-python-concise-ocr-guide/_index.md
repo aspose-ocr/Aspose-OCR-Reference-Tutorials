@@ -198,6 +198,4 @@ Ha a fájl hiányzik vagy a kép nem támogatott, a naplózó figyelmeztetést a
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szöveggé konvertálása: Szöveg kinyerése képből az Aspose OCR (Python) segítségével](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Hogyan naplózzuk az AI-t az Aspose OCR-rel – Egyedi naplózó példa](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

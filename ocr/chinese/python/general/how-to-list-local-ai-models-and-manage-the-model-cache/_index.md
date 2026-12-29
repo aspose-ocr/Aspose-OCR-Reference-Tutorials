@@ -270,6 +270,5 @@ INFO:root:AI engine ready for inference.
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何显示信息 – 列出本地模型、名称、大小、最近使用时间](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [列出缓存模型 – 如何查看缓存文件夹并显示缓存目录](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [如何在 Python 中删除文件 – 清除模型缓存教程](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

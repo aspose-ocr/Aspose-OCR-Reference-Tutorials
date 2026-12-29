@@ -198,6 +198,5 @@ if __name__ == "__main__":
 
 以下教學與本指南的技術緊密相關，能在此基礎上延伸更多 API 功能與實作方式，並提供完整可執行的程式碼範例與逐步說明，協助你在自己的專案中深入應用。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)

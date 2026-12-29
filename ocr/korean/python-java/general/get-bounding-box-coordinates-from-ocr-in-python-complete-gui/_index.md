@@ -314,6 +314,5 @@ def box_to_rect(box):
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 단계별 코드 예제를 제공합니다.
 
-- [Aspose OCR으로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지 인식에서 JSON 결과를 사용하기 위한 Aspose OCR 활용법](/ocr/english/net/text-recognition/get-result-as-json/)
 - [OCR에서 사각형을 준비해 이미지에서 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)

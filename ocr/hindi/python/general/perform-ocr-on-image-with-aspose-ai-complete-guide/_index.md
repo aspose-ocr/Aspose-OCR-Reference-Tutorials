@@ -233,6 +233,5 @@ ai.free_resources()
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [इमेज से टेक्स्ट निकालें Aspose OCR के साथ – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR को JSON परिणाम के साथ इमेज रिकग्निशन में कैसे उपयोग करें](/ocr/english/net/text-recognition/get-result-as-json/)
 - [एकाधिक भाषाओं के लिए Aspose OCR के साथ टेक्स्ट इमेज को पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)

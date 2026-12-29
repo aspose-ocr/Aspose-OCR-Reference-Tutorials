@@ -256,6 +256,4 @@ ai.free_resources()
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करती हैं।
 
-- [छवि को टेक्स्ट में बदलें: Aspose OCR (Python) का उपयोग करके छवि से टेक्स्ट निकालें](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [इनवॉइस पर OCR चलाने का तरीका – Python के साथ छवि से टेक्स्ट निकालें](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [छवि को टेक्स्ट में बदलें: Aspose OCR (Python) के साथ छवि से टेक्स्ट निकालें](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)

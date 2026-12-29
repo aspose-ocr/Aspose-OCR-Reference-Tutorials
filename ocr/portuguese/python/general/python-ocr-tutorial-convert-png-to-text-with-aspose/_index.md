@@ -257,5 +257,4 @@ Boa codificação e aproveite para transformar imagens em texto pesquisável e e
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais, com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Converter Imagem em Texto: Extrair Texto de Imagem Usando Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Tutorial de OCR em Python: Extrair Texto de Tabelas de Imagens](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

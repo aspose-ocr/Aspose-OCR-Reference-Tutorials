@@ -257,6 +257,4 @@ Ezek a kiegészítések lehetővé teszik, hogy teljes dokumentum‑feldolgozó 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szöveggé konvertálása: Szöveg kinyerése képből Aspose OCR (Python) használatával](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Hogyan futtass OCR-t számlákon – Szöveg kinyerése képből Pythonban](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Kép konvertálása szöveggé: Szöveg kinyerése képből Aspose OCR (Python) használatával](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)

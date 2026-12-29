@@ -307,6 +307,5 @@ We hebben een volledige, end‑to‑end recept behandeld voor **hoe je OCR kunt 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst Extracten uit Afbeelding met Aspose OCR – Stapsgewijze Gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tekst Extracten uit Afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [OCR‑nauwkeurigheid Verbeteren – Detect Areas‑modus in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

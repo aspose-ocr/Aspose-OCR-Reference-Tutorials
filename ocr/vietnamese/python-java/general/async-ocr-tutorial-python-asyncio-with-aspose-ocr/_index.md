@@ -228,6 +228,5 @@ Chúc lập trình vui vẻ, và chúc việc trích xuất văn bản của b�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

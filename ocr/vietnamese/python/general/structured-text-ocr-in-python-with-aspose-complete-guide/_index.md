@@ -226,6 +226,5 @@ Nếu bạn gặp khó khăn, hãy để lại bình luận bên dưới hoặc 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất văn bản từ ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cách OCR văn bản ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

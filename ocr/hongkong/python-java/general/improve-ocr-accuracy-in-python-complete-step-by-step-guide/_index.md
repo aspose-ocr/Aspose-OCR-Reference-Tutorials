@@ -240,6 +240,5 @@ if __name__ == "__main__":
 
 ## 接下來該學什麼？
 
-- [從影像中擷取文字 – Aspose OCR 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [從影像中擷取文字 – Aspose.OCR for .NET OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [如何透過在 OCR 中準備矩形來擷取文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)

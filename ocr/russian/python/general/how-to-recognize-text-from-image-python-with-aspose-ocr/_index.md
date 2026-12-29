@@ -257,6 +257,4 @@ ai.free_resources()
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Конвертировать изображение в текст: извлечь текст из изображения с помощью Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Как запустить OCR на счетах – извлечь текст из изображения с помощью Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Конвертировать изображение в текст: извлечь текст из изображения с помощью Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)

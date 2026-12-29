@@ -246,6 +246,5 @@ Provalo, regola le intensità dei filtri e osserva i tassi di riconoscimento sal
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑a‑passo per aiutarti a padroneggiare ulteriori funzionalità API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Estrarre Testo da Immagine con Aspose OCR – Guida Passo‑a‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Come Usare AspOCR: Filtri di Preprocessing per Immagini OCR in .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Estrarre Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)

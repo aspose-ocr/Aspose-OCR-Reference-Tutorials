@@ -318,6 +318,5 @@ digits = pytesseract.image_to_string(img, lang=self.lang, config='outputbase dig
 
 以下教程与本指南紧密相关，帮助你进一步深化所学技术。每篇资源都提供完整可运行的代码示例和逐步解释，助你在项目中灵活运用 API 并探索替代实现方案。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)

@@ -275,6 +275,5 @@ INFO:root:AI engine ready for inference.
 
 Τα παρακάτω tutorials καλύπτουν στενά συνδεδεμένα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εμφανίσετε πληροφορίες – Λίστα τοπικών μοντέλων, Όνομα, Μέγεθος, Τελευταία χρήση](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [Λίστα αποθηκευμένων μοντέλων – πώς να δείτε το φάκελο κρυφής μνήμης και να εμφανίσετε τη διαδρομή](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [πώς να διαγράψετε αρχεία σε Python – tutorial καθαρισμού κρυφής μνήμης μοντέλων](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

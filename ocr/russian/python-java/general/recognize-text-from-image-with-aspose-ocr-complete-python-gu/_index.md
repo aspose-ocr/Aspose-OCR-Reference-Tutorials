@@ -258,6 +258,5 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 Ниже представлены руководства, тесно связанные с темами, раскрытыми в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [распознавание текста изображения с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Как установить пороговое значение в OCR‑распознавании изображений](/ocr/english/net/ocr-settings/set-threshold-value/)

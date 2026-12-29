@@ -197,6 +197,4 @@ Als het bestand ontbreekt of de afbeelding niet wordt ondersteund, zal de logger
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeelding naar tekst converteren: Tekst extraheren uit afbeelding met Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Hoe AI te loggen met Aspose OCR – Voorbeeld van aangepaste logger](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Hoe afbeeldingstekst OCR‑en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

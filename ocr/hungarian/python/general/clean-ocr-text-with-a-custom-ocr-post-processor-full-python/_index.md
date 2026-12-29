@@ -255,6 +255,5 @@ Nyugodtan módosítsd a kódot, kísérletezz különböző biztonsági küszöb
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan OCR‑ozzunk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan ismerjük fel az oldal téglalapokat OCR szövegfelismeréshez az Aspose.OCR-ben](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

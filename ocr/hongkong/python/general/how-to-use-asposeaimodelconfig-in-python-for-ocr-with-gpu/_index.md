@@ -209,6 +209,5 @@ finally:
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何在 Python 中使用 AsposeAI 進行 OCR 後處理](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [如何在 Python 中使用 Aspose OCR 與 AI 後處理器對影像執行 OCR](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [如何在 Python 中設定 Aspose OCR 語言 – 完整指南](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

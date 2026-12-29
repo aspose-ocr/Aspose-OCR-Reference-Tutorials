@@ -208,6 +208,5 @@ Dále prozkoumejte související témata, jako je **Aspose OCR Python** předzpr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak použít AsposeAI pro OCR post‑processing v Pythonu](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [Jak provést OCR na obrázku pomocí Aspose OCR a AI post‑processoru v Pythonu](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [Jak nastavit jazyk v Aspose OCR s Pythonem – Kompletní průvodce](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

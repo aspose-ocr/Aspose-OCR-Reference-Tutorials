@@ -216,11 +216,3 @@ Bundan sonra aşağıdaki geliştirmeleri keşfedebilirsiniz:
 * **Performans ayarı** – farklı `gpu_layers` değerleriyle deney yapın veya daha yüksek doğruluk için daha büyük bir transformer modeline geçin.
 
 Kodu kendi iş akışınıza uyarlamaktan çekinmeyin ve aşağıdaki yorum bölümünde bulduğunuz iyileştirmeleri paylaşın. İyi kodlamalar!
-
-## Sonra Ne Öğrenmelisiniz?
-
-Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
-
-- [Aspose OCR ve Hugging Face ile OCR Sonuçlarını Düzeltme – Adım‑Adım](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Aspose OCR ve Hugging Face ile OCR Sonuçlarını Düzeltme – Adım Adım Kılavuz](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Aspose OCR ve Hugging Face ile OCR Sonuçlarını Düzeltme – Adım‑Adım‑Kılavuz](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

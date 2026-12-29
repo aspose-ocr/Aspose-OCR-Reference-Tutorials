@@ -239,11 +239,3 @@ Vous savez maintenant comment **effectuer une OCR sur des fichiers image** avec 
 * L’exécution de l’OCR pour obtenir le texte brut.
 * (Optionnellement) la configuration d’un modèle Hugging Face léger.
 * L’ajout d’une fonction de post‑traitement personnalisée.
-
-## Que devez‑vous apprendre ensuite ?
-
-Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
-
-- [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

@@ -203,6 +203,4 @@ Ezek a kiegészítések ugyanazon az `Aspose OCR AI` alapon épülnek, amelyet m
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Hogyan loggoljuk az AI-t az Aspose OCR-rel – Egyedi naplózó példa](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Kép konvertálása szöveggé: Szöveg kinyerése képből az Aspose OCR (Python) segítségével](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR Utófeldolgozás – Karakterválasztások lekérése](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)

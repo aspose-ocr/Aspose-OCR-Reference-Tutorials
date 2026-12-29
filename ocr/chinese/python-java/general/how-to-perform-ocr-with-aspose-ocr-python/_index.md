@@ -265,6 +265,5 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在此基础上进一步掌握 API 功能并探索替代实现方式：
 
-- [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [如何使用 Aspose OCR 从流中进行图像文本提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)

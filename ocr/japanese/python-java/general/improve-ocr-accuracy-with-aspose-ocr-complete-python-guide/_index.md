@@ -277,6 +277,5 @@ jython improve_ocr_accuracy.py
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose OCRで画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [画像からテキストを抽出 – Aspose.OCR for .NETによるOCR最適化](/ocr/english/net/ocr-optimization/)
 - [言語選択付き画像テキスト抽出 C# – Aspose.OCRを使用](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -244,6 +244,5 @@ if __name__ == "__main__":
 
 ## Что стоит изучить дальше?
 
-- [Извлечение текста из изображения с Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображения – Оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
 - [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

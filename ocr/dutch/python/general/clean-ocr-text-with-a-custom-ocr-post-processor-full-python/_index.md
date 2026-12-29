@@ -238,6 +238,5 @@ Voel je vrij om de code aan te passen, te experimenteren met verschillende confi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe afbeeldingstekst OCR’en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hoe paginarechthoeken herkennen voor OCR‑tekstherkenning in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

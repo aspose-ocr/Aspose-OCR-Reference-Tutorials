@@ -245,6 +245,5 @@ deactivate
 
 ## 다음에 배울 내용은?
 
-- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [폴더에서 OCR 작업을 사용한 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR을 사용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

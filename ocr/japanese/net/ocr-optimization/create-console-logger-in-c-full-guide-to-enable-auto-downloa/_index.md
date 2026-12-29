@@ -347,5 +347,4 @@ This is a test
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。すべてコード例とステップバイステップの解説が付属しているので、さらに高度な API 機能や代替実装方法を自分のプロジェクトで試すことができます。
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)

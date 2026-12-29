@@ -201,6 +201,4 @@ Queste estensioni si basano sulla stessa fondazione `Aspose OCR AI` che hai appe
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come registrare l'AI con Aspose OCR – Esempio di logger personalizzato](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Converti immagine in testo: estrai testo da immagine usando Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Post‑processing OCR – Ottieni le scelte dei caratteri](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)

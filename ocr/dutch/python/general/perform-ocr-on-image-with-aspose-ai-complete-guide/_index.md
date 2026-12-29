@@ -234,6 +234,5 @@ Voel je vrij om te experimenteren—verwissel de afbeelding, pas de post‑proce
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
 - [tekstherkenning afbeelding met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)

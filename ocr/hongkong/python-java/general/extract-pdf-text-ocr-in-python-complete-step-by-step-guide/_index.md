@@ -204,6 +204,5 @@ python extract_pdf_text_ocr.py
 
 以下教學涵蓋與本指南緊密相關的主題，建立在已示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose OCR 從影像提取文字 – 逐步指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [提取文字影像 – 使用 Aspose.OCR for Java 的 OCR 基礎](/ocr/english/java/ocr-basics/)
 - [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

@@ -237,11 +237,3 @@ Du vet nu hur du **utför OCR på bild**‑filer med Aspose OCR och sedan **ex
 * Körning av OCR för att erhålla råtext.
 * (Valfritt) konfigurering av en lättviktig Hugging Face‑modell.
 * Tillägg av en
-
-## Vad bör du lära dig härnäst?
-
-Följande handledningar behandlar närliggande ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
-
-- [Extrahera text från bild med Aspose OCR & AI – Full steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [Hur man korrigerar OCR‑fel – Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extrahera text från bild Python – Komplett Aspose OCR‑guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

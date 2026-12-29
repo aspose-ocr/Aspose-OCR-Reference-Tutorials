@@ -232,5 +232,4 @@ Miłego kodowania i ciesz się zwiększoną niezawodnością przetwarzania faktu
 Poniższe samouczki obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak rozpoznać tekst z obrazu w Pythonie przy użyciu Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Konwertuj obraz na tekst: wyodrębnij tekst z obrazu przy użyciu Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Darmowe zasoby AI: Jak wyodrębnić tekst z obrazu przy użyciu silnika OCR w](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)

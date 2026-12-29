@@ -222,5 +222,4 @@ Got questions about **Python base64 decoding**, **BytesIO usage**, or any other 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [如何使用 Aspose OCR 從串流執行影像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 以 C# 擷取影像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

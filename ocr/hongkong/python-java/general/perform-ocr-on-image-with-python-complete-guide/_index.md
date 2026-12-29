@@ -213,6 +213,5 @@ if __name__ == "__main__":
 
 以下教學與本指南所示技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose OCR 從影像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 AspOCR：.NET 影像前處理 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [使用 Aspose.OCR 以語言選擇從 C# 影像提取文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

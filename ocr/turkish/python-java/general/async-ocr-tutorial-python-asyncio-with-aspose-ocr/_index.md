@@ -226,6 +226,5 @@ Kodlamaktan keyif alın, ve metin çıkarımınız her daim hızlı olsun!
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Eğitimi – Optik Karakter Tanıma](/ocr/english/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

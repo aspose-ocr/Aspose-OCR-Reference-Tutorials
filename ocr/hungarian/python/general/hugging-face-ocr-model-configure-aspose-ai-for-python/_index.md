@@ -217,11 +217,3 @@ Innen tovább felfedezhet további fejlesztéseket, például:
 - **Teljesítményhangolás** – kísérletezzen különböző `gpu_layers` értékekkel, vagy váltson nagyobb transformer modellre a magasabb pontosság érdekében.
 
 Nyugodtan igazítsa a kódot a saját munkafolyamatához, és ossza meg az esetleges fejlesztéseket a lenti megjegyzés szekcióban. Boldog kódolást!
-
-## Mit érdemes legközelebb megtanulni?
-
-A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
-
-- [Hogyan javítsuk az OCR eredményeket az Aspose OCR és a Hugging Face segítségével – Lépésről‑lépésre](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Hogyan javítsuk az OCR eredményeket az Aspose OCR és a Hugging Face segítségével – Lépésről‑lépésre](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Hogyan javítsuk az OCR eredményeket az Aspose OCR és a Hugging Face segítségével – Lépésről‑lépésre útmutató](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

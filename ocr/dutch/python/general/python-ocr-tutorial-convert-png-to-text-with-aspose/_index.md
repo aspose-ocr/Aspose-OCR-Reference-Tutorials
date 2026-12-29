@@ -254,5 +254,4 @@ Veel plezier met coderen, en geniet van het omzetten van afbeeldingen naar doorz
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeelding naar tekst converteren: Tekst extraheren uit afbeelding met Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR-tutorial: Tabeltekst extraheren uit afbeeldingen](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

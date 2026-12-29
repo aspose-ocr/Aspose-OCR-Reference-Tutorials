@@ -273,6 +273,5 @@ Sinta‑se à vontade para adaptar o script ao seu ambiente, experimentar recurs
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como exibir informações – Listar modelos locais, nome, tamanho, último uso](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [Listar modelos em cache – como visualizar a pasta de cache e mostrar o diretório de cache](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [Como excluir arquivos em Python – tutorial de limpeza de cache de modelo](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

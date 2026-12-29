@@ -232,11 +232,3 @@ ai_processor.free_resources()
 * 生テキスト取得のための OCR 実行。
 * （オプション）軽量 Hugging Face モデルの設定。
 * カスタム関数の追加と
-
-## 次に学ぶべきことは？
-
-以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
-
-- [Aspose OCR & AI で画像テキスト抽出 – 完全ステップバイステップガイド](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [OCR エラー修正方法 – Aspose OCR で画像テキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Python で画像からテキスト抽出 – 完全 Aspose OCR ガイド](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

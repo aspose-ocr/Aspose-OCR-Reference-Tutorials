@@ -193,6 +193,5 @@ A: 絕對可以。先將每一頁 PDF 轉成圖像（例如使用 `pdf2image`）
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在實務專案中的其他實作方式：
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)

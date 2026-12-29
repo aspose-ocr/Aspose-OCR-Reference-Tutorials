@@ -236,6 +236,5 @@ Thank you for shopping!
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技巧之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從影像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 以語言選擇提取影像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何使用 AspOCR：.NET 影像 OCR 前處理濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)

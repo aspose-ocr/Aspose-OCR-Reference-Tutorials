@@ -225,5 +225,4 @@ Có câu hỏi nào về **Python base64 decoding**, **BytesIO usage**, hoặc b
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Thực Hiện Trích Xuất Văn Bản Từ Hình Ảnh Từ Luồng Sử Dụng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Trích Xuất Văn Bản Từ Hình Ảnh Với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích Xuất Văn Bản Ảnh C# Với Lựa Chọn Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

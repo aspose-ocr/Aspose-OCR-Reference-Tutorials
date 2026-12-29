@@ -209,6 +209,5 @@ A continuación, explora temas relacionados como el pre‑procesamiento de imág
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar AsposeAI para el post‑procesamiento OCR en Python](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [Cómo realizar OCR en una imagen usando Aspose OCR y el post‑procesador IA en Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [Cómo establecer el idioma en Aspose OCR con Python – Guía completa](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

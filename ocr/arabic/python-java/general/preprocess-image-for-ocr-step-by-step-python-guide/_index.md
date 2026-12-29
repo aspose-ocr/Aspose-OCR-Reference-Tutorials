@@ -245,6 +245,5 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخدام AspOCR: فلاتر معالجة الصورة للتعرف الضوئي على الأحرف لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [استخراج النص من الصورة – تحسين التعرف الضوئي على الأحرف باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)

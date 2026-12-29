@@ -217,11 +217,3 @@ Vous disposez maintenant d’une solution complète pour intégrer un modèle OC
 * **Performance tuning** – expérimenter avec différentes valeurs de `gpu_layers` ou passer à un modèle de transformeur plus grand pour une précision accrue.
 
 N’hésitez pas à adapter le code à votre propre flux de travail, et à partager les améliorations que vous découvrez dans la section des commentaires ci‑dessous. Bon codage !
-
-## Que devriez‑vous apprendre ensuite ?
-
-Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
-
-- [Comment corriger les résultats OCR avec Aspose OCR et Hugging Face – Étape par étape](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Comment corriger les résultats OCR avec Aspose OCR et Hugging Face – Guide étape par étape](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Comment corriger les résultats OCR avec Aspose OCR et Hugging Face – Guide étape par étape](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

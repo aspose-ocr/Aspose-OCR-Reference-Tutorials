@@ -196,6 +196,5 @@ print(json_str)
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和分步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [使用 Aspose OCR 从图像提取文本 – 分步指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何 OCR 图像 – 在 OCR 图像识别中执行图像 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [如何使用 AspOCR：为 .NET 预处理图像 OCR 过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)

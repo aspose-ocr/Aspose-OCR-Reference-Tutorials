@@ -228,6 +228,5 @@ Bon codage, et que votre extraction de texte soit toujours rapide !
 
 ## Que devez‑vous apprendre ensuite ?
 
-- [Extraire du texte d’une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tutoriel Aspose OCR – Reconnaissance optique de caractères](/ocr/english/)
 - [Comment OCR‑er du texte d’image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

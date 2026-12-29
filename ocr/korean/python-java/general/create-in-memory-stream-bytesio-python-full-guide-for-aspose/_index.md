@@ -224,5 +224,4 @@ WordsLicense().setLicenseFromStream(license_stream)
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 다양한 구현 방식을 탐색하도록 돕습니다.
 
 - [Aspose OCR을 사용하여 스트림에서 이미지 텍스트 추출하기](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

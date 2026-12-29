@@ -196,6 +196,4 @@ OCR succeeded, detected text length: 42
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [将图像转换为文本：使用 Aspose OCR (Python) 提取图像中的文字](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [如何使用 Aspose OCR 记录 AI 日志 – 自定义日志记录器示例](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

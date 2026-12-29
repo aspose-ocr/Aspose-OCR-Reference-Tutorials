@@ -245,6 +245,5 @@ Haben Sie Fragen oder haben Sie ein Problem mit einem bestimmten Dateityp bemerk
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Text aus Bild extrahieren mit Aspose OCR – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Text aus Bildern extrahieren mittels OCR‑Operation auf Ordnern](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

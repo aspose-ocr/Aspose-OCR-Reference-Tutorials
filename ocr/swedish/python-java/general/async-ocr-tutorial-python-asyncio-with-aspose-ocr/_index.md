@@ -225,6 +225,5 @@ Lycka till med kodandet, och må din textutvinning alltid vara snabb!
 
 ## Vad bör du lära dig härnäst?
 
-- [Extrahera text från bild med Aspose OCR – steg‑för‑steg guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR‑handledning – optisk teckenigenkänning](/ocr/english/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

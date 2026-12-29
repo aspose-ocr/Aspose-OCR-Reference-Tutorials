@@ -255,6 +255,5 @@ print("Structured JSON:", structured_result.text)
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하거나 대체 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR로 언어별 이미지 텍스트 OCR 수행하기](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR에서 페이지 사각형을 준비해 OCR 텍스트 인식하기](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)

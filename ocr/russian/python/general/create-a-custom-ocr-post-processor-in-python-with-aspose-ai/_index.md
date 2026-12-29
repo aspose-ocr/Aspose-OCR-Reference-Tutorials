@@ -201,6 +201,4 @@ print(enhanced)   # Output: SMAPLE TXT
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как вести журнал AI с Aspose OCR – пример пользовательского логгера](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Преобразовать изображение в текст: извлечение текста из изображения с помощью Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Пост‑обработка OCR – получение вариантов символов](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)

@@ -198,6 +198,4 @@ OCR succeeded, detected text length: 42
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [이미지를 텍스트로 변환: Aspose OCR (Python)으로 이미지에서 텍스트 추출](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Aspose OCR로 AI 로깅하기 – 커스텀 로거 예제](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Aspose.OCR을 사용하여 언어별 이미지 텍스트 OCR 수행 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

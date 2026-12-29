@@ -274,6 +274,5 @@ Silakan sesuaikan skrip dengan lingkungan Anda, bereksperimen dengan fitur SDK t
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menampilkan Info – Daftar Model Lokal, Nama, Ukuran, Terakhir Digunakan](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – cara melihat folder cache dan menampilkan direktori cache](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [cara menghapus file di Python – tutorial membersihkan cache model](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

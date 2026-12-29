@@ -257,6 +257,5 @@ A lehetőségek olyan szélesek, mint a digitalizálandó dokumentumok. Van egy 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Szöveg kinyerése képről Aspose OCR‑rel – Lépés‑ről‑lépés útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [szöveg felismerése képen több nyelven Aspose OCR‑rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Hogyan állítsuk be a küszöbértéket OCR képfelismerésnél](/ocr/english/net/ocr-settings/set-threshold-value/)

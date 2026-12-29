@@ -228,6 +228,5 @@ Siéntete libre de experimentar: intenta procesar PDFs, ajustar configuraciones 
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tutorial de Aspose OCR – Reconocimiento Óptico de Caracteres](/ocr/english/)
 - [Cómo hacer OCR de texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

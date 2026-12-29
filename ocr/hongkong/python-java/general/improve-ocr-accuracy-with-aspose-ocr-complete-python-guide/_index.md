@@ -276,6 +276,5 @@ jython improve_ocr_accuracy.py
 
 以下教學與本篇內容緊密相關，能進一步擴充您的技巧。每篇都提供完整可執行的程式碼範例與逐步說明，助您掌握更多 API 功能，或探索不同的實作方式。
 
-- [從影像中擷取文字 – Aspose OCR 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [從影像中擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [C# 影像文字擷取 – 使用語言選擇的 Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

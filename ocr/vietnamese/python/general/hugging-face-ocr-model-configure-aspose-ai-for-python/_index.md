@@ -218,11 +218,3 @@ Từ đây bạn có thể khám phá các cải tiến bổ sung như:
 * **Tinh chỉnh hiệu năng** – thử nghiệm các giá trị `gpu_layers` khác nhau hoặc chuyển sang mô hình transformer lớn hơn để đạt độ chính xác cao hơn.  
 
 Hãy tự do điều chỉnh mã cho quy trình làm việc của bạn, và chia sẻ bất kỳ cải tiến nào bạn phát hiện trong phần bình luận bên dưới. Chúc bạn lập trình vui!
-
-## Bạn nên học gì tiếp theo?
-
-Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
-
-- [Cách sửa kết quả OCR với Aspose OCR và Hugging Face – Bước‑bước](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cách sửa kết quả OCR với Aspose OCR và Hugging Face – Hướng dẫn từng bước](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cách sửa kết quả OCR với Aspose OCR và Hugging Face – Hướng dẫn từng bước](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

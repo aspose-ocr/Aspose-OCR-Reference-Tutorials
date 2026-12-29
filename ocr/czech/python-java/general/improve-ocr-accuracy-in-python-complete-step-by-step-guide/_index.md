@@ -243,6 +243,5 @@ Máte otázky ohledně konkrétního typu obrázku nebo chcete vědět, jak to i
 
 ## Co byste se měli naučit dál?
 
-- [Extrahovat text z obrázku s Aspose OCR – Krok‑za‑krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

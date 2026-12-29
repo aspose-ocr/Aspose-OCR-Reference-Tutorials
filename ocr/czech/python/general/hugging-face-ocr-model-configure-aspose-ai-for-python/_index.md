@@ -217,11 +217,3 @@ Od sem můžete zkoumat další vylepšení, jako například:
 * **Ladění výkonu** – experimentovat s různými hodnotami `gpu_layers` nebo přejít na větší transformer model pro vyšší přesnost.
 
 Neváhejte upravit kód podle svého pracovního postupu a sdílet jakákoli vylepšení, která objevíte, v sekci komentářů níže. Šťastné programování!
-
-## Co byste se měli naučit dál?
-
-Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
-
-- [Jak opravit výsledky OCR pomocí Aspose OCR a Hugging Face – krok za krokem](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Jak opravit výsledky OCR pomocí Aspose OCR a Hugging Face – průvodce krok za krokem](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Jak opravit výsledky OCR pomocí Aspose OCR a Hugging Face – návod krok za krokem](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

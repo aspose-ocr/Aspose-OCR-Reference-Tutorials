@@ -244,6 +244,5 @@ Punya pertanyaan tentang tipe gambar tertentu atau ingin tahu cara mengintegrasi
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Extract Text from Image with Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Cara Extract Text from Image dengan Menyiapkan Rectangle di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

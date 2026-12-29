@@ -238,11 +238,3 @@ Anda kini tahu cara **perform OCR on image** file dengan Aspose OCR, kemudian 
 * Menjalankan OCR untuk memperoleh teks mentah.
 * (Opsional) mengonfigurasi model Hugging Face ringan.
 * Menambahkan sebuah
-
-## Apa yang Harus Anda Pelajari Selanjutnya?
-
-Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
-
-- [Ekstrak Teks Gambar dengan Aspose OCR & AI – Panduan Langkah‑per‑Langkah Lengkap](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [Cara Memperbaiki Kesalahan OCR – Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Ekstrak Teks dari Gambar Python – Panduan Lengkap Aspose OCR](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

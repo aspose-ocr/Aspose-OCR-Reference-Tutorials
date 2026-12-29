@@ -201,6 +201,4 @@ print(enhanced)   # Output: SMAPLE TXT
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose OCR 记录 AI – 自定义日志示例](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [将图像转换为文本：使用 Aspose OCR (Python) 提取图像文字](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR 后处理 – 获取字符选项](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)

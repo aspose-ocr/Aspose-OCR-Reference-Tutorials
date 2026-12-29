@@ -226,6 +226,5 @@ Szczęśliwego kodowania i niech Twoje wyodrębnianie tekstu będzie zawsze szyb
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Samouczek Aspose OCR – rozpoznawanie znaków optycznych](/ocr/english/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

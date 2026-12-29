@@ -228,6 +228,5 @@ Selamat coding, semoga ekstraksi teks Anda selalu cepat!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

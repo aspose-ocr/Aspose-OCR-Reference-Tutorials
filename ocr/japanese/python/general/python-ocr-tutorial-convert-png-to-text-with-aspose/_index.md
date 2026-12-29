@@ -251,5 +251,4 @@ From here, consider:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [画像をテキストに変換：Aspose OCR (Python) を使用した画像からテキスト抽出](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR チュートリアル：画像から表テキストを抽出](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

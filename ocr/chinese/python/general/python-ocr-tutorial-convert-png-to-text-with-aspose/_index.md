@@ -253,5 +253,4 @@ python python_ocr_tutorial.py
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步使用 API 功能并探索替代实现方式，每个资源均提供完整可运行的代码示例和逐步解释。
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)

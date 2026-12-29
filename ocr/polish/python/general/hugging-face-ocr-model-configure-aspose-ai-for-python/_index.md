@@ -216,11 +216,3 @@ Od tego momentu możesz eksplorować dodatkowe ulepszenia, takie jak:
 * **Dostrajanie wydajności** – eksperymentowanie z różnymi wartościami `gpu_layers` lub przejście na większy model transformera w celu uzyskania wyższej dokładności.
 
 Śmiało dostosuj kod do własnego przepływu pracy i podziel się wszelkimi ulepszeniami, które odkryjesz, w sekcji komentarzy poniżej. Szczęśliwego kodowania!
-
-## Co powinieneś nauczyć się dalej?
-
-Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
-
-- [Jak poprawić wyniki OCR przy użyciu Aspose OCR i Hugging Face – krok po kroku](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Jak poprawić wyniki OCR przy użyciu Aspose OCR i Hugging Face – przewodnik krok po kroku](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Jak poprawić wyniki OCR przy użyciu Aspose OCR i Hugging Face – instrukcja krok po kroku](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

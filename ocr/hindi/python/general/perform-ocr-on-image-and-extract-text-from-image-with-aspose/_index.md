@@ -237,11 +237,3 @@ ai_processor.free_resources()
 * कच्चा टेक्स्ट प्राप्त करने के लिए OCR चलाना।
 * (वैकल्पिक) हल्के Hugging Face मॉडल को कॉन्फ़िगर करना।
 * एक कस्टम पोस्ट‑प्रोसेसर जोड़ना।
-
-## आपको आगे क्या सीखना चाहिए?
-
-निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
-
-- [Aspose OCR & AI के साथ इमेज से टेक्स्ट निकालें – पूर्ण चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [OCR त्रुटियों को सुधारें – Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Python में इमेज से टेक्स्ट निकालें – पूर्ण Aspose OCR गाइड](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

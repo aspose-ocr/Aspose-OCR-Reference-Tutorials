@@ -288,6 +288,5 @@ if __name__ == "__main__":
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索不同的實作方式。
 
-- [從圖片中抽取文字 – Aspose OCR 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 OCR 操作資料夾抽取文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [在 Aspose.OCR for .NET 中以 List 批次 OCR 圖片](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)

@@ -209,6 +209,5 @@ Sonra, **Aspose OCR Python** görüntü ön işleme, **GPU layers OCR** performa
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python'da OCR post‑processing için AsposeAI nasıl kullanılır](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [Python'da Aspose OCR ve AI post‑processor kullanarak görüntüde OCR nasıl yapılır](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [Python ile Aspose OCR'da Dil Nasıl Ayarlanır – Tam Kılavuz](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)

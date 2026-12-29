@@ -225,6 +225,5 @@ async def safe_async_ocr(image_path):
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Tutorial – การรู้จำอักขระด้วยแสง](/ocr/english/)
 - [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

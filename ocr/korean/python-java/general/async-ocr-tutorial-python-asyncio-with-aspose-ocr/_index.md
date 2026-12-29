@@ -226,6 +226,5 @@ async def safe_async_ocr(image_path):
 
 ## 다음에 배워야 할 내용은?
 
-- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR 튜토리얼 – 광학 문자 인식](/ocr/english/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

@@ -226,6 +226,5 @@ Boldog kódolást, és legyen a szövegkinyerésed mindig gyors!
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Szöveg kinyerése képből az Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Bemutató – Optikai karakterfelismerés](/ocr/english/)
 - [Hogyan OCR-öljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

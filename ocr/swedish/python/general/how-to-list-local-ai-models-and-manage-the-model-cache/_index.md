@@ -273,6 +273,5 @@ Känn dig fri att anpassa skriptet till din miljö, experimentera med ytterligar
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man visar information – Lista lokala modeller, namn, storlek, senast använd](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [lista cachade modeller – hur man visar cache‑mapp och visar cache‑katalog](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [hur man tar bort filer i Python – tutorial för att rensa modellcache](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)

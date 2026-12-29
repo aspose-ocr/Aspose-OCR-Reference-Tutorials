@@ -232,5 +232,4 @@ Selamat coding, dan nikmati peningkatan keandalan pemrosesan faktur!
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara mengenali teks dari gambar python dengan Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Konversi Gambar ke Teks: Ekstrak Teks dari Gambar Menggunakan Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: Cara Mengekstrak Teks dari Gambar dengan Mesin OCR di](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)

@@ -214,6 +214,5 @@ engine.language = ocr.Language.German
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在掌握本篇技术后进一步扩展能力。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你熟练使用更多 API 功能并探索在项目中的替代实现方式。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)

@@ -218,11 +218,3 @@ A partir de aquí puedes explorar mejoras adicionales como:
 * **Ajuste de rendimiento** – experimentar con diferentes valores de `gpu_layers` o cambiar a un modelo transformer más grande para mayor precisión.
 
 Siéntete libre de adaptar el código a tu propio flujo de trabajo y compartir cualquier mejora que descubras en la sección de comentarios a continuación. ¡Feliz codificación!
-
-## ¿Qué deberías aprender a continuación?
-
-Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
-
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Paso a paso](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Guía paso a paso](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Guía paso a paso](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

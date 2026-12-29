@@ -307,6 +307,5 @@ Chúng ta đã trình bày một công thức hoàn chỉnh, từ đầu tới c
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích Xuất Văn Bản Từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích Xuất Văn Bản Từ Hình Ảnh – Tối Ưu Hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cải Thiện Độ Chính Xác OCR – Chế Độ Phát Hiện Vùng trong OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)

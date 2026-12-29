@@ -239,11 +239,3 @@ ai_processor.free_resources()
 * Εκτέλεση OCR για λήψη ακατέργαστου κειμένου.
 * (Προαιρετικά) διαμόρφωση ενός ελαφρού μοντέλου Hugging Face.
 * Προσθήκη ενός
-
-## Τι Πρέπει Να Μάθετε Στη Σειρά;
-
-Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
-
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR & AI – Πλήρης Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [Πώς να Διορθώσετε Σφάλματα OCR – Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Εξαγωγή Κειμένου από Εικόνα Python – Πλήρης Οδηγός Aspose OCR](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)

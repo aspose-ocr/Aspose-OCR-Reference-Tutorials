@@ -216,11 +216,3 @@ Dari sini Anda dapat menjelajahi peningkatan tambahan seperti:
 * **Penyetelan kinerja** – bereksperimen dengan nilai `gpu_layers` yang berbeda atau beralih ke model transformer yang lebih besar untuk akurasi lebih tinggi.
 
 Silakan sesuaikan kode dengan alur kerja Anda, dan bagikan perbaikan apa pun yang Anda temukan di bagian komentar di bawah. Selamat coding!
-
-## Apa yang Harus Anda Pelajari Selanjutnya?
-
-Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
-
-- [Cara Memperbaiki Hasil OCR dengan Aspose OCR dan Hugging Face – Langkah‑per‑Langkah](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Guía paso a](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Wie man OCR-Ergebnisse mit Aspose OCR und Hugging Face korrigiert – Schritt‑für‑Schritt‑Anleitung](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)

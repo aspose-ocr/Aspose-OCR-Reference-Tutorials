@@ -198,6 +198,4 @@ Nếu tệp bị thiếu hoặc ảnh không được hỗ trợ, logger sẽ ph
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có thể chạy được cùng với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển Đổi Hình Ảnh thành Văn Bản: Trích Xuất Văn Bản từ Hình Ảnh bằng Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Cách Ghi Log AI với Aspose OCR – Ví dụ Logger Tùy Chỉnh](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Cách OCR Văn Bản trong Hình Ảnh theo Ngôn Ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)

@@ -198,6 +198,4 @@ OCR succeeded, detected text length: 42
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تحويل الصورة إلى نص: استخراج النص من الصورة باستخدام Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [كيفية تسجيل AI مع Aspose OCR – مثال على مسجل مخصص](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
