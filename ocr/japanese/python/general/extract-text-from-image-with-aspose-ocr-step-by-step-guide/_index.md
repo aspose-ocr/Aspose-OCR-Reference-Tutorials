@@ -21,12 +21,6 @@ title: OCRエラーの修正方法 – Aspose OCRで画像からテキストを�
 url: /ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-Quick Answers" section.
-
-Translate bullet headings but keep bold.
-
-Let's do it.
-
 # OCRエラーの修正方法 – Aspose OCRで画像からテキスト抽出 – ステップバイステップガイド
 
 Pythonプロジェクトで **extract text from image** が必要になり、乱雑なOCR出力と格闘したことがあるなら、ここが適切な場所です。請求書処理、レシートスキャン、歴史的文書のデジタル化など、多くの自動化シナリオにおいて、最初の課題は画像をクリーンで検索可能なテキストに変換することです。このチュートリアルでは、AsposeのAI搭載スペルチェックを使用して **how to correct OCR errors** を実演し、さらに **load image for OCR** の必須手順と信頼できる結果の取得方法を解説します。
