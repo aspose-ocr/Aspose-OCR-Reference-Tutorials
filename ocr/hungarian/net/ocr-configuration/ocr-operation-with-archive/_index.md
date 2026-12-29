@@ -229,9 +229,9 @@ V: Minden `RecognitionResult` tartalmaz egy `Confidence` tulajdonságot (0‑100
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-17  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

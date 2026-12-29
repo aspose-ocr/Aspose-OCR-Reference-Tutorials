@@ -287,9 +287,9 @@ A: Individuele afbeeldingsbestanden tot 200 MB worden ondersteund; grotere bes
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR 24.9 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-18  
+**Getest met:** Aspose OCR 24.9 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

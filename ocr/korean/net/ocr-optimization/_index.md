@@ -267,6 +267,6 @@ A: Aspose는 영구 라이선스와 구독 라이선스를 제공하며, 배포 
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.OCR for .NET (latest stable release)  
-**Author:** Aspose
+**마지막 업데이트:** 2025-12-22  
+**테스트 환경:** Aspose.OCR for .NET (latest stable release)  
+**작성자:** Aspose

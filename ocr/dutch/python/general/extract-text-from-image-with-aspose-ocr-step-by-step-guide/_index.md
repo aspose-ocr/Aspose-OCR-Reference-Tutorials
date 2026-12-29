@@ -201,6 +201,6 @@ A: Ja. Gebruik `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose OCR 23.12, Aspose OCR AI 23.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-02-27  
+**Getest met:** Aspose OCR 23.12, Aspose OCR AI 23.12  
+**Auteur:** Aspose

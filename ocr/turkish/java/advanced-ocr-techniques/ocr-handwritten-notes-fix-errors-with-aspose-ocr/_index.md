@@ -255,9 +255,9 @@ Artık **notları metne dönüştürmek** için tam, uçtan uca bir çözümün�
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR 23.9 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-24  
+**Test Edilen:** Aspose OCR 23.9 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

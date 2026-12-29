@@ -234,9 +234,9 @@ ocrEngine.setLogLevel(OcrLogLevel.DEBUG);
 
 ---
 
-**Last updated:** 2026-10-08  
-**Tested with:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-08  
+**Δοκιμή με:** Aspose OCR for Java 23.10  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

@@ -221,9 +221,9 @@ Pronto per la prossima sfida? Prova a combinare il testo OCR con Aspose .PDF p
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-13  
+**Testato con:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
+**Autore:** Aspose  
 
 ```
 C:\OCR\Input\doc1.tif: The quick brown fox jumps over the laz...

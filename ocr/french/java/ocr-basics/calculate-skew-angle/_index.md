@@ -188,9 +188,9 @@ Vous disposez maintenant d'une recette complète, prête pour la production, pou
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-19  
+**Testé avec :** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

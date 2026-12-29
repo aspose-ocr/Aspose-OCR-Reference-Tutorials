@@ -202,9 +202,9 @@ Join the discussion on the [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16)
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-18  
+**Тестировано с:** Aspose.OCR for Java 24.11 (latest at time of writing)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

@@ -316,9 +316,9 @@ Hemos cubierto **cómo hacer OCR de imagen a texto** en Java de principio a fin,
 
 ![ejemplo de cómo hacer OCR de imagen](/images/ocr-handwritten-example.png "ejemplo de cómo hacer OCR de imagen de notas manuscritas")
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-09-28  
+**Probado con:** Aspose OCR for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

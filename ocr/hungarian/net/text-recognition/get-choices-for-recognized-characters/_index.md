@@ -199,9 +199,9 @@ Ebben a **Aspose OCR oktatóanyagban** megvizsgáltuk, hogyan **kérhetjük le a
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-08-12  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

@@ -237,9 +237,9 @@ Bạn đã học cách thực hiện **high resolution ocr** trên các ảnh l�
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-13  
+**Kiểm tra với:** Aspose.OCR 24.10 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

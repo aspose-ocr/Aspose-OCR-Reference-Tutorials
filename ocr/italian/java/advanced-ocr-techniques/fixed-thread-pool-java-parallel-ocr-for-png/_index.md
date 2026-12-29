@@ -234,9 +234,9 @@ Combinando un **fixed thread pool java** con l'`OcrEngine` thread‑safe di Aspo
 
 ---
 
-**Last updated:** 2026-12-07  
-**Tested with:** Aspose.OCR 23.9 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-07  
+**Testato con:** Aspose.OCR 23.9 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

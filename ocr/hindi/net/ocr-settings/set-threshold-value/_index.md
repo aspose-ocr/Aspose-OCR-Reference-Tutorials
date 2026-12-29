@@ -222,9 +222,9 @@ A10: जरूरी नहीं। बहुत उच्च वैल्य�
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-24  
+**परीक्षित संस्करण:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

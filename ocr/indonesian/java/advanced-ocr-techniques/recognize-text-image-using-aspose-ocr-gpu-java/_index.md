@@ -269,9 +269,9 @@ A: Ganti JAR lama dengan yang baru dan perbarui nomor versi dependensi Maven/Gra
 **Q: Apakah ada cara untuk mendapatkan koordinat bounding‑box untuk setiap kata?**  
 A: Ya—`OcrResult` menyediakan informasi tata letak, termasuk bounding box tingkat kata, ketika Anda mengaktifkan opsi `setIncludeLayout(true)`.
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-30  
+**Diuji Dengan:** Aspose OCR for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -195,6 +195,6 @@ A: The `PreprocessFilter` enum includes options like `GaussianBlur`, `MedianFilt
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-27  
+**Testad med:** Aspose.OCR 23.10 for Java  
+**Författare:** Aspose  

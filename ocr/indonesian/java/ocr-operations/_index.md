@@ -238,9 +238,9 @@ J: Proses gambar TIFF dalam potongan-potongan atau gunakan multi-threading untuk
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-12-10  
+**Diuji Dengan:** Aspose.OCR for Java 24.12  
+**Penulis:** Aspose  
 
 ### [Mengenali Teks Gambar dengan Aspose OCR – Tutorial OCR Java Lengkap](./recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 Panduan lengkap mengenali teks pada gambar menggunakan Aspose OCR dengan Java, mencakup langkah‑langkah detail untuk hasil akurat.

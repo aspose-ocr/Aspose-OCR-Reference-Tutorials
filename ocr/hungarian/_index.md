@@ -163,6 +163,6 @@ V: Igen. A könyvtár platform‑független, és Docker konténerekben is fut, a
 **K: Hogyan dolgozhatok fel többoldalas PDF‑eket az Aspose.OCR-rel?**  
 V: Konvertálja minden PDF oldalt képpé (pl. az Aspose.PDF használatával), majd sorosan adja át a képeket az OCR motorba.
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.OCR latest release (as of 2026)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-12-23  
+**Tesztelve:** Aspose.OCR latest release (as of 2026)  
+**Szerző:** Aspose

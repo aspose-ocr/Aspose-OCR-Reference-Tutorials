@@ -277,9 +277,9 @@ Artık Aspose.OCR for Java kullanarak **görüntüden metin çıkarma**, uygun d
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-24  
+**Test Edilen:** Aspose.OCR 24.11 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

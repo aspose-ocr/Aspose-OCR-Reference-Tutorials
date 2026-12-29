@@ -184,9 +184,9 @@ Další kroky mohou zahrnovat asynchronní načítání licence pro scénáře s
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-08-28  
+**Testováno s:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Často kladené otázky
 

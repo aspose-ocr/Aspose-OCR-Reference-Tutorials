@@ -238,7 +238,7 @@ Dengan menggabungkan **fixed thread pool java** dengan `OcrEngine` thread‑safe
 
 **Terakhir diperbarui:** 2026-12-07  
 **Diuji dengan:** Aspose.OCR 23.9 untuk Java  
-**Author:** Aspose
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

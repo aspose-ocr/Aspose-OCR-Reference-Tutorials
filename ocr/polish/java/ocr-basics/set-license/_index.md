@@ -199,9 +199,9 @@ A: Oczywiście. Zintegruj SLF4J, Log4j lub java.util.logging i zaloguj wartość
 **Q: Czy licencja będzie działać w kontenerach Docker?**  
 A: Tak, pod warunkiem że plik licencji zostanie skopiowany do obrazu kontenera lub zamontowany jako wolumen oraz ścieżka zostanie przekazana do `setLicense`. Upewnij się, że użytkownik kontenera ma dostęp do odczytu pliku.
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-08  
+**Testowano z:** Aspose.OCR 24.11 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

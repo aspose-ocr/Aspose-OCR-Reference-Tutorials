@@ -235,9 +235,9 @@ Genom att kombinera en **fixed thread pool java** med Aspose OCR:s trådsäkra
 
 ---
 
-**Last updated:** 2026-12-07  
-**Tested with:** Aspose.OCR 23.9 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-07  
+**Testad med:** Aspose.OCR 23.9 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -183,9 +183,9 @@ Anda kini tahu cara menambahkan **dependensi Maven OCR Java**, mengonfigurasi re
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-12-18  
+**Diuji Dengan:** Aspose.OCR 24.10 for Java  
+**Penulis:** Aspose  
 
 ```
 ROI text: TOTAL $12.34

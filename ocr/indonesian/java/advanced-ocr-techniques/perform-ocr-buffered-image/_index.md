@@ -201,7 +201,7 @@ Ya – percobaan gratis tersedia [di sini](https://releases.aspose.com/).
 **Q: Di mana saya dapat mendapatkan dukungan komunitas untuk Aspose.OCR?**  
 Bergabunglah dalam diskusi di [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16).
 
-**Last Updated:** 2026-07-18  
+**Terakhir Diperbarui:** 2026-07-18  
 **Diuji dengan:** Aspose.OCR for Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
 

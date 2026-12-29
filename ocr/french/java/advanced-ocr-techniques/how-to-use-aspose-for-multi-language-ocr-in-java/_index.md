@@ -283,9 +283,9 @@ N’hésitez pas à expérimenter, à casser des choses, puis à les réparer 
 
 [capture d'écran d'utilisation d'Aspose OCR](/images/aspose-ocr-demo.png)
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-24  
+**Testé avec :** Aspose OCR 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -209,9 +209,9 @@ Give it a spin with different languages, try batch processing, or hook it into a
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakmaktan çekinmeyin.*
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-12-13  
+**Test Edilen:** Aspose.OCR 23.10 for Java  
+**Yazar:** Aspose  
 
 ```xml
 <dependency>

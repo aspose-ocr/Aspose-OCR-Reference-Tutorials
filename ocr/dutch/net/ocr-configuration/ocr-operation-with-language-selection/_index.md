@@ -179,9 +179,9 @@ Gefeliciteerd! Je hebt geleerd **hoe afbeeldingstekst extraheren C#** met taalke
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-23  
+**Getest met:** Aspose.OCR 24.11 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

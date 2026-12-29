@@ -248,9 +248,9 @@ Var och en av dessa tillägg bygger på de grundläggande stegen som täckts ova
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose OCR 24.12 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-09-23  
+**Testad med:** Aspose OCR 24.12 for Java  
+**Författare:** Aspose  
 
 ## Vanliga frågor
 

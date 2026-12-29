@@ -232,9 +232,9 @@ A: A `setCompressImages(true)` engedélyezése veszteségmentes PNG tömöríté
 **Q: Szükségem van licencre a fejlesztői teszteléshez?**  
 A: Egy ingyenes értékelő licenc elegendő a teszteléshez; a termelési környezethez kereskedelmi licenc szükséges.
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-12-07  
+**Tesztelve:** Aspose.OCR for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

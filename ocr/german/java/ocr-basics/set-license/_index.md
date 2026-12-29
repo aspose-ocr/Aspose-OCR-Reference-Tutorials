@@ -201,9 +201,9 @@ A: Ja, solange die Lizenzdatei in das Container‑Image kopiert oder als Volume 
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-08  
+**Getestet mit:** Aspose.OCR 24.11 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

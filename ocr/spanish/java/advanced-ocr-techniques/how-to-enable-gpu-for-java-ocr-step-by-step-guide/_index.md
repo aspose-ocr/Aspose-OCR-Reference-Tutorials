@@ -244,9 +244,9 @@ R: Se requiere una licencia comercial de Aspose OCR para implementaciones en pro
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-11-17  
+**Probado con:** Aspose OCR 24.11 for Java  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

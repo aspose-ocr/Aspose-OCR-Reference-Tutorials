@@ -201,7 +201,7 @@ A: Ano, pokud je licenční soubor zkopírován do image kontejneru nebo připoj
 
 ---
 
-**Last Updated:** 2026-09-08  
+**Poslední aktualizace:** 2026-09-08  
 **Testováno s:** Aspose.OCR 24.11 for Java  
 **Autor:** Aspose
 

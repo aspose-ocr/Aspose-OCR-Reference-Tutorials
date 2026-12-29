@@ -251,9 +251,9 @@ R : Pour les images inférieures à 300 dpi, la précision chute à environ 
 **Q : Une licence commerciale est‑elle requise pour une utilisation en production ?**  
 R : Oui, une licence Aspose valide supprime les limites d'évaluation et active les fonctionnalités de pleine performance comme le traitement parallèle.
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-10-24  
+**Testé avec :** Aspose.OCR 24.10 for Java  
+**Auteur :** Aspose  
 
 ```xml
 <!-- pom.xml -->

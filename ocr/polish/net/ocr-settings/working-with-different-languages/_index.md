@@ -172,9 +172,9 @@ A: Aspose.OCR działa z .NET Framework 4.5+, .NET Core 3.1+, .NET 5 i .NET
 **Q: Jak mogę poprawić dokładność dla odręcznego tekstu?**  
 A: Chociaż Aspose.OCR koncentruje się na tekście drukowanym, możesz zwiększyć wyniki poprzez wstępne przetworzenie obrazu (poprawa kontrastu, usuwanie szumów) przed wywołaniem `RecognizeImage`.
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-24  
+**Testowano z:** Aspose.OCR 24.12 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

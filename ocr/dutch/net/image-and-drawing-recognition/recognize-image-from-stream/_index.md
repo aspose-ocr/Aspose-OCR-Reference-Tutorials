@@ -181,9 +181,9 @@ U heeft nu **image to text conversion** vanuit een stream onder de knie met Aspo
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-17  
+**Getest met:** Aspose.OCR 24.12 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

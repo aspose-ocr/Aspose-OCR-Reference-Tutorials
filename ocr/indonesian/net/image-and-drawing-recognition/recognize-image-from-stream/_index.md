@@ -182,9 +182,9 @@ Anda kini telah menguasai **konversi gambar ke teks** dari aliran menggunakan As
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-17  
+**Diuji Dengan:** Aspose.OCR 24.12 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

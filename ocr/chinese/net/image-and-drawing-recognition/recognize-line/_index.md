@@ -147,6 +147,6 @@ A5: 请参考 [documentation](https://reference.aspose.com/ocr/net/) 获取完�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-02-22  
+**测试环境：** Aspose.OCR 24.12 for .NET  
+**作者：** Aspose  

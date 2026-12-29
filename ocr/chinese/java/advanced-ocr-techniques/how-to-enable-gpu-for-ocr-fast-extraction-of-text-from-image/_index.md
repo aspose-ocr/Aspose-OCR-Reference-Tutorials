@@ -243,9 +243,9 @@ What’s next? Consider extending the solution to:
 
 Feel free to experiment—swap out the PNG for a scanned PDF, enable `setPreserveFormatting(true)`, or chain multiple OCR passes for noisy images. The sky’s the limit once you’ve mastered **how to enable GPU** for OCR.
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose
+**最后更新：** 2026-10-19  
+**测试环境：** Aspose OCR 24.11 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

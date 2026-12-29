@@ -219,9 +219,9 @@ A: 가능합니다. `ocrEngine.Language = OcrLanguage.Spanish`와 같이 `Recogn
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-09-13  
+**테스트 환경:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
+**작성자:** Aspose  
 
 ```
 C:\OCR\Input\doc1.tif: The quick brown fox jumps over the laz...

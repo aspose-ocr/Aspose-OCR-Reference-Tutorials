@@ -180,9 +180,9 @@ R : Le forum communautaire Aspose.OCR [forum](https://forum.aspose.com/c/ocr/1
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.OCR for .NET (latest release)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-02  
+**Testé avec :** Aspose.OCR for .NET (latest release)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -307,9 +307,9 @@ Lycka till med kodandet, och må dina OCR‑pipelines alltid vara korrekta!
 ![detect language image example](detect-language-image.png "detect language image example")
 [detect language image example](detect-language-image.png "detect language image example")
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-08  
+**Testad med:** Aspose OCR for Java 24.10  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

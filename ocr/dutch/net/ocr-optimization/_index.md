@@ -314,6 +314,6 @@ A: Aspose biedt eeuwigdurende en abonnement‑licenties. Kies het model dat het 
 
 ---
 
-**Last Updated:** 2025-12-22  
+**Laatst bijgewerkt:** 2025-12-22  
 **Getest met:** Aspose.OCR for .NET (latest stable release)  
 **Auteur:** Aspose

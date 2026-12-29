@@ -203,9 +203,9 @@ Bu **Aspose OCR öğreticisinde**, Aspose.OCR for .NET kullanarak **OCR karakter
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-12  
+**Test Edilen:** Aspose.OCR 24.11 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

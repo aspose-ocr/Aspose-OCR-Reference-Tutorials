@@ -172,6 +172,6 @@ Postępując zgodnie z tymi krokami, teraz wiesz **how to use OCR** w środowisk
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-22  
+**Testowano z:** Aspose.OCR for .NET 24.11  
+**Autor:** Aspose  

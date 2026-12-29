@@ -143,6 +143,6 @@ lines.ForEach(a => Console.WriteLine($"x:{a.X} y:{a.Y} width:{a.Width} height:{a
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-02-22  
+**تم الاختبار مع:** Aspose.OCR 24.11 for .NET  
+**المؤلف:** Aspose  

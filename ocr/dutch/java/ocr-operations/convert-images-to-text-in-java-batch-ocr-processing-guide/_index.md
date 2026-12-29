@@ -267,9 +267,9 @@ A: Ja. Bij het construeren van `ParallelRecognizer` kun je het gewenste maximale
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose OCR for Java 24.10  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-28  
+**Getest met:** Aspose OCR for Java 24.10  
+**Auteur:** Aspose  
 
 ```xml
 <dependency>

@@ -221,9 +221,9 @@ A: Other tools exist, but Aspose OCR offers the most complete Java API with **
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-09-18  
+**测试环境：** Aspose OCR for Java 24.11  
+**作者：** Aspose
 
 ## Related Tutorials
 

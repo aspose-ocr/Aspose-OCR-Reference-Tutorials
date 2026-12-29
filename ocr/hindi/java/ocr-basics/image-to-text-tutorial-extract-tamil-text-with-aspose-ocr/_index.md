@@ -248,9 +248,9 @@ A: इंजन **200 MB** तक की इमेज प्रोसेस �
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-28  
+**परीक्षित संस्करण:** Aspose OCR for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

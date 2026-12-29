@@ -230,9 +230,9 @@ A: 엔진은 최대 20 MB까지의 이미지를 처리할 수 있으며, 더 �
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose OCR for Java 24.9  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-22  
+**테스트 환경:** Aspose OCR for Java 24.9  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

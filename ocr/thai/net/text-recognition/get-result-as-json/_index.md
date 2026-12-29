@@ -117,6 +117,6 @@ A: เอกสารพร้อมให้บริการ [ที่นี
 
 ---
 
-**Last Updated:** 2026-01-02  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-01-02  
+**ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
+**ผู้เขียน:** Aspose

@@ -264,9 +264,9 @@ A: Aspose предоставляет REST‑конечную точку для �
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-09-08  
+**Тестировано с:** Aspose.OCR 24.10 for .NET  
+**Автор:** Aspose  
 
 ```csharp
 // FullDemo.cs – complete, runnable example

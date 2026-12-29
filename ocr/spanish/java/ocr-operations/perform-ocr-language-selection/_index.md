@@ -277,9 +277,9 @@ Ahora has visto cómo **extraer texto de una imagen** usando Aspose.OCR para Jav
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-06-24  
+**Probado con:** Aspose.OCR 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

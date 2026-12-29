@@ -183,9 +183,9 @@ Volgende stappen kunnen bestaan uit het asynchroon lezen van het licentiebestand
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-28  
+**Getest met:** Aspose.OCR 24.11 for .NET  
+**Auteur:** Aspose  
 
 ## Veelgestelde vragen
 

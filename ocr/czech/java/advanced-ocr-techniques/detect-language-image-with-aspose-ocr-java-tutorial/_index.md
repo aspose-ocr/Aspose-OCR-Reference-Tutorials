@@ -308,9 +308,9 @@ Další kroky? Předat extrahovaný text do API Google Translate, indexovat jej 
 ![detect language image example](detect-language-image.png "detect language image example")
 [detect language image example](detect-language-image.png "detect language image example")
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-08  
+**Testováno s:** Aspose OCR for Java 24.10  
+**Autor:** Aspose
 
 ## Související tutoriály
 

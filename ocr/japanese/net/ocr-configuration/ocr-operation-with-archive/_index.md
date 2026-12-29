@@ -223,7 +223,7 @@ A: 各 `RecognitionResult` には `Confidence` プロパティ（0‑100 %）�
 
 ---
 
-**Last Updated:** 2026-08-17  
+**最終更新日:** 2026-08-17  
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose
 

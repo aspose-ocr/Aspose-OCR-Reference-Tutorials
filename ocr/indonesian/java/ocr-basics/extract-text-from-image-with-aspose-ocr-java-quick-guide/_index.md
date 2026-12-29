@@ -269,9 +269,9 @@ A: Tidak. Aspose OCR adalah perpustakaan Java murni; semua komponen native diser
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-30  
+**Diuji Dengan:** Aspose OCR for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

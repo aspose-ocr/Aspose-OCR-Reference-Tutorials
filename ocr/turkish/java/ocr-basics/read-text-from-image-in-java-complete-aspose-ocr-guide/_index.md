@@ -198,9 +198,9 @@ Sorularınız, uç durum senaryolarınız veya paylaşmak istediğiniz ipuçlar�
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-11-04  
+**Test Edilen:** Aspose OCR for Java 24.11  
+**Yazar:** Aspose  
 
 ```java
 import com.aspose.ocr.*;

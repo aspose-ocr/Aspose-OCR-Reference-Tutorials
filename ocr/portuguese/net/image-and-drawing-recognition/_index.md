@@ -96,6 +96,6 @@ A: Não, uma única licença do Aspose.OCR cobre todas as plataformas .NET supor
 
 ---
 
-**Last Updated:** 2025-12-17  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2025-12-17  
+**Testado com:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose

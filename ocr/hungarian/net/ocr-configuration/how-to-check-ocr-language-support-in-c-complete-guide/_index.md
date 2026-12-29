@@ -266,9 +266,9 @@ Boldog kódolást, és legyen az OCR‑od mindig a megfelelő karaktereket olvas
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-09-08  
+**Tesztelve:** Aspose.OCR 24.10 for .NET  
+**Szerző:** Aspose  
 
 ```csharp
 // FullDemo.cs – complete, runnable example

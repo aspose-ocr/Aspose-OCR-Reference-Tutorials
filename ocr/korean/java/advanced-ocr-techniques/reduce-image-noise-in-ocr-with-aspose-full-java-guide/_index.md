@@ -210,9 +210,9 @@ A: 예. 유효한 Aspose OCR 라이선스는 평가 제한을 해제하고 전�
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-18  
+**테스트 환경:** Aspose OCR for Java 23.10  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -184,9 +184,9 @@ W tym przewodniku omówiliśmy **jak wyodrębnić tekst z obrazu** przy użyciu 
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.OCR 23.12 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-12  
+**Testowano z:** Aspose.OCR 23.12 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

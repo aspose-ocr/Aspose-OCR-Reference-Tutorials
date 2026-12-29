@@ -160,6 +160,6 @@ A5: เยี่ยมชม [Aspose.OCR forum](https://forum.aspose.com/c/ocr/1
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR for .NET latest version  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-29  
+**ทดสอบด้วย:** Aspose.OCR for .NET latest version  
+**ผู้เขียน:** Aspose  

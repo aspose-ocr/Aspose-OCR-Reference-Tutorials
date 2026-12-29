@@ -133,6 +133,6 @@ Genom att följa stegen ovan vet du nu **how to OCR image** filer med Aspose.OCR
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-22  
+**Testad med:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
+**Författare:** Aspose  

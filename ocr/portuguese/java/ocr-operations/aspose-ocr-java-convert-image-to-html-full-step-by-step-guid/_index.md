@@ -322,9 +322,9 @@ Se encontrar algum problema — talvez um pacote de idioma ausente ou um layout 
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.OCR 23.12 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-11-04  
+**Testado com:** Aspose.OCR 23.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

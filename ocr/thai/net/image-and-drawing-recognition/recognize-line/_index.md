@@ -146,6 +146,6 @@ A5: ดูรายละเอียดครบถ้วนใน [documentati
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-22  
+**ทดสอบด้วย:** Aspose.OCR 24.12 for .NET  
+**ผู้เขียน:** Aspose  

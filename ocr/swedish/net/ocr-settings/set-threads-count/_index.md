@@ -121,6 +121,6 @@ Att ställa in **Threads Count** är ett enkelt men kraftfullt sätt att **förb
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-29  
+**Testad med:** Aspose.OCR 24.11 for .NET  
+**Författare:** Aspose  

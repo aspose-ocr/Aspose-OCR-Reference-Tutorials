@@ -287,9 +287,9 @@ A: รองรับไฟล์รูปภาพแต่ละไฟล์�
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR 24.9 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-18  
+**ทดสอบด้วย:** Aspose OCR 24.9 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

@@ -193,9 +193,9 @@ A: 有。從 Aspose 官方網站[此處](https://releases.aspose.com/)下載免�
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-06-24  
+**測試環境：** Aspose.OCR for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  
 
 ## 相關教學
 

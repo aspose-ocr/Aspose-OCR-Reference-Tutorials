@@ -177,6 +177,6 @@ Java を使用して画像からテキストを抽出する手順を詳しく解
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2025-12-08  
+**テスト環境:** Aspose.OCR for Java 24.11  
+**作者:** Aspose

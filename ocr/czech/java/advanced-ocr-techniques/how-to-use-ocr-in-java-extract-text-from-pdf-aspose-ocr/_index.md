@@ -276,9 +276,9 @@ Připraven na další krok? Zkuste vložit extrahovaný text do Elasticsearch pr
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-10-24  
+**Testováno s:** Aspose OCR for Java 24.11  
+**Autor:** Aspose  
 
 ## Často kladené otázky
 

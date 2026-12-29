@@ -226,9 +226,9 @@ If you ran into any snags or have ideas for further improvements, drop a comment
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested with:** Aspose.OCR 23.12 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-09-23  
+**テスト環境:** Aspose.OCR 23.12 for Java  
+**作者:** Aspose  
 
 ```xml
 <dependency>

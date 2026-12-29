@@ -187,9 +187,9 @@ A: Δεν υπάρχει σκληρό όριο· η μηχανή επιστρέ�
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-12-18  
+**Δοκιμή με:** Aspose.OCR 24.10 for Java  
+**Συγγραφέας:** Aspose  
 
 ```
 ROI text: TOTAL $12.34

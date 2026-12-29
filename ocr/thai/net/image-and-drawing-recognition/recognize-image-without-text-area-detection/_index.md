@@ -193,6 +193,6 @@ A9: ได้, คุณสามารถปรับจูนการจด�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-22  
+**ทดสอบด้วย:** Aspose.OCR for .NET 24.11  
+**ผู้เขียน:** Aspose  

@@ -143,6 +143,6 @@ A: The library works with .NET Framework 4.5+, .NET Core 3.1+, and .NET 5/6.
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-22  
+**ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
+**ผู้เขียน:** Aspose  

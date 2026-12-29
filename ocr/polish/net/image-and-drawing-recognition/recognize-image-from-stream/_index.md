@@ -182,9 +182,9 @@ Teraz opanowałeś **konwersję obrazu na tekst** ze strumienia przy użyciu Asp
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-17  
+**Testowano z:** Aspose.OCR 24.12 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane tutoriale
 

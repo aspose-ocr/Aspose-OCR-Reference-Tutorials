@@ -219,9 +219,9 @@ A: 可以，在调用 `Recognize` 之前设置 `ocrEngine.Language = OcrLanguage
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
-**Author:** Aspose  
+**最后更新：** 2026-09-13  
+**测试环境：** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
+**作者：** Aspose  
 
 ```
 C:\OCR\Input\doc1.tif: The quick brown fox jumps over the laz...

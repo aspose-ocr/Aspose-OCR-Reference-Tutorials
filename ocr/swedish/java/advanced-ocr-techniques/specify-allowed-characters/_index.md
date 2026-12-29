@@ -179,9 +179,9 @@ Genom att följa denna **Aspose OCR Java‑handledning** vet du nu **how to use 
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-24  
+**Testad med:** Aspose.OCR for Java 24.11  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

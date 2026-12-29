@@ -199,9 +199,9 @@ A: Sì, puoi trovare supporto e interagire con la community sul [Aspose.OCR foru
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-24  
+**Testato con:** Aspose.OCR for Java 23.12 (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial Correlati
 

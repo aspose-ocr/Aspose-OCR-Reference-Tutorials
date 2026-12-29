@@ -163,9 +163,9 @@ Aspose.OCR 22.10+ поддерживает .NET Standard 2.0, .NET Core и
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-09-08  
+**Тестировано с:** Aspose.OCR 24.11 for .NET  
+**Автор:** Aspose  
 
 ```csharp
 using System;

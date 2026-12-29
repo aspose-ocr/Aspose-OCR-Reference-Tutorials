@@ -303,9 +303,9 @@ A: Ja, du kan sätta `ocrEngine.Language = Language.English | Language.Spanish` 
 **Q: Vad är den maximala bildstorleken som GPU:n kan hantera?**  
 A: Motorn strömmar bilddata, så du kan bearbeta bilder upp till 10 000 × 10 000 pixlar utan att tömma GPU‑minnet, även om prestandan kan variera.
 
-**Last Updated:** 2026-09-08  
-**Tested with:** Aspose.OCR 23.10 för .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-08  
+**Testad med:** Aspose.OCR 23.10 för .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

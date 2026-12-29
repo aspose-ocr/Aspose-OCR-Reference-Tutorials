@@ -249,9 +249,9 @@ A: 必須，正式授權會移除評估限制，並解鎖包括平行處理在�
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-10-24  
+**測試環境：** Aspose.OCR 24.10 for Java  
+**作者：** Aspose  
 
 ```xml
 <!-- pom.xml -->

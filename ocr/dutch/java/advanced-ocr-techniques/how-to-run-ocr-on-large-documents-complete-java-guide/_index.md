@@ -230,9 +230,9 @@ Experimenteer met verschillende afbeeldingsformaten, pas het aantal threads aan,
 
 ---  
 
-**Last updated:** 2026-10-24  
-**Tested with:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-10-24  
+**Getest met:** Aspose OCR for Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

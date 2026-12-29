@@ -245,9 +245,9 @@ A: Evet—tüm özellikleri maliyetsiz olarak değerlendirmek için bir deneme *
 **Q5: Topluluk desteğini nereden alabilirim?**  
 A: İpuçları, kod parçacıkları ve sorun giderme yardımı için **[Aspose.OCR forum](https://forum.aspose.com/c/ocr/16)**'a katılın.
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-03  
+**Test Edilen:** Aspose.OCR for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

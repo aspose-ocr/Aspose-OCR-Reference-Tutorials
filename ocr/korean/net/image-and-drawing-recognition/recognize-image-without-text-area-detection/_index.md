@@ -171,6 +171,6 @@ A9: 네, `AsposeOcr` 인스턴스의 `Language` 및 `RecognitionOptions` 속성�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-22  
+**테스트 환경:** Aspose.OCR for .NET 24.11  
+**작성자:** Aspose  

@@ -253,9 +253,9 @@ Give the code a spin, tweak the **contrast level**, and watch the accuracy jump.
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-10-30  
+**測試環境：** Aspose OCR for Java 24.11  
+**作者：** Aspose
 
 ## 相關教學
 

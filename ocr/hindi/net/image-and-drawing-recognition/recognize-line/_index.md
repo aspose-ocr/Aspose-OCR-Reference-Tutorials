@@ -148,6 +148,6 @@ A5: व्यापक सिस्टम आवश्यकताओं के 
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-22  
+**परीक्षित संस्करण:** Aspose.OCR 24.12 for .NET  
+**लेखक:** Aspose  

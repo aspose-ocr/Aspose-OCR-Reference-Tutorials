@@ -153,6 +153,6 @@ A: हाँ, लाइब्रेरी किसी भी .NET रनटा�
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-04-29  
+**परीक्षित संस्करण:** Aspose.OCR 24.11 for .NET  
+**लेखक:** Aspose  

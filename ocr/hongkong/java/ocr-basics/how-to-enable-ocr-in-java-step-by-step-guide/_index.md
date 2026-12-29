@@ -228,9 +228,9 @@ Got questions or want to share your own tweaks? Drop a comment below, and happy 
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose OCR for Java 24.9  
-**Author:** Aspose
+**最後更新：** 2026-08-22  
+**測試環境：** Aspose OCR for Java 24.9  
+**作者：** Aspose
 
 ## 相關教學
 

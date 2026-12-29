@@ -242,9 +242,9 @@ Aspose OCR을 사용하여 **검색 가능한 PDF** 파일을 만들기 위해 �
 
 문제가 발생하면 언제든 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-03  
+**테스트 환경:** Aspose OCR for Java 24.10  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

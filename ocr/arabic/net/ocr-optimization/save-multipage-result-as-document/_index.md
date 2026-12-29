@@ -153,6 +153,6 @@ AsposeOcr.SaveMultipageDocument(RunExamples.GetDataDir_OCR() + "sample.xlsx", Sa
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-04-29  
+**تم الاختبار مع:** Aspose.OCR 24.11 for .NET  
+**المؤلف:** Aspose  

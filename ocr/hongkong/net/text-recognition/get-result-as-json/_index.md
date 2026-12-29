@@ -115,8 +115,8 @@ A: 是的，您可在[此處](https://purchase.aspose.com/buy)購買授權。
 
 ---
 
-**Last Updated:** 2026-01-02  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-01-02  
+**測試環境：** Aspose.OCR 24.11 for .NET  
+**作者：** Aspose  
 
 ---

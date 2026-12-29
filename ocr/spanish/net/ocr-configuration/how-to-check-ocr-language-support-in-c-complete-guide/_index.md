@@ -266,9 +266,9 @@ Al integrar estas verificaciones temprano, puedes lanzar aplicaciones con OCR ha
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-09-08  
+**Probado con:** Aspose.OCR 24.10 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // FullDemo.cs – complete, runnable example

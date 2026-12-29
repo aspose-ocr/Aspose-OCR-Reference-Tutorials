@@ -121,6 +121,6 @@ Bu öğreticide, Aspose.OCR for .NET kullanarak paragraflar için **dikdörtgenl
 
 ---
 
-**Last Updated:** 2025-12-17  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2025-12-17  
+**Test Edilen:** Aspose.OCR 24.11 for .NET  
+**Yazar:** Aspose  

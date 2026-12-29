@@ -179,9 +179,9 @@ A: Για αγορά, επισκεφθείτε τη [purchase page](https://purc
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-23  
+**Δοκιμή με:** Aspose.OCR 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Tutorials
 

@@ -159,9 +159,9 @@ A: API přeskočí nepodporované soubory; můžete filtrovat podle přípony, p
 **Q: Existuje způsob, jak získat skóre důvěry pro každé rozpoznané slovo?**  
 A: Ano, objekt `OcrResult` poskytuje hodnoty důvěry, které můžete programově zkontrolovat.
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2025-12-21  
+**Testováno s:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 Závěrem lze říci, že tyto konfigurační kurzy OCR nabízejí holistické pochopení Aspose.OCR pro .NET. Ať už pracujete s archivními obrázky, složkami, výběrem jazyka nebo seznamy, tyto podrobné příručky zajistí, že využijete plný potenciál OCR a zvýšíte možnosti extrakce textu vaší aplikace. Ponořte se, prozkoumejte a odemkněte kouzlo OCR s Aspose.OCR!
 ## Výukové programy pro konfiguraci OCR

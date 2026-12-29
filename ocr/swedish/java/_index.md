@@ -138,9 +138,9 @@ A: Förbehandla bilden (binarisering, brusreducering), beräkna och korrigera sn
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-04  
+**Testad med:** Aspose.OCR for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

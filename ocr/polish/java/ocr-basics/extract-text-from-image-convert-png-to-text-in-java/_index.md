@@ -256,9 +256,9 @@ Happy coding, and may your next project be full of clean, searchable text!
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-30  
+**Testowano z:** Aspose OCR for Java 24.10  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

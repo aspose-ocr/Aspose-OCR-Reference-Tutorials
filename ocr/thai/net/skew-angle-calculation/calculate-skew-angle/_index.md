@@ -181,9 +181,9 @@ A: แน่นอน! ดาวน์โหลดไฟล์ไบนารี
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-24  
+**ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ```csharp
 // ExEnd:1

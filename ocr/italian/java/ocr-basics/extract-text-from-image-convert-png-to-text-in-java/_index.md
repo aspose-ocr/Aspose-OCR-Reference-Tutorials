@@ -256,9 +256,9 @@ Buona programmazione, e che il tuo prossimo progetto sia pieno di testo pulito e
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-30  
+**Testato con:** Aspose OCR for Java 24.10  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -233,9 +233,9 @@ Aspose OCR の GPU 加速エンジンを使用して、C# で大容量かつ多�
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-09-13  
+**テスト環境:** Aspose.OCR 24.10 for .NET  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

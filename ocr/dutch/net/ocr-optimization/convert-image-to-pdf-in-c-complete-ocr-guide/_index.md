@@ -279,9 +279,9 @@ Pak de code, richt deze op je eigen scans, en experimenteer met extra filters of
 
 Heb je meer vragen? Laat een reactie achter, en happy coding!
 
-**Last Updated:** 2026-09-13  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-13  
+**Getest met:** Aspose.OCR 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

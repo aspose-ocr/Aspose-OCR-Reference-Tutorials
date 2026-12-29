@@ -120,6 +120,6 @@ Console.WriteLine(result.RecognitionText);
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-04-29  
+**測試環境：** Aspose.OCR 24.11 for .NET  
+**作者：** Aspose  

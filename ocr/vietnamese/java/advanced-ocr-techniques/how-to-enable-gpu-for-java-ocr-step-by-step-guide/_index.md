@@ -241,9 +241,9 @@ A: Cần giấy phép thương mại Aspose OCR cho triển khai sản xuất; g
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-11-17  
+**Kiểm tra với:** Aspose OCR 24.11 for Java  
+**Tác giả:** Aspose  
 
 ```xml
 <dependency>

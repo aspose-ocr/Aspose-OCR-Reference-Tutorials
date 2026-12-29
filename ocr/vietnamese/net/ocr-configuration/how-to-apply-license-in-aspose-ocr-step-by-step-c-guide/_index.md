@@ -177,9 +177,9 @@ Các bước tiếp theo có thể bao gồm đọc tệp giấy phép **bằng 
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-28  
+**Kiểm tra với:** Aspose.OCR 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Câu hỏi thường gặp
 

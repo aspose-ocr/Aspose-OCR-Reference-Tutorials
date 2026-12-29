@@ -202,9 +202,9 @@ A: はい。有効な Aspose OCR ライセンスは評価制限を解除し、�
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**最終更新日:** 2026-09-18  
+**テスト環境:** Aspose OCR for Java 23.10  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -245,9 +245,9 @@ A: 引擎可處理最高 **200 MB** 的圖像；較大的檔案需在辨識前
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-08-28  
+**測試環境：** Aspose OCR for Java 24.11  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -157,6 +157,6 @@ Hướng dẫn chi tiết từng bước để thực hiện OCR trên hình ả
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2025-12-08  
+**Kiểm tra với:** Aspose.OCR for Java 24.11  
+**Tác giả:** Aspose

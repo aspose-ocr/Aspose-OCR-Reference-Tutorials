@@ -274,9 +274,9 @@ A: Aspose.OCR 不能直接处理 PDF。请先将 PDF 页面转换为图像（例
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**最后更新：** 2026-06-24  
+**测试环境：** Aspose.OCR 24.11 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

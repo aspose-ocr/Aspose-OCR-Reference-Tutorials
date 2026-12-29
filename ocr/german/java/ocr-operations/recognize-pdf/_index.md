@@ -192,9 +192,9 @@ A: Ja, laden Sie eine Testversion von [hier](https://releases.aspose.com/) herun
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-18  
+**Getestet mit:** Aspose.OCR for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

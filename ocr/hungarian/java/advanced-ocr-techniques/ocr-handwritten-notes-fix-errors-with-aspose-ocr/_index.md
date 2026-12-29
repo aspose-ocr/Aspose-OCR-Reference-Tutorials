@@ -256,9 +256,9 @@ Nyugodtan módosítsd a példát, adj hozzá saját szótárakat, és oszd meg t
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR 23.9 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-10-24  
+**Tesztelve:** Aspose OCR 23.9 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

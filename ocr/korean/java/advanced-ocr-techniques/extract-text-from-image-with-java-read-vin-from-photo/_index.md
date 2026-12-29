@@ -260,9 +260,9 @@ A: 예. `OcrResult` 객체의 `getConfidence()` 메서드를 통해 문자별 0~
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 23.8  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-23  
+**테스트 환경:** Aspose OCR for Java 23.8  
+**작성자:** Aspose
 
 ## Related tutorials
 

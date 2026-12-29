@@ -178,6 +178,6 @@ weight: 20
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2025-12-08  
+**Δοκιμή με:** Aspose.OCR for Java 24.11  
+**Συγγραφέας:** Aspose

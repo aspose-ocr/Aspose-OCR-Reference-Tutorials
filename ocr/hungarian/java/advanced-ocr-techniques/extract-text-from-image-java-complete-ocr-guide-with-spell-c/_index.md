@@ -282,9 +282,9 @@ Próbáld ki a saját beolvasott anyagaiddal, állítsd be a DPI‑t, és kísé
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-11-17  
+**Tesztelve:** Aspose OCR for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

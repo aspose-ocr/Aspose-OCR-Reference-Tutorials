@@ -182,9 +182,9 @@ Congratulazioni! Ora sai **come correggere l'inclinazione di un'immagine** calco
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-24  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose
 
 ```csharp
 // ExEnd:1

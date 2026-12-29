@@ -257,9 +257,9 @@ Se incontri problemi di rilevamento, verifica che l'immagine sia chiara, abbia s
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-08  
+**Testato con:** Aspose OCR for Java 24.12  
+**Autore:** Aspose  
 
 ```xml
 <dependency>

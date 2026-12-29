@@ -173,9 +173,9 @@ A: बिल्कुल! [फ्री ट्रायल संस्करण
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-24  
+**परीक्षित संस्करण:** Aspose.OCR 24.11 for .NET  
+**लेखक:** Aspose
 
 ```csharp
 // ExEnd:1

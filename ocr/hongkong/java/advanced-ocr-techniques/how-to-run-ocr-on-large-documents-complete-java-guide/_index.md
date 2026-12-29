@@ -226,9 +226,9 @@ A: 呼叫 `ocrResult.getText()` 後，使用標準的 Elasticsearch Java 客戶�
 
 ---  
 
-**Last updated:** 2026-10-24  
-**Tested with:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-10-24  
+**測試環境：** Aspose OCR for Java 24.11  
+**作者：** Aspose  
 
 ## 相關教學  
 

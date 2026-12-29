@@ -274,9 +274,9 @@ System.out.println("OCROperationWithLanguageSelection: execution complete");
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-24  
+**تم الاختبار مع:** Aspose.OCR 24.11 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

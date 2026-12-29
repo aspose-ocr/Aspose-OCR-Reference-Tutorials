@@ -96,6 +96,6 @@ A: Ne, jedna licence Aspose.OCR pokrývá všechny podporované .NET platformy.
 
 ---
 
-**Last Updated:** 2025-12-17  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2025-12-17  
+**Testováno s:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose

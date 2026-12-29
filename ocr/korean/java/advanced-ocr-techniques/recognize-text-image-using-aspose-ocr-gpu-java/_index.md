@@ -269,9 +269,9 @@ A: 예—`setIncludeLayout(true)` 옵션을 활성화하면 `OcrResult`가 레�
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-30  
+**테스트 환경:** Aspose OCR for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

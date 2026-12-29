@@ -168,9 +168,9 @@ R: Puoi creare un nuovo PDF ricercabile sovrapponendo il testo OCR alle pagine o
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-29  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

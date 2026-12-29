@@ -163,6 +163,6 @@ A: Ja. Biblioteket är plattformsoberoende och körs i Docker‑behållare så l
 **Q: Hur kan jag bearbeta flersidiga PDF‑filer med Aspose.OCR?**  
 A: Konvertera varje PDF‑sida till en bild (t.ex. med Aspose.PDF) och mata in bilderna i OCR‑motorn sekventiellt.
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.OCR latest release (as of 2026)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-23  
+**Testad med:** Aspose.OCR latest release (as of 2026)  
+**Författare:** Aspose

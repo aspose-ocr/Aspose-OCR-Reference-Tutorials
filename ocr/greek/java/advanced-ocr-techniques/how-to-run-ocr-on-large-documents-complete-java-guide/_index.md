@@ -230,9 +230,9 @@ Experiment with different image formats, tweak the thread count, and monitor per
 
 ---  
 
-**Last updated:** 2026-10-24  
-**Tested with:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-10-24  
+**Δοκιμή με:** Aspose OCR for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα  
 

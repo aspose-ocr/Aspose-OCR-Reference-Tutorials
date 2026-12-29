@@ -195,9 +195,9 @@ A: Да. Скачайте бесплатную пробную версию с с
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-24  
+**Тестировано с:** Aspose.OCR for Java 24.11 (latest at time of writing)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

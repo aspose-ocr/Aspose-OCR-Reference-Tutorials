@@ -289,9 +289,9 @@ A: Einzelne Bilddateien bis zu 200 MB werden unterstützt; größere Dateien s
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR 24.9 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-18  
+**Getestet mit:** Aspose OCR 24.9 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -117,8 +117,8 @@ Postępując zgodnie z tymi krokami, teraz wiesz **how to use Aspose** OCR, aby 
 
 ---
 
-**Last Updated:** 2026-01-02  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-01-02  
+**Testowano z:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ---

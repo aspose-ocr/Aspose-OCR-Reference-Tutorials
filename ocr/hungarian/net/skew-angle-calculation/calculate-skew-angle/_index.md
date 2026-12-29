@@ -183,9 +183,9 @@ Congratulations! You now know **how to deskew image** by calculating its skew an
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-05-24  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose
 
 ```csharp
 // ExEnd:1

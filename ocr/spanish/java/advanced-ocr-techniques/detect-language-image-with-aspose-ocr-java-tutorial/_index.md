@@ -308,9 +308,9 @@ Ahora tienes una receta sólida, de extremo a extremo, para **detect language im
 ![ejemplo de imagen de detección de idioma](detect-language-image.png "ejemplo de imagen de detección de idioma")
 [ejemplo de imagen de detección de idioma](detect-language-image.png "ejemplo de imagen de detección de idioma")
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Última actualización:** 2026-10-08  
+**Probado con:** Aspose OCR for Java 24.10  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

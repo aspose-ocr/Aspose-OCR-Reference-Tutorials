@@ -306,9 +306,9 @@ R : Le moteur diffuse les données d'image, vous pouvez donc traiter des image
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested with:** Aspose.OCR 23.10 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-08  
+**Testé avec :** Aspose.OCR 23.10 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

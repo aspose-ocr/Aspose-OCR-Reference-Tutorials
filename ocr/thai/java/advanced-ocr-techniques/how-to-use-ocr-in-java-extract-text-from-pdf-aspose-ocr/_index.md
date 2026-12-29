@@ -268,9 +268,9 @@ public class ParallelOcrDemo {
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-24  
+**ทดสอบด้วย:** Aspose OCR for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ## คำถามที่พบบ่อย
 

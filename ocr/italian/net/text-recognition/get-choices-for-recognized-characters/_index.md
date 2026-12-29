@@ -200,9 +200,9 @@ In questo **tutorial Aspose OCR**, abbiamo esplorato come **ottenere le scelte d
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-08-12  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

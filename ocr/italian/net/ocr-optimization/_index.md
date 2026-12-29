@@ -310,6 +310,6 @@ A: Aspose offre licenze perpetue e in abbonamento. Scegli il modello che meglio 
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.OCR for .NET (latest stable release)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2025-12-22  
+**Testato con:** Aspose.OCR for .NET (latest stable release)  
+**Autore:** Aspose

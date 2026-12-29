@@ -203,8 +203,8 @@ Nehmen Sie an der Diskussion im [Aspose.OCR forum](https://forum.aspose.com/c/oc
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.OCR für Java 24.11 (latest at time of writing)  
+**Zuletzt aktualisiert:** 2026-07-18  
+**Getestet mit:** Aspose.OCR für Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
 ## Verwandte Tutorials

@@ -216,9 +216,9 @@ Em seguida, experimente substituir a imagem de exemplo por um PDF de fatura com 
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
-**Author:** Aspose  
+**Última atualização:** 2026-09-03  
+**Testado com:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
+**Autor:** Aspose  
 
 ```csharp
 using System;

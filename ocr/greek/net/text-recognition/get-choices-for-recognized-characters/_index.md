@@ -199,9 +199,9 @@ Console.WriteLine("GetChoiceForRecognizedCharacters executed successfully");
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-12  
+**Δοκιμή με:** Aspose.OCR 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Σεμινάρια
 

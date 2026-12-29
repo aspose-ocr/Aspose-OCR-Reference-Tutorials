@@ -143,6 +143,6 @@ A: Библиотека работает с .NET Framework 4.5+, .NET Core 3.1+,
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-22  
+**Тестировано с:** Aspose.OCR 24.11 for .NET  
+**Автор:** Aspose  

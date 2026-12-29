@@ -251,7 +251,7 @@ Chacune de ces extensions s'appuie sur les étapes principales présentées ci�
 
 **Dernière mise à jour :** 2026-09-23  
 **Testé avec :** Aspose OCR 24.12 pour Java  
-**Author:** Aspose  
+**Auteur :** Aspose  
 
 ## Questions fréquemment posées
 

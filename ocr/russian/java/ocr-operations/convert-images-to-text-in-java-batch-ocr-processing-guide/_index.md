@@ -267,9 +267,9 @@ public class BatchOcrDemo {
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose OCR for Java 24.10  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-28  
+**Тестировано с:** Aspose OCR for Java 24.10  
+**Автор:** Aspose  
 
 ```xml
 <dependency>

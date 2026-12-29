@@ -207,9 +207,9 @@ A: このライブラリは TIFF、JPEG、PNG、BMP、PDF、GIF など、30 種�
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**最終更新日:** 2026-09-23  
+**テスト環境:** Aspose OCR for Java 23.10  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

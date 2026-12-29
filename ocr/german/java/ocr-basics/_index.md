@@ -170,6 +170,6 @@ Erfahren Sie, wie Sie OCR auf einem Bild in Java Schritt für Schritt durchführ
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2025-12-08  
+**Getestet mit:** Aspose.OCR for Java 24.11  
+**Autor:** Aspose

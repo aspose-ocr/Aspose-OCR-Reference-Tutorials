@@ -200,9 +200,9 @@ Got questions, edge‑case scenarios, or tips to share? Drop a comment below—l
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-11-04  
+**Testováno s:** Aspose OCR for Java 24.11  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.ocr.*;

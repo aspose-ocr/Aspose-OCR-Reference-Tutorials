@@ -295,6 +295,6 @@ A: Η Aspose προσφέρει διαρκείς και συνδρομητικέ
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.OCR for .NET (latest stable release)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2025-12-22  
+**Δοκιμή με:** Aspose.OCR for .NET (latest stable release)  
+**Συγγραφέας:** Aspose

@@ -188,9 +188,9 @@ A8: Efter att ha fått `result.RecognitionText` kan du parsra rader och kolumner
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-19  
+**Testad med:** Aspose.OCR 24.11 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

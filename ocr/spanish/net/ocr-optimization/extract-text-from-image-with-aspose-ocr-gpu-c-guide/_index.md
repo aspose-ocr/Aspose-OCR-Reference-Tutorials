@@ -235,9 +235,9 @@ Has aprendido cómo realizar **OCR de alta resolución** en imágenes grandes y 
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-09-13  
+**Probado con:** Aspose.OCR 24.10 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

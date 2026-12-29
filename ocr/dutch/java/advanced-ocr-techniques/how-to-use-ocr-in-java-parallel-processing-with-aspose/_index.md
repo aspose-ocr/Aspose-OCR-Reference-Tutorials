@@ -233,8 +233,8 @@ A: Voor afbeeldingen onder 300 dpi daalt de nauwkeurigheid tot ongeveer 80 %
 **Q: Is een commerciële licentie vereist voor productiegebruik?**  
 A: Ja, een geldige Aspose‑licentie verwijdert evaluatielimieten en maakt volledige prestatie‑functies zoals parallelle verwerking mogelijk.
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.OCR 24.10 for Java  
+**Laatst bijgewerkt:** 2026-10-24  
+**Getest met:** Aspose.OCR 24.10 for Java  
 **Auteur:** Aspose  
 
 ```xml

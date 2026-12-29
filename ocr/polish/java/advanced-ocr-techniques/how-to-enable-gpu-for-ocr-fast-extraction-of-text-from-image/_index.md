@@ -259,9 +259,9 @@ Co dalej? Rozważ rozszerzenie rozwiązania o:
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-19  
+**Testowano z:** Aspose OCR 24.11 for Java  
+**Autor:** Aspose
 
 ## Related Tutorials
 

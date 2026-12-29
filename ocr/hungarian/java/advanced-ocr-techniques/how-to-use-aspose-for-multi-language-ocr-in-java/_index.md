@@ -283,9 +283,9 @@ Kísérletezz, hibázz, majd javíts—így sajátíthatod el igazán az OCR-t a
 
 [how to use aspose OCR screenshot](/images/aspose-ocr-demo.png)
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-10-24  
+**Tesztelve:** Aspose OCR 24.11 for Java  
+**Szerző:** Aspose
 
 ## Related Tutorials
 

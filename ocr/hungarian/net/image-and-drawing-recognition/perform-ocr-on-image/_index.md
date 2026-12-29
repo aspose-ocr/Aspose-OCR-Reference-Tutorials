@@ -133,6 +133,6 @@ A fenti lépések követésével most már tudja, **how to OCR image** fájlokat
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-02-22  
+**Tesztelve:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
+**Szerző:** Aspose  

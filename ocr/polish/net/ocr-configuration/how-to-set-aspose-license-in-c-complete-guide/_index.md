@@ -162,9 +162,9 @@ A: Działa bez zarzutu, ponieważ licencja jest ładowana z własnej biblioteki 
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-09-08  
+**Testowano z:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 using System;

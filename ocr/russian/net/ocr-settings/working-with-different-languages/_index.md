@@ -176,9 +176,9 @@ Console.WriteLine(result);
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-24  
+**Тестировано с:** Aspose.OCR 24.12 for .NET  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

@@ -171,6 +171,6 @@ Seguendo questi passaggi ora sai **how to use OCR** in un ambiente .NET per **ex
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR per .NET 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-22  
+**Testato con:** Aspose.OCR per .NET 24.11  
+**Autore:** Aspose  

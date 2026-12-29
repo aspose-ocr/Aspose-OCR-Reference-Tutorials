@@ -118,6 +118,6 @@ Po provedení těchto kroků nyní víte, **jak používat Aspose** OCR k **extr
 
 ---
 
-**Last Updated:** 2026-01-02  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-01-02  
+**Testováno s:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose

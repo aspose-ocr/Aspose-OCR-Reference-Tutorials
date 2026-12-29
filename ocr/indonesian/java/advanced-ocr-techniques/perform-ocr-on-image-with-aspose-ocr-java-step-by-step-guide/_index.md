@@ -248,9 +248,9 @@ Setiap ekstensi ini dibangun di atas langkah inti yang dibahas di atas, sehingga
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose OCR 24.12 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-23  
+**Diuji Dengan:** Aspose OCR 24.12 for Java  
+**Penulis:** Aspose  
 
 ## Pertanyaan yang sering diajukan
 

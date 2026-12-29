@@ -271,9 +271,9 @@ A: Да — `OcrResult` предоставляет информацию о ра�
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-30  
+**Тестировано с:** Aspose OCR for Java 24.11  
+**Автор:** Aspose
 
 ## Связанные руководства
 

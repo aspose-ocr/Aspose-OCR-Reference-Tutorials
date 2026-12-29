@@ -198,9 +198,9 @@ A: Chắc chắn. Tích hợp SLF4J, Log4j hoặc java.util.logging và ghi lạ
 **Q: Giấy phép có hoạt động trên container Docker không?**  
 A: Có, miễn là tệp giấy phép được sao chép vào image container hoặc mount dưới dạng volume và đường dẫn được cung cấp cho `setLicense`. Đảm bảo người dùng trong container có quyền đọc tệp.
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-08  
+**Kiểm tra với:** Aspose.OCR 24.11 for Java  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

@@ -153,9 +153,9 @@ A: Текущий Java API возвращает только простой те
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR 24.12 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-04  
+**Тестировано с:** Aspose.OCR 24.12 for Java  
+**Автор:** Aspose  
 
 ## Related Tutorials
 

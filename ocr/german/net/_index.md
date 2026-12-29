@@ -158,9 +158,9 @@ Entfesseln Sie die Leistungsfähigkeit von Aspose.OCR für .NET mit unseren OCR�
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR für .NET 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-09-08  
+**Getestet mit:** Aspose.OCR für .NET 24.11  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

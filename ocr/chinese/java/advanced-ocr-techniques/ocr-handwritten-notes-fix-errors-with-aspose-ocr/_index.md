@@ -252,9 +252,9 @@ public class SpellCheckDemo {
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR 23.9 for Java  
-**Author:** Aspose
+**最后更新：** 2026-10-24  
+**测试环境：** Aspose OCR 23.9 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

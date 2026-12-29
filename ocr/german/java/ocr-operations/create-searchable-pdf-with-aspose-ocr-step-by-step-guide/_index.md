@@ -281,9 +281,9 @@ Hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen, und viel 
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-03  
+**Getestet mit:** Aspose OCR for Java 24.10  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -208,8 +208,8 @@ Ensuite, essayez de remplacer l’image d’exemple par un PDF de facture multi�
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
+**Dernière mise à jour :** 2026-09-03  
+**Testé avec :** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
 **Auteur:** Aspose  
 
 ```csharp

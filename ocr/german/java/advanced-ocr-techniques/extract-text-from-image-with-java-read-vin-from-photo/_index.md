@@ -260,9 +260,9 @@ Viel Spaß beim Programmieren, und möge Ihre OCR stets kristallklar sein!
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 23.8  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-23  
+**Getestet mit:** Aspose OCR for Java 23.8  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

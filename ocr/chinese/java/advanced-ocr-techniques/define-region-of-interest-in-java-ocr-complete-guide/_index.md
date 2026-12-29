@@ -189,9 +189,9 @@ A: 没有硬性限制；引擎返回 ROI 内找到的全部文本，对于大区
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-12-18  
+**测试环境：** Aspose.OCR 24.10 for Java  
+**作者：** Aspose  
 
 ```
 ROI text: TOTAL $12.34

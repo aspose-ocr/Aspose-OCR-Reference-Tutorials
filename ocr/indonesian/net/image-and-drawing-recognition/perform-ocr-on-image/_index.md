@@ -133,6 +133,6 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini tahu **cara OCR gambar** m
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR untuk .NET 24.12 (terbaru pada saat penulisan)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-22  
+**Diuji Dengan:** Aspose.OCR untuk .NET 24.12 (terbaru pada saat penulisan)  
+**Penulis:** Aspose  

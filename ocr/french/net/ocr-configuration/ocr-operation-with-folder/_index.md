@@ -224,9 +224,9 @@ R : Visitez le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) pour le sup
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-23  
+**Testé avec :** Aspose.OCR 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Related Tutorials
 

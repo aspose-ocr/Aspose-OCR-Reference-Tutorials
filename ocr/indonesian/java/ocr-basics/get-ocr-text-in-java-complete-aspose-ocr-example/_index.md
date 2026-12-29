@@ -254,9 +254,9 @@ Kami telah menunjukkan **how to use OCR** di Java dengan Aspose OCR, mencakup pe
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose OCR for Java 23.9  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-04  
+**Diuji Dengan:** Aspose OCR for Java 23.9  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

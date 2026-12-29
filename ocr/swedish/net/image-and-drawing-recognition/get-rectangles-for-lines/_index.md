@@ -143,6 +143,6 @@ Grattis! Du har framgångsrikt **hämtat OCR‑linjerektanglar** för en bild me
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-22  
+**Testad med:** Aspose.OCR 24.11 for .NET  
+**Författare:** Aspose  

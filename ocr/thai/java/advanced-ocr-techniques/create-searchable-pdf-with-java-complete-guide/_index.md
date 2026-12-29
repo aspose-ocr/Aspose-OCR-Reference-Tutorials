@@ -248,9 +248,9 @@ A: คุณสามารถระบุรหัสผ่านเมื่�
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-23  
+**ทดสอบด้วย:** Aspose OCR for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

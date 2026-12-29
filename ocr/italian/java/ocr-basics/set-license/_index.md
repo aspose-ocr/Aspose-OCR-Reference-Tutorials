@@ -201,9 +201,9 @@ R: Sì, purché il file di licenza sia copiato nell'immagine del container o mon
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-08  
+**Testato con:** Aspose.OCR 24.11 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

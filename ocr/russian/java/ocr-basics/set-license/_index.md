@@ -201,9 +201,9 @@ try (InputStream licStream = getClass().getResourceAsStream("/Aspose.OCR.lic")) 
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-08  
+**Тестировано с:** Aspose.OCR 24.11 for Java  
+**Автор:** Aspose
 
 ## Связанные учебники
 

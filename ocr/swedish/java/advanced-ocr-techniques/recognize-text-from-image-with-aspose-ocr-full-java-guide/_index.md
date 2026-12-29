@@ -216,9 +216,9 @@ Prova stegen, experimentera med konfigurationsalternativen, så kommer du snabbt
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR 24.10 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-09-18  
+**Testad med:** Aspose OCR 24.10 for Java  
+**Författare:** Aspose  
 
 ```xml
 <dependency>

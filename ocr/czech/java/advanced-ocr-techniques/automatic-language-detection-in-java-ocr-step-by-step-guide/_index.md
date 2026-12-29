@@ -255,9 +255,9 @@ Pokud narazíte na problémy s detekcí, ověřte, že je obrázek čistý, má 
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-10-08  
+**Testováno s:** Aspose OCR for Java 24.12  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

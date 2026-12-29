@@ -162,9 +162,9 @@ Görsel kaynaklardan aranabilir, indekslenebilir içerik gerektiğinde—örneğ
 **S: Aspose.OCR for Java için ücretsiz deneme mevcut mu?**  
 **C:** Evet, [releases.aspose.com](https://releases.aspose.com/) adresinden tam özellikli bir deneme sürümünü indirebilir ve tüm özellikleri ücretsiz olarak değerlendirebilirsiniz.
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-04  
+**Test Edilen:** Aspose.OCR 24.11 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

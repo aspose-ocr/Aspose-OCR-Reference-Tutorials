@@ -224,9 +224,9 @@ weight: 21
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2025-12-10  
+**ทดสอบด้วย:** Aspose.OCR for Java 24.12  
+**ผู้เขียน:** Aspose
 ### [จดจำข้อความจากภาพด้วย Aspose OCR – คำแนะนำเต็มสำหรับ Java OCR](./recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 เรียนรู้ขั้นตอนเต็มเพื่อจดจำข้อความจากภาพด้วย Aspose OCR ใน Java  
 ### [สร้าง PDF ที่ค้นหาได้จาก PNG – คู่มือ Java ฉบับสมบูรณ์](./create-searchable-pdf-from-png-complete-java-guide/)

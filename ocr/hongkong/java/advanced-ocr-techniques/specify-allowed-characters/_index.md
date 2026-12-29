@@ -178,9 +178,9 @@ try {
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-05-24  
+**測試環境：** Aspose.OCR for Java 24.11  
+**作者：** Aspose  
 
 ## 相關教學
 

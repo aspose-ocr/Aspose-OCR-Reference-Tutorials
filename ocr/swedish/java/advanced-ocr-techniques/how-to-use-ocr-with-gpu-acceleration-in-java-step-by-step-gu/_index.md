@@ -166,9 +166,9 @@ Har du fler frågor om OCR, GPU‑acceleration eller Aspose‑funktioner? Lämna
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-09-18  
+**Testad med:** Aspose OCR for Java 24.10  
+**Författare:** Aspose  
 
 ```java
 // Step 1: Create the OCR engine

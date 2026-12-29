@@ -241,9 +241,9 @@ Aspose OCR 直接处理光栅格式。对于 PDF，需先将每页提取为图�
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose OCR 24.12 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-09-23  
+**测试环境：** Aspose OCR 24.12 for Java  
+**作者：** Aspose  
 
 ## 常见问题
 

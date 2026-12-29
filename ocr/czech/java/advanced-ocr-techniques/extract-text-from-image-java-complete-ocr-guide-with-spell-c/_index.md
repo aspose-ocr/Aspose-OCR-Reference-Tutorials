@@ -280,9 +280,9 @@ A: Všechny runtime od Java 8 výše, včetně Java 11, Java 17 a novějš
 
 Vyzkoušejte to na vlastních skenech, upravte DPI a experimentujte s jazykovými balíčky. Síla OCR v Javě je na dosah — příjemné programování!
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-11-17  
+**Testováno s:** Aspose OCR for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

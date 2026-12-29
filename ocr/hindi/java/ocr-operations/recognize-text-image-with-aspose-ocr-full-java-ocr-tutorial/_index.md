@@ -196,6 +196,6 @@ A: `PreprocessFilter` एन्नम में `GaussianBlur`, `MedianFilter`, 
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-27  
+**परीक्षित संस्करण:** Aspose.OCR 23.10 for Java  
+**लेखक:** Aspose  

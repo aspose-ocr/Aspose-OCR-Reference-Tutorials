@@ -200,9 +200,9 @@ Tebrikler! Aspose.OCR for .NET kullanarak bir listeyle **görüntüleri toplu OC
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-23  
+**Test Edilen:** Aspose.OCR 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

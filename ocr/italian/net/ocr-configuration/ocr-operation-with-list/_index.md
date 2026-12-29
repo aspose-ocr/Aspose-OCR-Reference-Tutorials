@@ -200,9 +200,9 @@ Congratulazioni! Hai appreso con successo **come eseguire OCR in batch su immagi
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-23  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial Correlati
 

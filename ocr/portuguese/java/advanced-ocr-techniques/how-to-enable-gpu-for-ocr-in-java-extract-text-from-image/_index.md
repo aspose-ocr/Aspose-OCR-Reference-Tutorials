@@ -266,9 +266,9 @@ Pronto para o próximo passo? Experimente alimentar a saída do OCR em um pipeli
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose OCR for Java 23.10  
-**Author:** Aspose  
+**Última atualização:** 2026-10-19  
+**Testado com:** Aspose OCR for Java 23.10  
+**Autor:** Aspose  
 
 ```xml
 <!-- Step 1: Include Aspose OCR for Java -->

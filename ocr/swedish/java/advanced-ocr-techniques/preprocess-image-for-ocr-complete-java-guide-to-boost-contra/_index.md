@@ -257,9 +257,9 @@ Kör koden, justera **contrast level**, och se noggrannheten öka. När du är r
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-30  
+**Testad med:** Aspose OCR for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

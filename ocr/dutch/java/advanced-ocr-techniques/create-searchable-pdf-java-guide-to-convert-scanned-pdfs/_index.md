@@ -270,9 +270,9 @@ A: Een gratis evaluatielicentie is voldoende voor testen; een commerciële licen
 
 ---
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-07  
+**Getest met:** Aspose.OCR for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

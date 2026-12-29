@@ -279,9 +279,9 @@ Vous avez maintenant vu comment **extraire du texte d’une image** en utilisant
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-24  
+**Testé avec :** Aspose.OCR 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

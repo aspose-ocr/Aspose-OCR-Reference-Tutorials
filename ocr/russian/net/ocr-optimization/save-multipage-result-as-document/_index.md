@@ -156,6 +156,6 @@ A: Да, библиотека работает на любой среде вып
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-29  
+**Тестировано с:** Aspose.OCR 24.11 for .NET  
+**Автор:** Aspose  

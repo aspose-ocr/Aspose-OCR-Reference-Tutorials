@@ -186,9 +186,9 @@ Bạn giờ đã có một công thức hoàn chỉnh, sẵn sàng cho môi trư
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-19  
+**Kiểm tra với:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

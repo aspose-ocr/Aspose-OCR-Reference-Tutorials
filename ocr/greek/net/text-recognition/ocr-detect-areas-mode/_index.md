@@ -211,9 +211,9 @@ A: Ναι, μπορείτε να εξερευνήσετε τις δυνατότ�
 
 ---
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-07  
+**Δοκιμή με:** Aspose.OCR 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ```csharp
 using System;

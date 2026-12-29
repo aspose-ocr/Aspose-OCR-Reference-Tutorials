@@ -102,6 +102,6 @@ A: Nee, één enkele Aspose.OCR‑licentie dekt alle ondersteunde .NET‑platfor
 
 ---
 
-**Last Updated:** 2025-12-17  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2025-12-17  
+**Getest met:** Aspose.OCR 24.11 for .NET  
+**Auteur:** Aspose

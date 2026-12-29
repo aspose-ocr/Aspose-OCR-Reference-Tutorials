@@ -273,9 +273,9 @@ public class ParallelOcrExample {
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-13  
+**ทดสอบด้วย:** Aspose OCR 24.11 for Java  
+**ผู้เขียน:** Aspose
 
 ```xml
 <dependency>

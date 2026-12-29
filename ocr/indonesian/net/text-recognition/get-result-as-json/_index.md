@@ -118,8 +118,8 @@ Dengan mengikuti langkah‑langkah ini, Anda kini tahu **bagaimana cara mengguna
 
 ---
 
-**Last Updated:** 2026-01-02  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-01-02  
+**Diuji Dengan:** Aspose.OCR 24.11 for .NET  
+**Penulis:** Aspose  
 
 ---

@@ -216,9 +216,9 @@ Nếu bạn gặp bất kỳ vấn đề nào, hãy để lại bình luận bê
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-23  
+**Kiểm tra với:** Aspose OCR for Java 23.10  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

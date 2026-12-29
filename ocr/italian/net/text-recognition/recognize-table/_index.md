@@ -189,9 +189,9 @@ R8: Dopo aver ottenuto `result.RecognitionText`, potete analizzare righe e colon
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-19  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

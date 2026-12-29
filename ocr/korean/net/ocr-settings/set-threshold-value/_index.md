@@ -220,9 +220,9 @@ Aspose.OCR for .NET에 대한 포괄적인 튜토리얼을 마친 것을 축하�
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-24  
+**테스트 환경:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

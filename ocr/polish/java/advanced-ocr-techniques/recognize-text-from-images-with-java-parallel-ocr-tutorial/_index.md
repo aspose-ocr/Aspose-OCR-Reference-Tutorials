@@ -264,9 +264,9 @@ Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na rozwinięcie tego sa
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-13  
+**Testowano z:** Aspose OCR 24.11 for Java  
+**Autor:** Aspose
 
 ```xml
 <dependency>

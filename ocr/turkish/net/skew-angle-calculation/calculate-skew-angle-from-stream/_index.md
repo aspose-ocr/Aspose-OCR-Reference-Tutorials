@@ -176,9 +176,9 @@ C: Aspose.OCR topluluğu [forum](https://forum.aspose.com/c/ocr/16) sorularını
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.OCR for .NET (latest release)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-02  
+**Test Edilen:** Aspose.OCR for .NET (latest release)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

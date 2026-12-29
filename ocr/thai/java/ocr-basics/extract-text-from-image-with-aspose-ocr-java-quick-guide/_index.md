@@ -266,9 +266,9 @@ A: ไม่จำเป็น. Aspose OCR เป็นไลบรารี Jav
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-30  
+**ทดสอบด้วย:** Aspose OCR for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

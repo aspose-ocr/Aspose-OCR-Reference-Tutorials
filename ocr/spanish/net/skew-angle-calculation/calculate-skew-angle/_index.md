@@ -185,9 +185,9 @@ R: ¡Claro! Descargue los binarios de prueba desde la [versión de prueba gratui
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-05-24  
+**Probado con:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 ```csharp
 // ExEnd:1

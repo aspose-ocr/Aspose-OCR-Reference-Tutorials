@@ -178,9 +178,9 @@ R: Para comprar, visite la [página de compra](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-07-23  
+**Probado con:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

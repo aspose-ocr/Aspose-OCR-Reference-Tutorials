@@ -316,9 +316,9 @@ Masz pytania dotyczące konkretnego przypadku brzegowego lub chcesz podzielić s
 
 ![how to OCR image example](/images/ocr-handwritten-example.png "how to OCR image of handwritten notes")
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-28  
+**Testowano z:** Aspose OCR for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

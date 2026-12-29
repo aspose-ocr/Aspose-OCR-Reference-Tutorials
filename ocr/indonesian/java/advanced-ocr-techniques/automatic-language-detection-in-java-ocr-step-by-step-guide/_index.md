@@ -256,9 +256,9 @@ Jika Anda mengalami masalah deteksi, pastikan gambar jelas, memiliki kontras yan
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-10-08  
+**Diuji Dengan:** Aspose OCR for Java 24.12  
+**Penulis:** Aspose  
 
 ```xml
 <dependency>

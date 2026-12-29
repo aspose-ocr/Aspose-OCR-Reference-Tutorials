@@ -196,6 +196,6 @@ A: Перечисление `PreprocessFilter` включает такие ва�
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-27  
+**Тестировано с:** Aspose.OCR 23.10 for Java  
+**Автор:** Aspose  

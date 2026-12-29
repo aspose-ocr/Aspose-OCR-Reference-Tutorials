@@ -173,6 +173,6 @@ A9: हाँ, आप `AsposeOcr` इंस्टेंस पर `Language` औ
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-22  
+**परीक्षित संस्करण:** Aspose.OCR for .NET 24.11  
+**लेखक:** Aspose  

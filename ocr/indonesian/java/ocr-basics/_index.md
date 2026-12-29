@@ -156,6 +156,6 @@ Panduan langkah demi langkah untuk melakukan OCR pada gambar menggunakan Aspose.
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2025-12-08  
+**Diuji Dengan:** Aspose.OCR for Java 24.11  
+**Penulis:** Aspose

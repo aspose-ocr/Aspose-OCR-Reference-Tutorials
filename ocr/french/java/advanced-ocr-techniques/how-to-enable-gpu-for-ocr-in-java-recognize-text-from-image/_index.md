@@ -282,9 +282,9 @@ Nous avons parcouru **comment activer le GPU** pour Aspose OCR en Java, vous avo
 
 Prêt pour l'étape suivante ? Essayez de remplacer le modèle anglais par défaut par un modèle multilingue, ou expérimentez des pipelines de prétraitement personnalisés pour les reçus bruyants. Le ciel est la limite—surtout lorsque vous avez un GPU qui effectue le gros du travail.
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-22  
+**Testé avec :** Aspose OCR for Java 24.10  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

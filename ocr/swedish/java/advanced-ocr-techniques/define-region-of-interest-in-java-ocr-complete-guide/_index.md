@@ -189,9 +189,9 @@ Du vet nu hur du lägger till **java ocr maven dependency**, konfigurerar ett re
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-12-18  
+**Testad med:** Aspose.OCR 24.10 for Java  
+**Författare:** Aspose  
 
 ```
 ROI text: TOTAL $12.34

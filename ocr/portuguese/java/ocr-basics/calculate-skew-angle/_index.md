@@ -186,9 +186,9 @@ Agora você tem uma receita completa e pronta para produção de **como girar do
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-06-19  
+**Testado com:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

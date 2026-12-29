@@ -207,9 +207,9 @@ A: Да. Действительная лицензия Aspose OCR снимает
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-18  
+**Тестировано с:** Aspose OCR for Java 23.10  
+**Автор:** Aspose
 
 ## Связанные руководства
 

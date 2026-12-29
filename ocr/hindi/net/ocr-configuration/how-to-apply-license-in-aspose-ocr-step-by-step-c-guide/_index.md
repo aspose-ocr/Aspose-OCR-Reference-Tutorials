@@ -184,9 +184,9 @@ public static byte[] ReadEmbeddedLicense(string resourceName)
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-28  
+**परीक्षित संस्करण:** Aspose.OCR 24.11 for .NET  
+**लेखक:** Aspose  
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

@@ -267,9 +267,9 @@ A: Tak. Przy tworzeniu `ParallelRecognizer` przekaż żądaną maksymalną liczb
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose OCR for Java 24.10  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-28  
+**Testowano z:** Aspose OCR for Java 24.10  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

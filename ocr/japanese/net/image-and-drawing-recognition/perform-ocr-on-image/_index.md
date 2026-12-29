@@ -131,6 +131,6 @@ A: はい、[free trial](https://releases.aspose.com/) ページから完全機�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-02-22  
+**テスト環境:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
+**作者:** Aspose  

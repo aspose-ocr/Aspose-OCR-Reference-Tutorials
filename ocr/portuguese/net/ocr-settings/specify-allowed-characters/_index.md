@@ -191,9 +191,9 @@ Seguindo esses passos, você aprendeu **como melhorar a precisão do OCR** limit
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-05-24  
+**Testado com:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -303,9 +303,9 @@ A: 前処理を有効にします: `ocrEngine.getConfiguration().setPreprocessOp
 **Q: 処理できる画像サイズに制限はありますか？**  
 A: エンジンは数ギガバイトまでの画像を処理可能で、制限は一時タイル用のディスク容量のみです。ストリーミングによりメモリ使用量は 200 MB 未満に抑えられます。
 
-**Last updated:** 2026-09-28  
-**Tested with:** Aspose.OCR 23.12 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-09-28  
+**テスト環境:** Aspose.OCR 23.12 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

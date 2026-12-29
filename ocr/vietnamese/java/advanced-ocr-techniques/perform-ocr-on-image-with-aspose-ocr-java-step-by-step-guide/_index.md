@@ -248,9 +248,9 @@ Mỗi phần mở rộng này dựa trên các bước cốt lõi đã đề c�
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose OCR 24.12 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-09-23  
+**Kiểm tra với:** Aspose OCR 24.12 for Java  
+**Tác giả:** Aspose  
 
 ## Câu hỏi thường gặp
 

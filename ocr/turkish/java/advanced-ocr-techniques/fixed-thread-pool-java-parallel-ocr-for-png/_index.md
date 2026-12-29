@@ -226,9 +226,9 @@ Bir **fixed thread pool java** ile Aspose OCR'nin thread‑safe `OcrEngine`'in
 
 ---
 
-**Last updated:** 2026-12-07  
-**Tested with:** Aspose.OCR 23.9 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-07  
+**Test Edilen:** Aspose.OCR 23.9 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

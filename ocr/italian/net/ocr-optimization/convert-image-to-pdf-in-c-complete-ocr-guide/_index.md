@@ -283,9 +283,9 @@ Hai altre domande? Lascia un commento, e buona programmazione!
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-13  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

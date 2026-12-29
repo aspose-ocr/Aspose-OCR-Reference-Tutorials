@@ -146,6 +146,6 @@ Postupným sledováním těchto kroků jste se naučili, jak **extrahovat text z
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-22  
+**Testováno s:** Aspose.OCR 24.12 for .NET  
+**Autor:** Aspose  

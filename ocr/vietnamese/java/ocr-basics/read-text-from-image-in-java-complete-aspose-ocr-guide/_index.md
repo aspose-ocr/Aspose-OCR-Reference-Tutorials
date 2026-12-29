@@ -200,9 +200,9 @@ Có câu hỏi, trường hợp đặc biệt, hoặc mẹo muốn chia sẻ? Đ
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-11-04  
+**Kiểm tra với:** Aspose OCR for Java 24.11  
+**Tác giả:** Aspose  
 
 ```java
 import com.aspose.ocr.*;

@@ -156,6 +156,6 @@ Lär dig hur du bygger ett Java‑projekt med Maven och kör det från kommandor
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2025-12-08  
+**Testad med:** Aspose.OCR for Java 24.11  
+**Författare:** Aspose

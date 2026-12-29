@@ -260,9 +260,9 @@ A: Το Aspose παρέχει ένα REST endpoint για λήψη πακέτω�
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-09-08  
+**Δοκιμή με:** Aspose.OCR 24.10 for .NET  
+**Συγγραφέας:** Aspose  
 
 ```csharp
 // FullDemo.cs – complete, runnable example

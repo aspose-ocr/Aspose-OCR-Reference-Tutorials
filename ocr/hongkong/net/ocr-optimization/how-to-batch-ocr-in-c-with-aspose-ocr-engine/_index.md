@@ -219,9 +219,9 @@ A: Yes, set `ocrEngine.Language = OcrLanguage.Spanish` (or any supported languag
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
-**Author:** Aspose  
+**最後更新：** 2026-09-13  
+**測試環境：** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
+**作者：** Aspose  
 
 ```
 C:\OCR\Input\doc1.tif: The quick brown fox jumps over the laz...

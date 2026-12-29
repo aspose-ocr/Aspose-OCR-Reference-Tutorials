@@ -158,9 +158,9 @@ Fedezze fel az Aspose.OCR for .NET erejét OCR Beállítások oktatóanyagainkka
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-09-08  
+**Tesztelve:** Aspose.OCR for .NET 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

@@ -203,9 +203,9 @@ Aspose.OCR for .NET के साथ, रिमोट URL से इमेज �
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-23  
+**परीक्षित संस्करण:** Aspose.OCR 24.11 for .NET  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

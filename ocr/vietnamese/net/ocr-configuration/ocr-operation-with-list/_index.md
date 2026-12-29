@@ -200,9 +200,9 @@ Chúc mừng! Bạn đã thành công học cách **batch OCR các hình ảnh**
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-23  
+**Kiểm tra với:** Aspose.OCR 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

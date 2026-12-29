@@ -170,9 +170,9 @@ Hai altre domande su OCR, accelerazione GPU o le funzionalità di Aspose? Sentit
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-18  
+**Testato con:** Aspose OCR for Java 24.10  
+**Autore:** Aspose  
 
 ```java
 // Step 1: Create the OCR engine

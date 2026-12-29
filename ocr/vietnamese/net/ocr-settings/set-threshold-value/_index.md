@@ -222,7 +222,7 @@ Chúc mừng bạn đã hoàn thành hướng dẫn toàn diện về Aspose.OCR
 
 ---
 
-**Last Updated:** 2026-06-24  
+**Cập nhật lần cuối:** 2026-06-24  
 **Đã Kiểm Tra Với:** Aspose.OCR cho .NET 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác Giả:** Aspose
 

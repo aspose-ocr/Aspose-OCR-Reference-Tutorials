@@ -184,9 +184,9 @@ Next steps could include reading the license file **asynchronously** for high‑
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-08-28  
+**Probado con:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Preguntas frecuentes
 

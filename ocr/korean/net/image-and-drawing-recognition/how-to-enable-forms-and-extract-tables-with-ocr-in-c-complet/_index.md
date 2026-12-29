@@ -206,9 +206,9 @@ A: 예. 평가판 라이선스는 월 100페이지로 제한되며, 정식 라�
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-09-03  
+**테스트 환경:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
+**작성자:** Aspose  
 
 ```csharp
 using System;

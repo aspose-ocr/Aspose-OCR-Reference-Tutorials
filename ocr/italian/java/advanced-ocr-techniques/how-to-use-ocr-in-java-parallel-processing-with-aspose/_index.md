@@ -240,9 +240,9 @@ R: Sì, una licenza Aspose valida rimuove i limiti di valutazione e abilita le f
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-24  
+**Testato con:** Aspose.OCR 24.10 for Java  
+**Autore:** Aspose  
 
 ```xml
 <!-- pom.xml -->

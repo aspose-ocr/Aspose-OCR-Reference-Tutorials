@@ -263,9 +263,9 @@ Jeśli napotkasz problemy z wykrywaniem, sprawdź, czy obraz jest wyraźny, ma o
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-10-08  
+**Testowano z:** Aspose OCR for Java 24.12  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

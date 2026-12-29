@@ -214,7 +214,7 @@ A continuación, prueba cambiar la imagen de ejemplo por un PDF de factura de va
 
 ---
 
-**Last Updated:** 2026-09-03  
+**Última actualización:** 2026-09-03  
 **Probado con:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
 **Autor:** Aspose  
 

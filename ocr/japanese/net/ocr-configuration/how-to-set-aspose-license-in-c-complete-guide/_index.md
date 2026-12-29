@@ -157,9 +157,9 @@ A: 問題なく動作します。ライセンスは関数自身のアセンブ�
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-09-08  
+**テスト環境:** Aspose.OCR 24.11 for .NET  
+**作者:** Aspose  
 
 ```csharp
 using System;

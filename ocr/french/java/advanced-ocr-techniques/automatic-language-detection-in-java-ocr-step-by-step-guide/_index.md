@@ -255,9 +255,9 @@ Si vous rencontrez des problèmes de détection, vérifiez que l'image est nette
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-10-08  
+**Testé avec :** Aspose OCR for Java 24.12  
+**Auteur :** Aspose  
 
 ```xml
 <dependency>

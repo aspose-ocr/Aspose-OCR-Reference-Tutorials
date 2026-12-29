@@ -257,9 +257,9 @@ Uruchom kod, dostrój **poziom kontrastu** i obserwuj, jak rośnie dokładność
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-30  
+**Testowano z:** Aspose OCR for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -285,9 +285,9 @@ A: बड़े TIFF इमेजेज को चंक्स में प्�
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-12-10  
+**परीक्षित संस्करण:** Aspose.OCR for Java 24.12  
+**लेखक:** Aspose  
 
 ### [Aspose OCR के साथ सर्चेबल PDF बनाएं – चरण‑दर‑चरण गाइड](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
 Aspose OCR का उपयोग करके PDF को सर्चेबल बनाना सीखें, चरण‑दर‑चरण निर्देशों के साथ।

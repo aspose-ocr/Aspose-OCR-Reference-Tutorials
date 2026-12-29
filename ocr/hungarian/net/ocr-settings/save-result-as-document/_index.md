@@ -158,9 +158,9 @@ Csatlakozzon az Aspose.OCR közösséghez a **[Aspose Forum](https://forum.aspos
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-29  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó bemutatók
 

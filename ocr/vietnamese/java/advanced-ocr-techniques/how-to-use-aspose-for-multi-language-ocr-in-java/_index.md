@@ -283,9 +283,9 @@ Hãy thoải mái thử nghiệm, phá vỡ và sau đó sửa lại—đó là 
 
 [cách sử dụng aspose OCR screenshot](/images/aspose-ocr-demo.png)
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-24  
+**Kiểm tra với:** Aspose OCR 24.11 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

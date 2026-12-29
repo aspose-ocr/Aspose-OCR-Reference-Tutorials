@@ -227,9 +227,9 @@ A: Jeder `RecognitionResult` enthält eine `Confidence`‑Eigenschaft (0‑100�
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-17  
+**Getestet mit:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -212,9 +212,9 @@ A: 예—Aspose OCR은 프로덕션 배포에 유효한 라이선스가 필요�
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR 24.10 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-09-18  
+**테스트 환경:** Aspose OCR 24.10 for Java  
+**작성자:** Aspose  
 
 ```xml
 <dependency>

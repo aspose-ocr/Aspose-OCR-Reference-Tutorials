@@ -129,9 +129,9 @@ A: 该库能够轻松处理高达 **500 MB** 的图像；对于更大的文件
 
 ---  
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-05-19  
+**测试环境：** Aspose.OCR 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相关教程
 

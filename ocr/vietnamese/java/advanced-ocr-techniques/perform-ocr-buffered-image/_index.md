@@ -197,9 +197,9 @@ A: Có – bản dùng thử miễn phí có sẵn [tại đây](https://release
 **Câu hỏi 5: Tôi có thể nhận hỗ trợ cộng đồng cho Aspose.OCR ở đâu?**  
 A: Tham gia thảo luận trên [diễn đàn Aspose.OCR](https://forum.aspose.com/c/ocr/16).
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-18  
+**Kiểm tra với:** Aspose.OCR for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ## Các Hướng Dẫn Liên Quan
 

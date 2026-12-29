@@ -269,9 +269,9 @@ A: Nej. Aspose OCR är ett rent Java‑bibliotek; alla inhemska komponenter är 
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-30  
+**Testad med:** Aspose OCR for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

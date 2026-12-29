@@ -235,9 +235,9 @@ Du har lärt dig hur du utför **high resolution ocr** på stora, flerspråkiga 
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-13  
+**Testad med:** Aspose.OCR 24.10 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

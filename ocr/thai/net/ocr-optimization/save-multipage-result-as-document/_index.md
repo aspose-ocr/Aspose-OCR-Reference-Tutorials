@@ -153,6 +153,6 @@ A: ใช่, ไลบรารีทำงานบน .NET runtime ใดก�
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-29  
+**ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
+**ผู้เขียน:** Aspose  

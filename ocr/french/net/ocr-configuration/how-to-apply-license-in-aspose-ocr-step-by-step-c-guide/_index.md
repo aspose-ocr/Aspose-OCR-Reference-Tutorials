@@ -184,9 +184,9 @@ Les prochaines étapes pourraient inclure la lecture du fichier de licence **de 
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-28  
+**Testé avec :** Aspose.OCR 24.11 for .NET  
+**Auteur :** Aspose  
 
 ## Questions fréquentes
 

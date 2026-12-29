@@ -324,9 +324,9 @@ Jika Anda mengalami kendala—mungkin paket bahasa yang hilang atau tata letak y
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.OCR 23.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-04  
+**Diuji Dengan:** Aspose.OCR 23.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

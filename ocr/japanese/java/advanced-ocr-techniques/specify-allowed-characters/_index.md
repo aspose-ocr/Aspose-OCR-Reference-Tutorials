@@ -180,9 +180,9 @@ A: ライブラリはブロック、段落、全ページ認識、言語パッ�
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose  
+**最終更新日:** 2026-05-24  
+**テスト環境:** Aspose.OCR for Java 24.11  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

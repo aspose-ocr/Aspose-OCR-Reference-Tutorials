@@ -117,8 +117,8 @@ Bu adımları izleyerek, artık **how to use Aspose** OCR'yi **extract text imag
 
 ---
 
-**Last Updated:** 2026-01-02  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-01-02  
+**Test Edilen:** Aspose.OCR 24.11 for .NET  
+**Yazar:** Aspose  
 
 ---

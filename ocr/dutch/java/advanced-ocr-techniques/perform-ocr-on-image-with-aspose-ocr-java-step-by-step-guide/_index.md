@@ -249,9 +249,9 @@ Elk van deze uitbreidingen bouwt voort op de kernstappen hierboven, dus je zult 
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose OCR 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-09-23  
+**Getest met:** Aspose OCR 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Veelgestelde vragen
 

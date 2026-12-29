@@ -210,9 +210,9 @@ We hebben een volledige, end‑to‑end oplossing behandeld die **image noise re
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-18  
+**Getest met:** Aspose OCR for Java 23.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

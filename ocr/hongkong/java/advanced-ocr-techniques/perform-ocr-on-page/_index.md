@@ -151,9 +151,9 @@ try {
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR 24.12 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-07-04  
+**測試環境：** Aspose.OCR 24.12 for Java  
+**作者：** Aspose  
 
 ## 相關教學
 

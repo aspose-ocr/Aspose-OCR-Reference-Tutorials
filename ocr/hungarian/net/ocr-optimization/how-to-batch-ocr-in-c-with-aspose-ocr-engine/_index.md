@@ -222,9 +222,9 @@ Készen állsz a következő kihívásra? Próbáld meg kombinálni az OCR szöv
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-09-13  
+**Tesztelve:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
+**Szerző:** Aspose  
 
 ```
 C:\OCR\Input\doc1.tif: The quick brown fox jumps over the laz...

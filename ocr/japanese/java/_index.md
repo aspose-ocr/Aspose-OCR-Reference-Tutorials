@@ -138,9 +138,9 @@ A: 画像を前処理（二値化、ノイズ除去）し、スキューを計�
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**最終更新日:** 2026-07-04  
+**テスト環境:** Aspose.OCR for Java 24.12  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -189,9 +189,9 @@ A: รองรับ, ไลบรารีนี้ปลอดภัยต่
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-19  
+**ทดสอบด้วย:** Aspose.OCR 23.10 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

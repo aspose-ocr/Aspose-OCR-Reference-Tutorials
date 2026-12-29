@@ -200,9 +200,9 @@ A: 前往專屬的 [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) 取得�
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-07-23  
+**測試環境：** Aspose.OCR 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相關教學
 

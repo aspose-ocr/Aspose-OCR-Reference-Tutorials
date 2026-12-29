@@ -207,9 +207,9 @@ Sie wissen jetzt, wie Sie **Text aus Bild** extrahieren, indem Sie benutzerdefin
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-23  
+**Getestet mit:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

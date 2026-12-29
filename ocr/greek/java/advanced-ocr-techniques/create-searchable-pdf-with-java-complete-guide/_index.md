@@ -252,9 +252,9 @@ public class PdfToSearchableDemo {
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-23  
+**Δοκιμή με:** Aspose OCR for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

@@ -134,6 +134,6 @@ A: Да, полностью функциональная **free trial** дост
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-22  
+**Тестировано с:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
+**Автор:** Aspose  

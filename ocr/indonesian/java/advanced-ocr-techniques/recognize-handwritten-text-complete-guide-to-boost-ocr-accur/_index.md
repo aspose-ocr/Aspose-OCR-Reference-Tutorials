@@ -287,9 +287,9 @@ A: A commercial license from the OCR vendor is required for production deploymen
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Example OCR Library 3.2.1 (Java)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-12-13  
+**Diuji Dengan:** Example OCR Library 3.2.1 (Java)  
+**Penulis:** Aspose  
 
 ```java
 config.setAutoRotate(true);

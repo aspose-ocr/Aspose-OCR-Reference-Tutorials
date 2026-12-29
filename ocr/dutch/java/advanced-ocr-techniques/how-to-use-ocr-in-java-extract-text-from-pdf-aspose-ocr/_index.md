@@ -276,9 +276,9 @@ Klaar voor de volgende stap? Probeer de geëxtraheerde tekst te voeden aan Elast
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-10-24  
+**Getest met:** Aspose OCR for Java 24.11  
+**Auteur:** Aspose  
 
 ## Veelgestelde vragen
 

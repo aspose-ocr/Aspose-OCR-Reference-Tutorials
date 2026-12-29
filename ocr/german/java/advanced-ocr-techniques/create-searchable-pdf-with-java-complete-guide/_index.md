@@ -250,9 +250,9 @@ Sie haben nun einen vollständigen, produktionsbereiten Workflow zum **Erstellen
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-23  
+**Getestet mit:** Aspose OCR for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -222,9 +222,9 @@ Bu eklentiler, Aspose OCR ile **how to make searchable pdf**'i Java uygulaman�
 **Q: Aspose OCR olmadan aranabilir metin eklemenin bir yolu var mı?**  
 **A:** Diğer araçlar mevcut, ancak Aspose OCR, **60+ dil** desteği ve harici ikili dosya olmadan en kapsamlı Java API'sini sunar.
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-18  
+**Test Edilen:** Aspose OCR for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

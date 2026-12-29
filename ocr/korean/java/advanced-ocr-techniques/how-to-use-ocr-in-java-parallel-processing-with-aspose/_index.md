@@ -250,9 +250,9 @@ A: 예, 유효한 Aspose 라이선스를 사용하면 평가 제한이 해제되
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-10-24  
+**테스트 환경:** Aspose.OCR 24.10 for Java  
+**작성자:** Aspose  
 
 ```xml
 <!-- pom.xml -->

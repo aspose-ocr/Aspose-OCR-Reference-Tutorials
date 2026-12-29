@@ -133,6 +133,6 @@ Sau khi thực hiện các bước trên, bạn đã biết **cách OCR hình �
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-22  
+**Kiểm tra với:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  

@@ -131,6 +131,6 @@ Postupováním podle výše uvedených kroků nyní víte, **jak provést OCR ob
 
 ---
 
-**Last Updated:** 2026-02-22  
+**Poslední aktualizace:** 2026-02-22  
 **Testováno s:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Autor:** Aspose  

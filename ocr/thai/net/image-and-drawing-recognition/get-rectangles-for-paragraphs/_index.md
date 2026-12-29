@@ -122,6 +122,6 @@ A: ไปที่ [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) เพ�
 
 ---
 
-**Last Updated:** 2025-12-17  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2025-12-17  
+**ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
+**ผู้เขียน:** Aspose  

@@ -249,9 +249,9 @@ Silakan bereksperimen—ganti PNG dengan PDF yang dipindai, aktifkan `setPreserv
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-19  
+**Diuji Dengan:** Aspose OCR 24.11 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

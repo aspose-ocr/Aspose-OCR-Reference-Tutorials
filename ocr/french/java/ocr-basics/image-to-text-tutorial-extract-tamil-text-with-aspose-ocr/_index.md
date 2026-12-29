@@ -250,9 +250,9 @@ Bon codage, et que vos images se transforment toujours en texte recherchable par
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-28  
+**Testé avec :** Aspose OCR for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

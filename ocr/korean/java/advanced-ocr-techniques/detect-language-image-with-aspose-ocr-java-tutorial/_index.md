@@ -306,9 +306,9 @@ Happy coding, and may your OCR pipelines be ever accurate!
 ![언어 감지 이미지 예시](detect-language-image.png "언어 감지 이미지 예시")
 [언어 감지 이미지 예시](detect-language-image.png "언어 감지 이미지 예시")
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-08  
+**테스트 환경:** Aspose OCR for Java 24.10  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

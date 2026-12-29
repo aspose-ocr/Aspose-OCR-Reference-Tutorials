@@ -118,8 +118,8 @@ A lépések követésével most már tudod, hogyan **használhatod az Aspose** O
 
 ---
 
-**Last Updated:** 2026-01-02  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-01-02  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose  
 
 ---

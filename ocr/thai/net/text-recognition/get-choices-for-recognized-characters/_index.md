@@ -199,9 +199,9 @@ Aspose มีโมเดลลิขสิทธิ์หลายแบบ, �
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-12  
+**ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

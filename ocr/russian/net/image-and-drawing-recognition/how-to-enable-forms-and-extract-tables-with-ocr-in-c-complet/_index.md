@@ -217,9 +217,9 @@ class Program
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-09-03  
+**Тестировано с:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
+**Автор:** Aspose  
 
 ```csharp
 using System;

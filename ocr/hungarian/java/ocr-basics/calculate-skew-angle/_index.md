@@ -188,9 +188,9 @@ Most már rendelkezik egy teljes, termelés‑kész recepttel a **how to rotate 
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-19  
+**Tesztelve:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

@@ -269,9 +269,9 @@ A: Nem. Az Aspose OCR egy tisztán Java könyvtár; minden natív komponens a JA
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-10-30  
+**Tesztelve:** Aspose OCR for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

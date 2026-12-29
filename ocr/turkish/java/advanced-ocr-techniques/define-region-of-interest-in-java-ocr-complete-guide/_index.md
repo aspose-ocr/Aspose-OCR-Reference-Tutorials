@@ -189,9 +189,9 @@ Artık **java ocr maven dependency**'yi nasıl ekleyeceğinizi, ilgi bölgesini 
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-12-18  
+**Test Edilen:** Aspose.OCR 24.10 for Java  
+**Yazar:** Aspose  
 
 ```
 ROI text: TOTAL $12.34

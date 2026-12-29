@@ -264,9 +264,9 @@ Redo för nästa steg? Försök att mata OCR‑outputen i en naturlig språkbeha
 
 *Bild alt‑text:* "Diagram som illustrerar hur man aktiverar GPU i Aspose OCR Java‑kod – hur man aktiverar gpu"
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose OCR for Java 23.10  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-10-19  
+**Testad med:** Aspose OCR for Java 23.10  
+**Författare:** Aspose  
 
 ```xml
 <!-- Step 1: Include Aspose OCR for Java -->

@@ -207,9 +207,9 @@ Aspose 提供多種授權模式，包括 **每位開發人員**、**全站** 與
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-08-12  
+**測試環境：** Aspose.OCR 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相關教學
 

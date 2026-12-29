@@ -218,9 +218,9 @@ Prova i passaggi, sperimenta le opzioni di configurazione e vedrai quanto tempo 
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR 24.10 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-18  
+**Testato con:** Aspose OCR 24.10 for Java  
+**Autore:** Aspose  
 
 ```xml
 <dependency>

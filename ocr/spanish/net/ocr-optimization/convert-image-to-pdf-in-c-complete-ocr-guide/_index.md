@@ -281,9 +281,9 @@ Obtén el código, apúntalo a tus propios escaneos y experimenta con filtros o 
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-09-13  
+**Probado con:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

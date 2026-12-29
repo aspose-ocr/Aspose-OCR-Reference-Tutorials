@@ -147,6 +147,6 @@ A: มากกว่า 30 ภาษา รวมถึง English, Spanish, Ch
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2025-12-08  
+**ทดสอบด้วย:** Aspose.OCR for Java 24.11  
+**ผู้เขียน:** Aspose

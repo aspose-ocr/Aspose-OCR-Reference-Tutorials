@@ -172,6 +172,6 @@ Door deze stappen te volgen weet je nu **hoe OCR te gebruiken** in een .NET‑om
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-22  
+**Getest met:** Aspose.OCR for .NET 24.11  
+**Auteur:** Aspose  

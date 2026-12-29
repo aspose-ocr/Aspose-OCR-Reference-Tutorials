@@ -191,9 +191,9 @@ Ahora sabes cómo agregar la **dependencia java ocr maven**, configurar una regi
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-12-18  
+**Probado con:** Aspose.OCR 24.10 for Java  
+**Autor:** Aspose  
 
 ```
 ROI text: TOTAL $12.34

@@ -189,9 +189,9 @@ Bu **aspose ocr java tutorial**'da Aspose.OCR for Java kullanarak **görüntüy�
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-19  
+**Test Edilen:** Aspose.OCR 23.10 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

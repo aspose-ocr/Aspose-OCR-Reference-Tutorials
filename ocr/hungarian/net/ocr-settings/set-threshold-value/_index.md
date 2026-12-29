@@ -222,9 +222,9 @@ Gratulálunk a részletes Aspose.OCR for .NET útmutató befejezéséhez! Felold
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-24  
+**Tesztelve:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

@@ -173,6 +173,6 @@ A lépések követésével most már tudod, **how to use OCR** egy .NET környez
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-02-22  
+**Tesztelve:** Aspose.OCR for .NET 24.11  
+**Szerző:** Aspose  

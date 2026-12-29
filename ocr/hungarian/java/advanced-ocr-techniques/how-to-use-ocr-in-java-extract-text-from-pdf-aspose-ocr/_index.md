@@ -276,9 +276,9 @@ Készen áll a következő lépésre? Próbálja meg az kinyert szöveget az Ela
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-10-24  
+**Tesztelve:** Aspose OCR for Java 24.11  
+**Szerző:** Aspose  
 
 ## Gyakran ismételt kérdések
 

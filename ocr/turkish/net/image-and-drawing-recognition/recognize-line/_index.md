@@ -148,6 +148,6 @@ Bu adımları izleyerek Aspose.OCR for .NET kullanarak **extract text from image
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-22  
+**Test Edilen:** Aspose.OCR 24.12 for .NET  
+**Yazar:** Aspose  

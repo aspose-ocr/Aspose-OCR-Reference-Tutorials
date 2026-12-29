@@ -188,9 +188,9 @@ Je hebt nu een complete, productie‑klare handleiding voor **how to rotate scan
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-19  
+**Getest met:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

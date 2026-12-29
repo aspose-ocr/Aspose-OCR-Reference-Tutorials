@@ -199,9 +199,9 @@ A: हाँ, आप समर्थन प्राप्त कर सकत�
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-24  
+**परीक्षित संस्करण:** Aspose.OCR for Java 23.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

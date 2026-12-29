@@ -186,9 +186,9 @@ In this guide we covered **how to extract text from image** using Aspose.OCR for
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.OCR 23.12 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-12  
+**Testé avec :** Aspose.OCR 23.12 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

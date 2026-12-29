@@ -321,9 +321,9 @@ ocrEngine.getLanguage().setLanguage(Language.Russian);
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.OCR 23.12 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-11-04  
+**ทดสอบด้วย:** Aspose.OCR 23.12 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

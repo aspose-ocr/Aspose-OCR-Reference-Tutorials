@@ -317,9 +317,9 @@ ocrEngine.getLanguage().setLanguage(Language.Russian);
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.OCR 23.12 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-11-04  
+**تم الاختبار مع:** Aspose.OCR 23.12 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

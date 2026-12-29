@@ -231,9 +231,9 @@ Ada pertanyaan atau ingin berbagi penyesuaian Anda? Tinggalkan komentar di bawah
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose OCR for Java 24.9  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-22  
+**Diuji Dengan:** Aspose OCR for Java 24.9  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

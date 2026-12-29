@@ -237,9 +237,9 @@ Nauczyłeś się, jak wykonać **OCR wysokiej rozdzielczości** na dużych, wiel
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-13  
+**Testowano z:** Aspose.OCR 24.10 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -306,9 +306,9 @@ C: Motor görüntü verisini akış olarak işler, bu yüzden GPU belleğini tü
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested with:** Aspose.OCR 23.10 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-08  
+**Test Edilen:** Aspose.OCR 23.10 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

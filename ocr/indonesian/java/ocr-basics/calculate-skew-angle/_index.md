@@ -188,9 +188,9 @@ Anda kini memiliki resep lengkap siap produksi untuk **cara memutar dokumen yang
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-19  
+**Diuji Dengan:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

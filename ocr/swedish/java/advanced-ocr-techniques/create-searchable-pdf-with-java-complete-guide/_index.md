@@ -250,9 +250,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **att skapa sökbara 
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-23  
+**Testad med:** Aspose OCR for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

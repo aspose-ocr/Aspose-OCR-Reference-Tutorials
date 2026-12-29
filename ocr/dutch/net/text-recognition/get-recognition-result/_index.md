@@ -186,9 +186,9 @@ In deze gids hebben we **hoe tekst uit een afbeelding te extraheren** met Aspose
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.OCR 23.12 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-12  
+**Getest met:** Aspose.OCR 23.12 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

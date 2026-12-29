@@ -303,9 +303,9 @@ A: Có, bạn có thể đặt `ocrEngine.Language = Language.English | Language
 **Q: Kích thước ảnh tối đa mà GPU có thể xử lý là bao nhiêu?**  
 A: Engine truyền dữ liệu ảnh theo luồng, vì vậy bạn có thể xử lý ảnh lên tới 10.000 × 10.000 pixel mà không làm cạn bộ nhớ GPU, mặc dù hiệu năng có thể thay đổi.
 
-**Last Updated:** 2026-09-08  
-**Tested with:** Aspose.OCR 23.10 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-08  
+**Kiểm tra với:** Aspose.OCR 23.10 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

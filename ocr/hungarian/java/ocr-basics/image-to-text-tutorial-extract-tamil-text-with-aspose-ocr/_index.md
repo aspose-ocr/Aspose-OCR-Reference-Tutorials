@@ -247,9 +247,9 @@ Kísérletezz a `RecognitionLanguage.TAMIL` más támogatott nyelvekre cserélé
 
 Boldog kódolást, és legyenek a képeid mindig tökéletesen kereshető szöveggé!
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-28  
+**Tesztelve:** Aspose OCR for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó tutorialok
 

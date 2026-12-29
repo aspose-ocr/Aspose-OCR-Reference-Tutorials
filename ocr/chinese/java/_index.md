@@ -138,9 +138,9 @@ A: Pre‑process the image (binarization, noise removal), calculate and correct 
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**最后更新：** 2026-07-04  
+**测试环境：** Aspose.OCR for Java 24.12  
+**作者：** Aspose
 
 ## 相关教程
 

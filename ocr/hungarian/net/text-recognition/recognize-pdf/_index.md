@@ -168,9 +168,9 @@ V: Létrehozhat egy új kereshető PDF-et az OCR szöveg eredeti oldalakra való
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-29  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

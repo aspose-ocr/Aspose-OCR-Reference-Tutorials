@@ -201,9 +201,9 @@ W tym **samouczku Aspose OCR** omówiliśmy, jak **pobrać wybory znaków OCR** 
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-12  
+**Testowano z:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

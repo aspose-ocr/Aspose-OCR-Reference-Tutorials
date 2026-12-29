@@ -130,9 +130,9 @@ A: A biblioteca lida confortavelmente com imagens de até **500 MB**; para arq
 
 ---  
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-05-19  
+**Testado com:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

@@ -130,9 +130,9 @@ OCR motorunuzu yükleyin, istediğiniz ayarları yapılandırın ve `Recognize` 
 
 ---  
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-19  
+**Test Edilen:** Aspose.OCR 24.11 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

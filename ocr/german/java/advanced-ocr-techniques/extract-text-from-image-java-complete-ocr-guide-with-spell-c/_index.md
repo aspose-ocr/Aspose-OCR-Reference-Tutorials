@@ -280,9 +280,9 @@ A: Alle Java 8+ Laufzeiten werden unterstützt, einschließlich Java 11, Jav
 
 Probieren Sie es mit Ihren eigenen Scans aus, passen Sie die DPI an und experimentieren Sie mit Sprachpaketen. Die Leistungsfähigkeit von OCR in Java liegt in Ihren Händen – viel Spaß beim Programmieren!
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-11-17  
+**Getestet mit:** Aspose OCR for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -253,9 +253,9 @@ mvn compile exec:java -Dexec.mainClass=MixedLanguageDemo
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-10-08  
+**تم الاختبار مع:** Aspose OCR for Java 24.12  
+**المؤلف:** Aspose  
 
 ```xml
 <dependency>

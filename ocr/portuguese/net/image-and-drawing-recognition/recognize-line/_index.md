@@ -146,6 +146,6 @@ Seguindo estas etapas, você aprendeu como **extrair texto de imagem** usando As
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-02-22  
+**Testado com:** Aspose.OCR 24.12 for .NET  
+**Autor:** Aspose  

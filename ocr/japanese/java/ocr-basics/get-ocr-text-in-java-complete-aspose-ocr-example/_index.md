@@ -252,9 +252,9 @@ A: はい、Aspose OCR for Java はプラットフォームに依存せず、Doc
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose OCR for Java 23.9  
-**Author:** Aspose
+**最終更新日:** 2026-11-04  
+**テスト環境:** Aspose OCR for Java 23.9  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

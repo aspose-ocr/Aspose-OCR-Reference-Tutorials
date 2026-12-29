@@ -149,6 +149,6 @@ A lépések követésével megtanultad, hogyan **nyerj ki szöveget képfájlokb
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-02-22  
+**Tesztelve:** Aspose.OCR 24.12 for .NET  
+**Szerző:** Aspose  

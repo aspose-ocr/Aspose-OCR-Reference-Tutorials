@@ -128,9 +128,9 @@ A: ライブラリは **500 MB** までの画像を問題なく処理できま
 
 ---  
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-05-19  
+**テスト環境:** Aspose.OCR 24.11 for .NET  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

@@ -254,9 +254,9 @@ mvn compile exec:java -Dexec.mainClass=ExtractTextExample
 
 Καλό κώδικα, και εύχομαι το επόμενο έργο σας να είναι γεμάτο καθαρό, αναζητήσιμο κείμενο!
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-30  
+**Δοκιμή με:** Aspose OCR for Java 24.10  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 - [Απόσπαση Κειμένου Από Εικόνα Java Φόρτωση Εικόνας Για Ocr](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)

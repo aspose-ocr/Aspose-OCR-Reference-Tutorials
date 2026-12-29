@@ -214,9 +214,9 @@ Próbálja ki a lépéseket, kísérletezzen a konfigurációs beállításokkal
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR 24.10 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-09-18  
+**Tesztelve:** Aspose OCR 24.10 for Java  
+**Szerző:** Aspose  
 
 ```xml
 <dependency>

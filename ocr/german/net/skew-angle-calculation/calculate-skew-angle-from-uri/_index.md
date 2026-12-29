@@ -196,9 +196,9 @@ A: Siehe die [documentation](https://reference.aspose.com/ocr/net/) für detaill
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-17  
+**Getestet mit:** Aspose.OCR for .NET 24.11  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

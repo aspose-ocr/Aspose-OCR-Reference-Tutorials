@@ -191,9 +191,9 @@ Neste **aspose ocr java tutorial** você aprendeu como **converter imagem em tex
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-06-19  
+**Testado com:** Aspose.OCR 23.10 for Java  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

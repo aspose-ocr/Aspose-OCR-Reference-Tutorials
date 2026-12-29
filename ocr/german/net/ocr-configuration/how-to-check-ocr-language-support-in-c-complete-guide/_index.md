@@ -264,9 +264,9 @@ Viel Spaß beim Coden, und möge Ihre OCR immer die richtigen Zeichen lesen!
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-09-08  
+**Getestet mit:** Aspose.OCR 24.10 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // FullDemo.cs – complete, runnable example

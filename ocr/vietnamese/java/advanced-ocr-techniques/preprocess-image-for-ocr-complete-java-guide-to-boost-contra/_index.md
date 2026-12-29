@@ -255,9 +255,9 @@ Hãy chạy thử mã, điều chỉnh **mức độ tương phản**, và quan 
 
 *Chúc lập trình vui vẻ, và hy vọng các bản quét của bạn luôn sắc nét!*
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-30  
+**Kiểm tra với:** Aspose OCR for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

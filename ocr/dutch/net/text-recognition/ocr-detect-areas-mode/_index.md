@@ -211,9 +211,9 @@ Door **ocr document mode** en de Detect Areas Mode‑opties onder de knie te kri
 
 ---
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-07  
+**Getest met:** Aspose.OCR 24.11 for .NET  
+**Auteur:** Aspose  
 
 ```csharp
 using System;

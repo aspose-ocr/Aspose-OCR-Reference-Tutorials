@@ -274,9 +274,9 @@ A: Uma licença de avaliação gratuita é suficiente para testes; uma licença 
 
 ---
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-12-07  
+**Testado com:** Aspose.OCR for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

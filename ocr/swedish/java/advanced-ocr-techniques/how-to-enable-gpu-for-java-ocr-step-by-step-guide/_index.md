@@ -245,9 +245,9 @@ A: En kommersiell Aspose OCR‑licens krävs för produktionsutplaceringar; en g
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-11-17  
+**Testad med:** Aspose OCR 24.11 for Java  
+**Författare:** Aspose  
 
 ```xml
 <dependency>

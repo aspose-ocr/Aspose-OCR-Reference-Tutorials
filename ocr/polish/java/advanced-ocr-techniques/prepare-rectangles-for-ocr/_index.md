@@ -151,9 +151,9 @@ Teraz wiesz, jak **recognize page rectangles** z Aspose.OCR dla Javy, skonfiguro
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-04  
+**Testowano z:** Aspose.OCR for Java 24.12  
+**Autor:** Aspose  
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

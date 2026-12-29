@@ -186,9 +186,9 @@ In diesem Leitfaden haben wir behandelt, **wie man Text aus Bild** mit Aspose.OC
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.OCR 23.12 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-12  
+**Getestet mit:** Aspose.OCR 23.12 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

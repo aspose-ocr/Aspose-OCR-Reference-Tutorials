@@ -248,9 +248,9 @@ Każde z tych rozszerzeń opiera się na podstawowych krokach opisanych powyżej
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose OCR 24.12 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-09-23  
+**Testowano z:** Aspose OCR 24.12 for Java  
+**Autor:** Aspose  
 
 ## Najczęściej zadawane pytania
 

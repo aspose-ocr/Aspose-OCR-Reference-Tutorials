@@ -202,9 +202,9 @@ A: Igen, amennyiben a licencfájl be van másolva a konténer képfájlba vagy k
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-09-08  
+**Tesztelve:** Aspose.OCR 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

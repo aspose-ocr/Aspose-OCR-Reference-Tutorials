@@ -267,9 +267,9 @@ Happy coding, and may your OCR always be crystal‑clear!
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 23.8  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-23  
+**Δοκιμή με:** Aspose OCR for Java 23.8  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 - [Εξαγωγή κειμένου από εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)

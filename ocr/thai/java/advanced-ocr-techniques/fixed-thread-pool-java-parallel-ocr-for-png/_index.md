@@ -224,9 +224,9 @@ A: ใช่, เอนจิ้นออกแบบให้เป็น threa
 
 ---
 
-**Last updated:** 2026-12-07  
-**Tested with:** Aspose.OCR 23.9 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-07  
+**ทดสอบด้วย:** Aspose.OCR 23.9 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

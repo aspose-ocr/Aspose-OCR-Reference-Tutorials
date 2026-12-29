@@ -170,6 +170,6 @@ Aprenda a compilar um projeto Java usando Maven e executá‑lo via linha de com
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2025-12-08  
+**Testado com:** Aspose.OCR for Java 24.11  
+**Autor:** Aspose

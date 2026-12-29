@@ -250,9 +250,9 @@ Most már rendelkezik egy teljes, termelés‑kész munkafolyamattal a **kereshe
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-12-23  
+**Tesztelve:** Aspose OCR for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

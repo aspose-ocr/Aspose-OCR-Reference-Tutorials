@@ -151,9 +151,9 @@ Sie haben nun **gelernt, wie man OCR-spezifische Seite Java mit Aspose.OCR durch
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR 24.12 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-04  
+**Getestet mit:** Aspose.OCR 24.12 for Java  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

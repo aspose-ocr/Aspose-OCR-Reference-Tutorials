@@ -200,9 +200,9 @@ A: 커뮤니티와 전문가들의 신속한 지원을 받을 수 있는 [Aspose
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-23  
+**테스트 환경:** Aspose.OCR 24.11 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

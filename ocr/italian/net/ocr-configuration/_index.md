@@ -166,9 +166,9 @@ R: Sì, l'oggetto `OcrResult` fornisce valori di confidenza che puoi ispezionare
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2025-12-21  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose
 
 In conclusione, questi tutorial sulla configurazione OCR offrono una comprensione olistica di Aspose.OCR per .NET. Che tu stia lavorando con immagini di archivio, cartelle, selezione della lingua o elenchi, queste guide dettagliate ti garantiscono di sfruttare tutto il potenziale dell'OCR, elevando le capacità di estrazione del testo della tua applicazione. Immergiti, esplora e sblocca la magia dell'OCR con Aspose.OCR!
 ## Esercitazioni sulla configurazione dell'OCR

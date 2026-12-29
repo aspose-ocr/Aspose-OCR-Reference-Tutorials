@@ -256,9 +256,9 @@ Als je detectie‑problemen ondervindt, controleer dan of de afbeelding duidelij
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-10-08  
+**Getest met:** Aspose OCR for Java 24.12  
+**Auteur:** Aspose  
 
 ```xml
 <dependency>

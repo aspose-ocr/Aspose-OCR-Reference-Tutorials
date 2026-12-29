@@ -133,6 +133,6 @@ Door de bovenstaande stappen te volgen, weet u nu **hoe een afbeelding OCR'en** 
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-22  
+**Getest met:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
+**Auteur:** Aspose  

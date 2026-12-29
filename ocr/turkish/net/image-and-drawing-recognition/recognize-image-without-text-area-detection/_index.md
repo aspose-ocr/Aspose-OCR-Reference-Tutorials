@@ -162,6 +162,6 @@ Bu adımları izleyerek artık .NET ortamında **how to use OCR** ve **extract t
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-22  
+**Test Edilen:** Aspose.OCR for .NET 24.11  
+**Yazar:** Aspose  

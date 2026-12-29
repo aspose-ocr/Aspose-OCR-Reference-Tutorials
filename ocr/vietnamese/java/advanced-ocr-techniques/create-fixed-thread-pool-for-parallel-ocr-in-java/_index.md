@@ -216,9 +216,9 @@ A: Mẫu này được biên dịch và chạy trên Aspose OCR for Java 23.10
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose OCR for Java 23.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-12-18  
+**Kiểm tra với:** Aspose OCR for Java 23.10  
+**Tác giả:** Aspose  
 
 ```java
 import com.aspose.ocr.*;

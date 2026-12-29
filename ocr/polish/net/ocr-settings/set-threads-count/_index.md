@@ -121,6 +121,6 @@ Ustawienie **liczby wątków** to prosty, a jednocześnie potężny sposób na *
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-29  
+**Testowano z:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  

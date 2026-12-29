@@ -156,9 +156,9 @@ A: Nej – behandla `.lic`‑filen som en hemlighet. Håll den utanför versions
 **Q: Hur påverkar denna metod Azure Functions eller serverlösa distributioner?**  
 A: Den fungerar felfritt eftersom licensen laddas från funktionens egen assembly, vilket eliminerar filsystem‑beroenden.
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-09-08  
+**Testad med:** Aspose.OCR 24.11 for .NET  
+**Författare:** Aspose  
 
 ```csharp
 using System;

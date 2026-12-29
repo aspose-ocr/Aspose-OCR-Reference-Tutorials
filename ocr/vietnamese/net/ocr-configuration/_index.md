@@ -166,8 +166,8 @@ A: Có, đối tượng `OcrResult` cung cấp các giá trị confidence mà b�
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-21  
+**Kiểm tra với:** Aspose.OCR 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ---

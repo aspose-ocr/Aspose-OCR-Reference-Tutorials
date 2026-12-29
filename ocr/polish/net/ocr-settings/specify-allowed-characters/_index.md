@@ -191,9 +191,9 @@ Postępując zgodnie z tymi krokami, nauczyłeś się **jak poprawić OCR** dok�
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-24  
+**Testowano z:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

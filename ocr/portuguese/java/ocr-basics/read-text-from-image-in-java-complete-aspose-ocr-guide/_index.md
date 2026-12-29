@@ -195,9 +195,9 @@ Tem perguntas, cenários de casos extremos ou dicas para compartilhar? Deixe um 
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-11-04  
+**Testado com:** Aspose OCR for Java 24.11  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.ocr.*;

@@ -266,9 +266,9 @@ Selamat coding, semoga OCR Anda selalu membaca karakter yang tepat!
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-08  
+**Diuji Dengan:** Aspose.OCR 24.10 for .NET  
+**Penulis:** Aspose  
 
 ```csharp
 // FullDemo.cs – complete, runnable example

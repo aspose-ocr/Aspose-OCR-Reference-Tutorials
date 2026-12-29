@@ -188,9 +188,9 @@ Sie haben nun ein vollständiges, produktionsreifes Rezept für **how to rotate 
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-19  
+**Getestet mit:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

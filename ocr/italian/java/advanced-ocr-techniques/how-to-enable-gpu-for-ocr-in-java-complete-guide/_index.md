@@ -234,9 +234,9 @@ I log mostreranno se i kernel CUDA nativi sono stati caricati correttamente.
 
 ---
 
-**Last updated:** 2026-10-08  
-**Tested with:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-08  
+**Testato con:** Aspose OCR for Java 23.10  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
