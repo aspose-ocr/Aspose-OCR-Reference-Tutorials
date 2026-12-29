@@ -36,7 +36,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -155,8 +155,6 @@ for (Rectangle r : rectResult) {
 
 ### Adım 5: Metin Alanlarıyla Dikdörtgenleri Alın
 Her paragraf (veya diğer alan tipleri) için sınırlayıcı dikdörtgenleri alın. Bu adım, algılanan metin bloklarını tam olarak çevreleyen `Rectangle` nesnelerinin bir koleksiyonunu döndürür; böylece bireysel bölümleri vurgulayabilir veya daha ileri işlem yapabilirsiniz.
-
-CODE_BLOCK_PLACEHOLDER_5_END
 
 ## Yaygın Sorunlar ve Sorun Giderme
 

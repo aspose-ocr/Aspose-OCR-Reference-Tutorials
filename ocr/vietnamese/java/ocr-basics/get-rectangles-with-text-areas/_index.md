@@ -38,7 +38,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -159,8 +159,6 @@ for (Rectangle r : rectResult) {
 
 ### Bước 5: Lấy Các Hình Chữ Nhật với Các Vùng Văn Bản
 Lấy các hình chữ nhật bao quanh mỗi đoạn (hoặc các loại vùng khác). Bước này trả về một tập hợp các đối tượng `Rectangle` bao quanh chính xác các khối văn bản được phát hiện, cho phép bạn làm nổi bật hoặc xử lý tiếp các phần riêng lẻ.
-
-CODE_BLOCK_PLACEHOLDER_5_END
 
 ## Các vấn đề thường gặp & Khắc phục
 

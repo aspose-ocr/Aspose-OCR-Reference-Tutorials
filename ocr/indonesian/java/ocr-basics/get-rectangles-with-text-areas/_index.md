@@ -38,7 +38,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -159,8 +159,6 @@ for (Rectangle r : rectResult) {
 
 ### Langkah 5: Dapatkan Persegi Panjang dengan Area Teks
 Ambil persegi panjang pembatas untuk setiap paragraf (atau tipe area lainnya). Langkah ini mengembalikan koleksi objek `Rectangle` yang secara tepat melingkupi blok teks yang terdeteksi, memungkinkan Anda menyorot atau memproses lebih lanjut bagian‑bagian individual.
-
-CODE_BLOCK_PLACEHOLDER_5_END
 
 ## Masalah Umum & Pemecahan Masalah
 

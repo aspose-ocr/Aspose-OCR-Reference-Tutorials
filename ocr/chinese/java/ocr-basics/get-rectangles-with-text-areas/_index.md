@@ -36,7 +36,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -155,8 +155,6 @@ for (Rectangle r : rectResult) {
 
 ### 步骤 5：获取带有文本区域的矩形
 检索每个段落（或其他区域类型）的边界矩形。此步骤返回 `Rectangle` 对象的集合，精确包围检测到的文本块，使您能够突出显示或进一步处理各个部分。
-
-CODE_BLOCK_PLACEHOLDER_5_END
 
 ## 常见问题与故障排除
 
