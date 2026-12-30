@@ -29,6 +29,9 @@ Utforska funktionerna i Aspose.OCR för .NET och förvandla hur du hanterar text
 
 Släpp loss den fulla potentialen hos Aspose.OCR för .NET genom att lära dig hur du enkelt får OCR-resultat i JSON-format. Denna steg-för-steg-guide säkerställer en smidig resa mot att förbättra din bildigenkänningskapacitet. Öka din applikations effektivitet med Aspose.OCRs robusta funktioner och branschledande teknik.
 
+### [How to recognize text from image in C# with Aspose.OCR](./how-to-recognize-text-from-image-in-c-with-aspose-ocr/)
+
+
 ### [Konvertera bild till JSON med Aspose OCR – Komplett C#-guide](./convert-image-to-json-with-aspose-ocr-complete-c-guide/)
 Lär dig steg-för-steg hur du konverterar en bild till JSON med Aspose OCR i C# för en komplett lösning.
 ### [Hur man konverterar en OCR-bild till JSON i C# med Aspose.OCR](./how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/)

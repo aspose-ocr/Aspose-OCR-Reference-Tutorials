@@ -43,6 +43,9 @@ Esplora le complessità del riconoscimento delle tabelle nel riconoscimento dell
 
 Pronto a rivoluzionare le tue applicazioni .NET? Immergiti nei nostri tutorial sul riconoscimento del testo e sfrutta la potenza di Aspose.OCR per un riconoscimento del testo accurato ed efficiente nelle immagini. Scaricalo ora e intraprendi un viaggio verso funzionalità OCR avanzate.
 ## Tutorial sul riconoscimento del testo
+### [How to recognize text from image in C# with Aspose.OCR](./how-to-recognize-text-from-image-in-c-with-aspose-ocr/)
+
+
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
