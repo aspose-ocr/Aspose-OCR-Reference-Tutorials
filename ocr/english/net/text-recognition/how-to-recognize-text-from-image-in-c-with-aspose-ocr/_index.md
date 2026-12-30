@@ -67,7 +67,7 @@ tags:
 - Aspose.OCR
 - C#
 - OCR
-title: Recognize text from an image in C# with Aspose.OCR
+title: Extract and recognize text from an image in C# using Aspose.OCR
 url: /net/text-recognition/how-to-recognize-text-from-image-in-c-with-aspose-ocr/
 ---
 
