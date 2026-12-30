@@ -67,11 +67,11 @@ tags:
 - Aspose.OCR
 - C#
 - OCR
-title: How to use Aspose.OCR API to recognize text from image in C#
+title: Recognize text from an image in C# with Aspose.OCR
 url: /net/text-recognition/how-to-recognize-text-from-image-in-c-with-aspose-ocr/
 ---
 
-# How to use Aspose.OCR API to recognize text from image in C#
+# Recognize text from an image in C# with Aspose.OCR
 
 If you need to **recognize text from image in C#**, this tutorial shows a ready‑to‑run solution. Using Aspose.OCR you can extract text from jpg files, convert image to text, automatically download language data, and set the OCR language with just a few lines of code.
 
