@@ -67,15 +67,11 @@ tags:
 - Aspose.OCR
 - C#
 - OCR
-title: How to recognize text from image in C# with Aspose.OCR
+title: How to use Aspose.OCR API to recognize text from image in C#
 url: /net/text-recognition/how-to-recognize-text-from-image-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-# How to recognize text from image in C# with Aspose.OCR
+# How to use Aspose.OCR API to recognize text from image in C#
 
 If you need to **recognize text from image in C#**, this tutorial shows a ready‑to‑run solution. Using Aspose.OCR you can extract text from jpg files, convert image to text, automatically download language data, and set the OCR language with just a few lines of code.
 
@@ -268,17 +264,10 @@ You now know how to **recognize text from image in C#** using Aspose.OCR. The tu
 
 Happy coding, and enjoy turning images into searchable text!
 
+## What should you learn next?
 
-## What Should You Learn Next?
-
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to download OCR language and extract text from an image](/ocr/english/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/)
 - [recognize text from image in C# using Aspose OCR – Complete Guide](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr-complete-gui/)
 - [recognize arabic text from image – Complete C# Guide Using Aspose OCR](/ocr/english/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
