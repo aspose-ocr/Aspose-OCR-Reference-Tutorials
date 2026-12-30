@@ -1,0 +1,7 @@
+Title: How to recognize text from image in C# with Aspose.OCR
+Slug: how-to-recognize-text-from-image-in-c-with-aspose-ocr
+Category: text-recognition
+ProcessedDate: 2026-12-30T07:56:00.084364
+SourceRepo: AI Search API
+Keywords: recognize text from image, extract text from jpg, convert image to text, download language data, set ocr language
+PRNumber: 283
