@@ -37,6 +37,9 @@ La eficiencia es clave en las aplicaciones .NET y Aspose.OCR está aquí para ay
 
 Libere el potencial del OCR en .NET con Aspose.OCR. Extraiga texto de archivos PDF sin esfuerzo e intégrelo perfectamente en sus aplicaciones. Este tutorial proporciona una guía completa para reconocer texto en archivos PDF, garantizando una experiencia de integración perfecta y eficiente.
 
+### [How to recognize text from image in C# with Aspose.OCR](./how-to-recognize-text-from-image-in-c-with-aspose-ocr/)
+
+
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 
 

@@ -42,6 +42,9 @@ Buka potensi OCR di .NET dengan Aspose.OCR. Ekstrak teks dari PDF dengan mudah d
 Jelajahi kompleksitas pengenalan tabel dalam pengenalan gambar OCR dengan Aspose.OCR untuk .NET. Panduan komprehensif kami memberdayakan Anda untuk membuka potensi penuh Aspose.OCR, memastikan pengenalan tabel yang akurat dan efisien dalam aplikasi Anda. Tingkatkan proyek Anda dengan solusi OCR terdepan di industri.
 
 ## Tutorial Pengenalan Teks
+### [How to recognize text from image in C# with Aspose.OCR](./how-to-recognize-text-from-image-in-c-with-aspose-ocr/)
+
+
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 

@@ -143,6 +143,8 @@ C# 콘솔 애플리케이션에서 로거를 설정하고 OCR 텍스트의 맞�
 ### [C#에서 PNG 이미지에 OCR 수행하는 방법](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 C#와 Aspose.OCR을 사용해 PNG 이미지에서 텍스트를 인식하는 단계별 가이드입니다.
 
+### [C#에서 Aspose.OCR로 이미지에서 텍스트 인식하는 방법](./how-to-recognize-text-from-image-in-c-with-aspose-ocr/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

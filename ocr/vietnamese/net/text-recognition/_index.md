@@ -102,7 +102,6 @@ Khám phá cách sử dụng Aspose.OCR trong .NET để nhận dạng tiếng H
 ### [Tạo PDF có thể tìm kiếm trong C# – Chuyển TIFF sang PDF](./create-searchable-pdf-in-c-convert-tiff-to-pdf/)
 Hướng dẫn từng bước sử dụng Aspose.OCR để chuyển tệp TIFF thành PDF có thể tìm kiếm trong C#.
 
-
 ### [Nhận dạng văn bản từ hình ảnh với Aspose OCR – Hướng dẫn đầy đủ C#](./recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
 Hướng dẫn chi tiết cách sử dụng Aspose OCR trong C# để nhận dạng văn bản từ hình ảnh, cung cấp các bước thực hiện đầy đủ.
 ### [Nhận dạng văn bản Hindi từ hình ảnh – Chuyển đổi sang ePub với Aspose OCR (C#)](./recognize-hindi-text-from-images-convert-to-epub-with-aspose/)
@@ -435,3 +434,8 @@ Học cách thực hiện OCR bất đồng bộ trong C# để trích xuất v�
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
+
+### Thêm mục mới
+
+```markdown
+### [Cách nhận dạng văn bản từ hình ảnh trong C# với Aspose.OCR](./how-to-recognize-text-from-image-in-c-with-aspose-ocr/)
