@@ -254,7 +254,7 @@ Zapisz ten plik jako `MixedLangDemo.java`, skompiluj poleceniem `javac MixedLang
 
 ## Częste pytania i rozwiązywanie problemów
 
-**Q: Co jeśli **żadne** języki nie zostaną wykryte?**  
+**Q: Co jeśli żadne języki nie zostaną wykryte?**  
 A: Zweryfikuj, czy obraz zawiera wyraźny, o wysokim kontraście tekst. Możesz także zwiększyć `setMaxDetectedLanguages` do wyższej liczby, ale pamiętaj, że czas wykrywania rośnie liniowo.
 
 **Q: Czy mogę ograniczyć wykrywanie do określonego zestawu języków?**  

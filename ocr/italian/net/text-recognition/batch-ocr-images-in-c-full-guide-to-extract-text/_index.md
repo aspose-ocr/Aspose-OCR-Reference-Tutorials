@@ -146,7 +146,7 @@ Ora puoi inviare questi file a un indice di ricerca, eseguire analisi del sentim
 **Q: Does this work on Linux?**  
 A: Absolutely. Aspose.OCR è cross‑platform, e le API `System.IO` usate qui sono indipendenti dal sistema operativo. Basta adeguare i percorsi delle cartelle (`/home/user/images`).
 
-**Q: What if I need to **read files from directory** recursively?**  
+**Q: What if I need to read files from directory recursively?**  
 A: Cambia `SearchOption.TopDirectoryOnly` in `SearchOption.AllDirectories`. Fai attenzione ai problemi di permessi nelle cartelle più profonde.
 
 **Q: How accurate is the OCR?**  

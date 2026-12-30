@@ -201,7 +201,7 @@ public class AsposeOcrDemo {
 **Q: Aspose OCR は PDF ファイルで動作しますか？**  
 A: はい。`ocrEngine.recognizePdf("file.pdf", pageNumber)` を使用して PDF ページを画像として渡すことができます。API は同じ `OcrResult` オブジェクトを返します。
 
-**Q: ファイルではなく **画像からテキストを認識** ストリームが必要な場合はどうすればよいですか？**  
+**Q: ファイルではなく 画像からテキストを認識 ストリームが必要な場合はどうすればよいですか？**  
 A: `ocrEngine.recognizeImage(InputStream)` を使用します—ウェブアップロードやクラウドストレージのブロブに最適です。
 
 **Q: これを Android で実行できますか？**  

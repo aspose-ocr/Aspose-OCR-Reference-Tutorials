@@ -238,7 +238,7 @@ A: Ano, pokud máte GPU kompatibilní s Metal a odpovídající binární soubor
 **Q: Můžu použít zdarma Community Edition?**  
 A: Community Edition zahrnuje pouze CPU inference. Pro odemknutí GPU potřebujete licencovanou verzi (nebo trial, který zahrnuje podporu GPU).
 
-**Q: Co když potřebuji **rozpoznat text z fotografie** v jiném jazyce než angličtině?**  
+**Q: Co když potřebuji rozpoznat text z fotografie v jiném jazyce než angličtině?**  
 A: Zavolejte `ocrEngine.getConfig().setLanguage("spa")` pro španělštinu, `"fra"` pro francouzštinu atd. Jazykové balíčky jsou součástí knihovny.
 
 **Q: Existuje způsob, jak získat skóre důvěry pro každé slovo?**  

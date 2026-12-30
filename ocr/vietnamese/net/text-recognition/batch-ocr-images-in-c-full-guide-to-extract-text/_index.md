@@ -146,7 +146,7 @@ Bây giờ bạn có thể đưa các file này vào một chỉ mục tìm ki�
 **Q: Does this work on Linux?**  
 A: Absolutely. Aspose.OCR là cross‑platform, và các API `System.IO` được dùng ở đây không phụ thuộc vào hệ điều hành. Chỉ cần điều chỉnh đường dẫn thư mục (`/home/user/images`).
 
-**Q: What if I need to **read files from directory** recursively?**  
+**Q: What if I need to read files from directory recursively?**  
 A: Thay `SearchOption.TopDirectoryOnly` bằng `SearchOption.AllDirectories`. Hãy chú ý tới vấn đề quyền truy cập trong các thư mục sâu hơn.
 
 **Q: How accurate is the OCR?**  

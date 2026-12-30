@@ -241,7 +241,7 @@ A: Tak, pod warunkiem posiadania GPU kompatybilnego z Metal oraz odpowiedniej we
 **Q: Czy mogę używać darmowej edycji Community Edition?**  
 A: Edycja Community Edition zawiera jedynie wnioskowanie CPU. Aby odblokować GPU, potrzebna jest licencjonowana wersja (lub wersja próbna zawierająca wsparcie GPU).
 
-**Q: Co zrobić, jeśli muszę **rozpoznawać tekst ze zdjęcia** w języku innym niż angielski?**  
+**Q: Co zrobić, jeśli muszę rozpoznawać tekst ze zdjęcia w języku innym niż angielski?**  
 A: Wywołaj `ocrEngine.getConfig().setLanguage("spa")` dla hiszpańskiego, `"fra"` dla francuskiego itd. Pakiety językowe są dołączone do biblioteki.
 
 **Q: Czy istnieje sposób, aby uzyskać wyniki pewności dla każdego słowa?**  

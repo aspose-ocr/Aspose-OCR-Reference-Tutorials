@@ -237,7 +237,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 
 ## 常见问题  
 
-**Q: 我可以用它来**extract text from tiff**包含多页的文件吗？**  
+**Q: 我可以用它来extract text from tiff包含多页的文件吗？**  
 A: 可以。 在循环中使用 `new OcrImage("file.tif", pageIndex)` 加载每一页，然后将结果拼接即可。  
 
 **Q: 如果没有 GPU 怎么办？**  

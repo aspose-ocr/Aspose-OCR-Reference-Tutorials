@@ -233,7 +233,7 @@ Pokud OCR engine nedokáže najít GPU, uvidíte varování v konzoli, ale progr
 
 ## Často kladené otázky  
 
-**Q: Můžu toto použít k **extrahování textu z TIFF** souborů, které obsahují více stránek?**  
+**Q: Můžu toto použít k extrahování textu z TIFF souborů, které obsahují více stránek?**  
 A: Ano. Načtěte každou stránku pomocí `new OcrImage("file.tif", pageIndex)` uvnitř smyčky a poté výsledky spojte.
 
 **Q: Co když nemám GPU?**  

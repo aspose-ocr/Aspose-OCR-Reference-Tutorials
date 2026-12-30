@@ -202,7 +202,7 @@ Kör programmet, så ser du den extraherade texten skriven till konsolen, följt
 **Q: Fungerar Aspose OCR på PDF‑filer?**  
 A: Ja. Du kan mata in en PDF‑sida som en bild med `ocrEngine.recognizePdf("file.pdf", pageNumber)`. API‑et returnerar samma `OcrResult`‑objekt.
 
-**Q: Vad händer om jag behöver **igenkänna text från bild**‑strömmar istället för filer?**  
+**Q: Vad händer om jag behöver igenkänna text från bild‑strömmar istället för filer?**  
 A: Använd `ocrEngine.recognizeImage(InputStream)`—perfekt för webbuppladdningar eller molnlagrings‑blobs.
 
 **Q: Kan jag köra detta på Android?**  

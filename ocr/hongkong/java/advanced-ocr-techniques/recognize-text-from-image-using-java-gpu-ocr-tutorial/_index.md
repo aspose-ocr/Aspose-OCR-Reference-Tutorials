@@ -237,7 +237,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 
 ## 常見問答  
 
-**Q: 我可以用它 **extract text from tiff** 含有多頁的檔案嗎？**  
+**Q: 我可以用它 extract text from tiff 含有多頁的檔案嗎？**  
 A: 可以。於迴圈中使用 `new OcrImage("file.tif", pageIndex)` 逐頁載入，然後把結果串接起來。
 
 **Q: 若沒有 GPU 該怎麼辦？**  

@@ -228,7 +228,7 @@ A: Ja, solange Sie eine Metal‑kompatible GPU und das passende Aspose OCR‑Bin
 **Q: Kann ich die kostenlose Community‑Edition verwenden?**  
 A: Die Community‑Edition enthält nur CPU‑Inference. Um GPU zu nutzen, benötigen Sie eine lizenzierte Version (oder eine Testversion, die GPU‑Unterstützung beinhaltet).
 
-**Q: Was, wenn ich **Text aus Foto** in einer anderen Sprache als Englisch erkennen muss?**  
+**Q: Was, wenn ich Text aus Foto in einer anderen Sprache als Englisch erkennen muss?**  
 A: Rufen Sie `ocrEngine.getConfig().setLanguage("spa")` für Spanisch, `"fra"` für Französisch usw. Sprachpakete sind mit der Bibliothek gebündelt.
 
 **Q: Gibt es eine Möglichkeit, Vertrauenswerte für jedes Wort zu erhalten?**  

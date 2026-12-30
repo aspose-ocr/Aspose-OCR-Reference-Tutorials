@@ -239,7 +239,7 @@ Jeśli silnik OCR nie znajdzie GPU, zobaczysz ostrzeżenie w konsoli, ale progra
 
 ## Najczęściej zadawane pytania  
 
-**Q: Czy mogę używać tego do **extract text from tiff** plików zawierających wiele stron?**  
+**Q: Czy mogę używać tego do extract text from tiff plików zawierających wiele stron?**  
 A: Tak. Wczytaj każdą stronę za pomocą `new OcrImage("file.tif", pageIndex)` w pętli, a następnie połącz wyniki.
 
 **Q: Co jeśli nie mam GPU?**  

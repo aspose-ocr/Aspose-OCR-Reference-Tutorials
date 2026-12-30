@@ -244,7 +244,7 @@ A: Yes, as long as you have a Metal‑compatible GPU and the appropriate Aspose 
 **Q: Can I use the free Community Edition?**  
 A: The Community Edition includes CPU‑only inference. To unlock GPU you need a licensed version (or a trial that includes GPU support).
 
-**Q: What if I need to **recognize text from photo** in a language other than English?**  
+**Q: What if I need to recognize text from photo in a language other than English?**  
 A: Call `ocrEngine.getConfig().setLanguage("spa")` for Spanish, `"fra"` for French, etc. Language packs are bundled with the library.
 
 **Q: Is there a way to get confidence scores for each word?**  

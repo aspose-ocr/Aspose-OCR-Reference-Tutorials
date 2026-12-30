@@ -238,7 +238,7 @@ Se o motor OCR não conseguir localizar a GPU, você verá um aviso no console, 
 
 ## Perguntas frequentes  
 
-**Q: Posso usar isso para **extrair texto de tiff** de arquivos que contêm várias páginas?**  
+**Q: Posso usar isso para extrair texto de tiff de arquivos que contêm várias páginas?**  
 A: Sim. Carregue cada página com `new OcrImage("file.tif", pageIndex)` dentro de um loop, então concatene os resultados.
 
 **Q: E se eu não tiver uma GPU?**  

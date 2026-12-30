@@ -241,7 +241,7 @@ A: Sim, desde que você tenha uma GPU compatível com Metal e o binário Aspose 
 **Q: Posso usar a edição Community gratuita?**  
 A: A Community Edition inclui inferência apenas CPU. Para desbloquear a GPU, você precisa de uma versão licenciada (ou de um trial que inclua suporte a GPU).
 
-**Q: E se eu precisar **reconhecer texto de foto** em um idioma diferente do inglês?**  
+**Q: E se eu precisar reconhecer texto de foto em um idioma diferente do inglês?**  
 A: Chame `ocrEngine.getConfig().setLanguage("spa")` para espanhol, `"fra"` para francês, etc. Os pacotes de idioma vêm incluídos na biblioteca.
 
 **Q: Existe uma forma de obter pontuações de confiança para cada palavra?**  

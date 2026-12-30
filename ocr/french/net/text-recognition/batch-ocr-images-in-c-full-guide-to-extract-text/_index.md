@@ -146,7 +146,7 @@ Vous pouvez maintenant injecter ces fichiers dans un index de recherche, exécut
 **Q : Cela fonctionne-t-il sous Linux ?**  
 R : Absolument. Aspose.OCR est multiplateforme, et les API `System.IO` utilisées ici sont indépendantes du système d'exploitation. Il suffit d'ajuster les chemins de dossiers (`/home/user/images`).
 
-**Q : Et si je dois **read files from directory** de façon récursive ?**  
+**Q : Et si je dois read files from directory de façon récursive ?**  
 R : Changez `SearchOption.TopDirectoryOnly` en `SearchOption.AllDirectories`. Soyez attentif aux problèmes d'autorisations dans les dossiers plus profonds.
 
 **Q : Quelle est la précision de l'OCR ?**  

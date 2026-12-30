@@ -146,7 +146,7 @@ Thank you for your business!
 **Q: क्या यह Linux पर काम करता है?**  
 A: बिल्कुल। Aspose.OCR क्रॉस‑प्लेटफ़ॉर्म है, और यहाँ उपयोग किए गए `System.IO` API OS‑अग्नॉस्टिक हैं। केवल फ़ोल्डर पाथ को समायोजित करें (`/home/user/images`)।
 
-**Q: अगर मुझे **read files from directory** को रेकर्सिवली चाहिए तो?**  
+**Q: अगर मुझे read files from directory को रेकर्सिवली चाहिए तो?**  
 A: `SearchOption.TopDirectoryOnly` को `SearchOption.AllDirectories` में बदलें। गहरे फ़ोल्डरों में अनुमति समस्याओं का ध्यान रखें।
 
 **Q: OCR की सटीकता कितनी है?**  

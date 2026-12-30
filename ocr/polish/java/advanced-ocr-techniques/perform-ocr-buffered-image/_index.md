@@ -171,10 +171,10 @@ Wczytaj obraz do `BufferedImage` używając `ImageIO.read(File)`. Ta metoda obs�
 
 ## FAQ – szybkie odniesienie do samouczka Java OCR
 
-**Q: Jaki jest najłatwiejszy sposób, aby rozpocząć **java ocr tutorial**?**  
+**Q: Jaki jest najłatwiejszy sposób, aby rozpocząć java ocr tutorial?**  
 A: Zainstaluj JDK, dodaj plik JAR Aspose.OCR do swojego projektu i postępuj zgodnie z trójstopniowym wzorcem kodu przedstawionym powyżej.
 
-**Q: Czy mogę użyć tego podejścia do **przetwarzania zeskanowanych dokumentów** hurtowo?**  
+**Q: Czy mogę użyć tego podejścia do przetwarzania zeskanowanych dokumentów hurtowo?**  
 A: Tak. Iteruj po plikach w katalogu, ponownie używaj tej samej instancji `AsposeOCR` i zbieraj wyniki.
 
 **Q: Czy muszę ustawiać język dla tekstu angielskiego?**  

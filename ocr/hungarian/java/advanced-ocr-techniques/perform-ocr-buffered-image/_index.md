@@ -188,10 +188,10 @@ A: Csatlakozzon a [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) beszélg
 
 ## GYIK – Gyors referencia a Java OCR oktatóanyaghoz
 
-**Q: Mi a legegyszerűbb módja egy **java ocr tutorial** elindításának?**  
+**Q: Mi a legegyszerűbb módja egy java ocr tutorial elindításának?**  
 A: Telepítse a JDK‑t, adja hozzá az Aspose.OCR JAR‑t a projektjéhez, és kövesse a fent bemutatott háromlépéses kódmintát.
 
-**Q: Használhatom ezt a megközelítést **process scanned documents** tömegesen?**  
+**Q: Használhatom ezt a megközelítést process scanned documents tömegesen?**  
 A: Igen. Iteráljon a könyvtárban lévő fájlokon, használja ugyanazt az `AsposeOCR` példányt, és gyűjtse össze az eredményeket.
 
 **Q: Szükséges-e nyelvet beállítani angol szöveghez?**  

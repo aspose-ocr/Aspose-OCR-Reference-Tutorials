@@ -146,7 +146,7 @@ Du kan nu mata in dessa filer i ett sökindex, köra sentimentanalys, eller helt
 **Q: Fungerar detta på Linux?**  
 A: Absolut. Aspose.OCR är plattformsoberoende, och `System.IO`‑API:erna som används här är OS‑agnostiska. Justera bara sökvägarna (`/home/user/images`).
 
-**Q: Vad händer om jag behöver **read files from directory** rekursivt?**  
+**Q: Vad händer om jag behöver read files from directory rekursivt?**  
 A: Ändra `SearchOption.TopDirectoryOnly` till `SearchOption.AllDirectories`. Var medveten om behörighetsproblem i djupare mappar.
 
 **Q: Hur exakt är OCR?**  

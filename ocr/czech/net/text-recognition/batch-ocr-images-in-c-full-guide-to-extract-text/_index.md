@@ -146,7 +146,7 @@ Nyní můžete tyto soubory předat do vyhledávacího indexu, spustit analýzu 
 **Q: Funguje to na Linuxu?**  
 A: Rozhodně. Aspose.OCR je multiplatformní a použité API `System.IO` jsou nezávislé na OS. Stačí upravit cesty ke složkám (`/home/user/images`).
 
-**Q: Co když potřebuji **číst soubory ze složky** rekurzivně?**  
+**Q: Co když potřebuji číst soubory ze složky rekurzivně?**  
 A: Změňte `SearchOption.TopDirectoryOnly` na `SearchOption.AllDirectories`. Buďte opatrní na problémy s oprávněními v hlubších složkách.
 
 **Q: Jaká je přesnost OCR?**  

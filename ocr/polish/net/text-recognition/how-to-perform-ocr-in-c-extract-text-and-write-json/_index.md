@@ -200,7 +200,7 @@ Wszystkie te rozszerzenia podążają za tym samym wzorcem **how to perform OCR*
 **Q: Czy to działa z JPG lub TIFF?**  
 A: Zdecydowanie tak. `ImageStream.FromFile` automatycznie wykrywa format, więc możesz zamienić PNG na dowolny obsługiwany obraz rastrowy.
 
-**Q: Co zrobić, jeśli muszę **extract text from a PDF**?**  
+**Q: Co zrobić, jeśli muszę extract text from a PDF?**  
 A: Najpierw skonwertuj każdą stronę PDF na obraz (np. przy użyciu `Aspose.PDF`), a następnie podaj PNG do przepływu OCR opisanego tutaj.
 
 **Q: Czy mogę otrzymać wynik OCR jako XML zamiast JSON?**  

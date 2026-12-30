@@ -118,7 +118,7 @@ Aspose OCR 提供高準確度與廣泛的語言支援。它能在 8 核心伺服
 **Q: 我可以在商業 Java 應用程式中使用 Aspose OCR 嗎？**  
 A: 可以，只要擁有有效的商業授權。亦提供免費試用版供評估使用。
 
-**Q: 如何從多頁 PDF 中 **extract image text java**？**  
+**Q: 如何從多頁 PDF 中 extract image text java？**  
 A: 使用 `OcrEngine` 載入 PDF，遍歷每一頁，並對每頁呼叫 `recognize()`。
 
 **Q: 此函式庫是否支援從右至左的語言（如阿拉伯文）？**  

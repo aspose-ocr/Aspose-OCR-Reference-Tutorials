@@ -238,7 +238,7 @@ A: 可以，只要你有相容 Metal 的 GPU 且有對應的 Aspose OCR macOS �
 **Q: 我可以使用免費的 Community Edition 嗎？**  
 A: Community Edition 僅提供 CPU 推論。若要解鎖 GPU，需要授權版（或包含 GPU 支援的試用版）。
 
-**Q: 若需在非英語語言中**從相片辨識文字**該怎麼辦？**  
+**Q: 若需在非英語語言中從相片辨識文字該怎麼辦？**  
 A: 呼叫 `ocrEngine.getConfig().setLanguage("spa")` 取得西班牙語，`"fra"` 取得法語，依此類推。語言包已隨函式庫捆綁。
 
 **Q: 有辦法取得每個字的信心分數嗎？**  

@@ -239,7 +239,7 @@ OCR エンジンが GPU を検出できなかった場合、コンソールに�
 
 ## Frequently asked questions  
 
-**Q: Can I use this to **extract text from tiff** files that contain multiple pages?**  
+**Q: Can I use this to extract text from tiff files that contain multiple pages?**  
 A: Yes. Load each page with `new OcrImage("file.tif", pageIndex)` inside a loop, then concatenate the results.
 
 **Q: What if I don’t have a GPU?**  

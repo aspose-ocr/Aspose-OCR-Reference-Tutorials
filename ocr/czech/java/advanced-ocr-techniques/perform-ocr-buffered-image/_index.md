@@ -187,10 +187,10 @@ A: Připojte se k diskuzi na [fóru Aspose.OCR](https://forum.aspose.com/c/ocr/1
 
 ## FAQ – Rychlý přehled pro Java OCR tutoriál
 
-**Q: Jaký je nejjednodušší způsob, jak zahájit **java ocr tutorial**?**  
+**Q: Jaký je nejjednodušší způsob, jak zahájit java ocr tutorial?**  
 A: Nainstalujte JDK, přidejte Aspose.OCR JAR do svého projektu a postupujte podle tří‑krokového kódu uvedeného výše.
 
-**Q: Můžu tento přístup použít k **process scanned documents** hromadně?**  
+**Q: Můžu tento přístup použít k process scanned documents hromadně?**  
 A: Ano. Procházejte soubory v adresáři, znovu použijte stejnou instanci `AsposeOCR` a shromažďujte jednotlivé výsledky.
 
 **Q: Potřebuji nastavit jazyk pro anglický text?**  

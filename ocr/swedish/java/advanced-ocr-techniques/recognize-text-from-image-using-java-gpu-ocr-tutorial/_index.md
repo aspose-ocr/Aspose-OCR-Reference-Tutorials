@@ -239,7 +239,7 @@ Om OCR‑motorn misslyckas med att hitta GPU:n får du en varning i konsolen, me
 
 ## Vanliga frågor  
 
-**Q: Kan jag använda detta för att **extract text from tiff**‑filer som innehåller flera sidor?**  
+**Q: Kan jag använda detta för att extract text from tiff‑filer som innehåller flera sidor?**  
 A: Ja. Ladda varje sida med `new OcrImage("file.tif", pageIndex)` i en loop, och concatenera sedan resultaten.
 
 **Q: Vad händer om jag inte har en GPU?**  

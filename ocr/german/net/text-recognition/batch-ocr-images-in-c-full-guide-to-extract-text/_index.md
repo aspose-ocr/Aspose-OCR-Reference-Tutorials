@@ -144,7 +144,7 @@ Sie können diese Dateien nun in einen Suchindex einspeisen, Sentiment‑Analyse
 **Q: Funktioniert das unter Linux?**  
 A: Absolut. Aspose.OCR ist plattformübergreifend, und die hier verwendeten `System.IO`‑APIs sind OS‑agnostisch. Passen Sie einfach die Ordnerpfade an (`/home/user/images`).
 
-**Q: Was ist, wenn ich **Dateien aus Verzeichnis lesen** rekursiv benötige?**  
+**Q: Was ist, wenn ich Dateien aus Verzeichnis lesen rekursiv benötige?**  
 A: Ändern Sie `SearchOption.TopDirectoryOnly` zu `SearchOption.AllDirectories`. Beachten Sie Berechtigungsprobleme in tieferen Ordnern.
 
 **Q: Wie genau ist die OCR?**  

@@ -203,7 +203,7 @@ Jalankan program, dan Anda akan melihat teks yang diekstrak dicetak ke konsol, d
 **Q: Apakah Aspose OCR bekerja pada file PDF?**  
 A: Ya. Anda dapat memberi halaman PDF sebagai gambar menggunakan `ocrEngine.recognizePdf("file.pdf", pageNumber)`. API mengembalikan objek `OcrResult` yang sama.
 
-**Q: Bagaimana jika saya perlu **mengenali teks dari gambar** aliran (streams) alih-alih file?**  
+**Q: Bagaimana jika saya perlu mengenali teks dari gambar aliran (streams) alih-alih file?**  
 A: Gunakan `ocrEngine.recognizeImage(InputStream)`—sempurna untuk unggahan web atau blob penyimpanan cloud.
 
 **Q: Bisakah saya menjalankannya di Android?**  

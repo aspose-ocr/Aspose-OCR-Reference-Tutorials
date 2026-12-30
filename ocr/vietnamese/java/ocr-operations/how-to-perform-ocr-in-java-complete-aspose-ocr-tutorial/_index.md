@@ -205,7 +205,7 @@ Chạy chương trình, và bạn sẽ thấy văn bản đã trích xuất đư
 **Q: Aspose OCR có hoạt động trên tệp PDF không?**  
 A: Có. Bạn có thể đưa một trang PDF dưới dạng ảnh bằng `ocrEngine.recognizePdf("file.pdf", pageNumber)`. API trả về cùng một đối tượng `OcrResult`.
 
-**Q: Nếu tôi cần **nhận dạng văn bản từ hình ảnh** dưới dạng stream thay vì tệp thì sao?**  
+**Q: Nếu tôi cần nhận dạng văn bản từ hình ảnh dưới dạng stream thay vì tệp thì sao?**  
 A: Dùng `ocrEngine.recognizeImage(InputStream)`—hoàn hảo cho việc tải lên web hoặc lưu trữ blob trên cloud.
 
 **Q: Tôi có thể chạy trên Android không?**  

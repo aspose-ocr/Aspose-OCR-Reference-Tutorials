@@ -169,10 +169,10 @@ Laad de afbeelding in een `BufferedImage` met `ImageIO.read(File)`. Deze methode
 
 ## FAQ – Snelle Referentie voor Java OCR Tutorial
 
-**Q: Wat is de makkelijkste manier om een **java ocr tutorial** te starten?**  
+**Q: Wat is de makkelijkste manier om een java ocr tutorial te starten?**  
 A: Installeer de JDK, voeg de Aspose.OCR‑JAR toe aan je project, en volg het drie‑stappen‑code‑patroon dat hierboven wordt getoond.
 
-**Q: Kan ik deze aanpak gebruiken om **process scanned documents** in bulk te verwerken?**  
+**Q: Kan ik deze aanpak gebruiken om process scanned documents in bulk te verwerken?**  
 A: Ja. Loop over bestanden in een map, hergebruik dezelfde `AsposeOCR`‑instantie, en verzamel elk resultaat.
 
 **Q: Moet ik een taal instellen voor Engelse tekst?**  

@@ -144,7 +144,7 @@ Agora você pode alimentar esses arquivos em um índice de busca, executar anál
 **Q: Isso funciona no Linux?**  
 R: Absolutamente. Aspose.OCR é multiplataforma, e as APIs `System.IO` usadas aqui são independentes do SO. Basta ajustar os caminhos das pastas (`/home/user/images`).
 
-**Q: E se eu precisar **read files from directory** recursivamente?**  
+**Q: E se eu precisar read files from directory recursivamente?**  
 R: Altere `SearchOption.TopDirectoryOnly` para `SearchOption.AllDirectories`. Fique atento a questões de permissão em pastas mais profundas.
 
 **Q: Quão precisa é a OCR?**  

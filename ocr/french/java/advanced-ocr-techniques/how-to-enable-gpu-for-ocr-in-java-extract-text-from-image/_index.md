@@ -243,7 +243,7 @@ R : Oui, tant que vous avez un GPU compatible Metal et le binaire Aspose OCR a
 **Q : Puis‑je utiliser l'édition communautaire gratuite ?**  
 R : L'édition communautaire ne propose que l'inférence CPU‑only. Pour débloquer le GPU, vous avez besoin d'une version licenciée (ou d'une version d'essai incluant le support GPU).
 
-**Q : Que faire si je dois **reconnaître du texte à partir d'une photo** dans une langue autre que l'anglais ?**  
+**Q : Que faire si je dois reconnaître du texte à partir d'une photo dans une langue autre que l'anglais ?**  
 R : Appelez `ocrEngine.getConfig().setLanguage("spa")` pour l'espagnol, `"fra"` pour le français, etc. Les packs de langues sont fournis avec la bibliothèque.
 
 **Q : Existe‑t‑il un moyen d'obtenir les scores de confiance pour chaque mot ?**  

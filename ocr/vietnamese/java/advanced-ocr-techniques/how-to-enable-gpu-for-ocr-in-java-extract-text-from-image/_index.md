@@ -242,7 +242,7 @@ A: Có, miễn là bạn có GPU tương thích với Metal và binary Aspose OC
 **Q: Tôi có thể dùng Community Edition miễn phí không?**  
 A: Community Edition chỉ hỗ trợ suy luận trên CPU. Để mở khóa GPU bạn cần phiên bản có giấy phép (hoặc bản dùng thử bao gồm hỗ trợ GPU).
 
-**Q: Nếu tôi cần **nhận dạng văn bản từ ảnh** bằng ngôn ngữ khác ngoài tiếng Anh thì sao?**  
+**Q: Nếu tôi cần nhận dạng văn bản từ ảnh bằng ngôn ngữ khác ngoài tiếng Anh thì sao?**  
 A: Gọi `ocrEngine.getConfig().setLanguage("spa")` cho tiếng Tây Ban Nha, `"fra"` cho tiếng Pháp, v.v. Các gói ngôn ngữ được tích hợp trong thư viện.
 
 **Q: Có cách nào để lấy điểm tin cậy cho mỗi từ không?**  

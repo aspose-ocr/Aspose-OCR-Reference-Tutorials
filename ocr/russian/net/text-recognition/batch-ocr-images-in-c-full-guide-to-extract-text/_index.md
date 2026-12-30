@@ -146,7 +146,7 @@ Thank you for your business!
 **Q: Работает ли это на Linux?**  
 A: Абсолютно. Aspose.OCR кросс‑платформенный, а используемые здесь API `System.IO` независимы от ОС. Просто скорректируйте пути к папкам (`/home/user/images`).
 
-**Q: Что делать, если нужно **read files from directory** рекурсивно?**  
+**Q: Что делать, если нужно read files from directory рекурсивно?**  
 A: Замените `SearchOption.TopDirectoryOnly` на `SearchOption.AllDirectories`. Учтите возможные проблемы с правами доступа в более глубоких папках.
 
 **Q: Насколько точен OCR?**  

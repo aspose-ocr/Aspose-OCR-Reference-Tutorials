@@ -204,7 +204,7 @@ Run the program, and you’ll see the extracted text printed to the console, fol
 **Q: Does Aspose OCR work on PDF files?**  
 A: Yes. You can feed a PDF page as an image using `ocrEngine.recognizePdf("file.pdf", pageNumber)`. The API returns the same `OcrResult` object.
 
-**Q: What if I need to **recognize text from image** streams instead of files?**  
+**Q: What if I need to recognize text from image streams instead of files?**  
 A: Use `ocrEngine.recognizeImage(InputStream)`—perfect for web uploads or cloud storage blobs.
 
 **Q: Can I run this on Android?**  

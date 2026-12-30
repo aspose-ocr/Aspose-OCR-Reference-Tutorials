@@ -167,10 +167,10 @@ System.out.println("Extracted text: " + result);
 
 ## FAQ – Java OCR チュートリアルのクイックリファレンス
 
-**Q: **java ocr tutorial** を開始する最も簡単な方法は何ですか？**  
+**Q: java ocr tutorial を開始する最も簡単な方法は何ですか？**  
 A: JDK をインストールし、Aspose.OCR JAR をプロジェクトに追加し、上記の3ステップコードパターンに従ってください。
 
-**Q: このアプローチを使用して大量の **scanned documents** を処理できますか？**  
+**Q: このアプローチを使用して大量の scanned documents を処理できますか？**  
 A: はい。ディレクトリ内のファイルをループし、同じ `AsposeOCR` インスタンスを再利用して各結果を収集します。
 
 **Q: 英文テキストに言語を設定する必要がありますか？**  

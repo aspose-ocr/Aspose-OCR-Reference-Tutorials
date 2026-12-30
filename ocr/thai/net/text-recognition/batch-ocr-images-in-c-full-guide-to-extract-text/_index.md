@@ -144,7 +144,7 @@ Thank you for your business!
 **Q: นี้ทำงานบน Linux ได้หรือไม่?**  
 A: แน่นอน. Aspose.OCR รองรับหลายแพลตฟอร์ม, และ API `System.IO` ที่ใช้ที่นี่เป็นแบบ OS‑agnostic. เพียงปรับเส้นทางโฟลเดอร์ (`/home/user/images`).
 
-**Q: ถ้าฉันต้องการ **read files from directory** อย่างเรียกซ้ำ จะทำอย่างไร?**  
+**Q: ถ้าฉันต้องการ read files from directory อย่างเรียกซ้ำ จะทำอย่างไร?**  
 A: เปลี่ยน `SearchOption.TopDirectoryOnly` เป็น `SearchOption.AllDirectories`. ระวังปัญหาการอนุญาตในโฟลเดอร์ที่ลึกกว่า
 
 **Q: OCR มีความแม่นยำแค่ไหน?**  

@@ -241,7 +241,7 @@ A: Ja, så länge du har ett Metal‑kompatibelt GPU och den lämpliga Aspose OC
 **Q: Kan jag använda den gratis Community Edition?**  
 A: Community Edition innehåller endast CPU‑inferens. För att låsa upp GPU behöver du en licensierad version (eller en provversion som inkluderar GPU‑stöd).
 
-**Q: Vad händer om jag behöver **recognize text from photo** på ett annat språk än engelska?**  
+**Q: Vad händer om jag behöver recognize text from photo på ett annat språk än engelska?**  
 A: Anropa `ocrEngine.getConfig().setLanguage("spa")` för spanska, `"fra"` för franska osv. Språkpaket är medlevererade i biblioteket.
 
 **Q: Finns det ett sätt att få förtroendescore för varje ord?**  

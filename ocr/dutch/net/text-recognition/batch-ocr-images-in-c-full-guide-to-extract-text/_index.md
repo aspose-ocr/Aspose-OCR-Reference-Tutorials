@@ -146,7 +146,7 @@ Je kunt deze bestanden nu invoeren in een zoekindex, sentiment‑analyse uitvoer
 **Q: Werkt dit op Linux?**  
 A: Absoluut. Aspose.OCR is cross‑platform, en de hier gebruikte `System.IO`‑API’s zijn OS‑agnostisch. Pas alleen de map‑paden aan (`/home/user/images`).
 
-**Q: Wat als ik **read files from directory** recursief moet uitvoeren?**  
+**Q: Wat als ik read files from directory recursief moet uitvoeren?**  
 A: Verander `SearchOption.TopDirectoryOnly` in `SearchOption.AllDirectories`. Let op machtigingsproblemen in diepere mappen.
 
 **Q: Hoe nauwkeurig is de OCR?**  

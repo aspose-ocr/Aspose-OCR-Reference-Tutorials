@@ -204,7 +204,7 @@ Spusťte program a uvidíte extrahovaný text vytištěný do konzole, následov
 **Q: Funguje Aspose OCR i s PDF soubory?**  
 A: Ano. Můžete předat PDF stránku jako obrázek pomocí `ocrEngine.recognizePdf("file.pdf", pageNumber)`. API vrací stejný objekt `OcrResult`.
 
-**Q: Co když potřebuji **rozpoznat text z obrázku** proudy místo souborů?**  
+**Q: Co když potřebuji rozpoznat text z obrázku proudy místo souborů?**  
 A: Použijte `ocrEngine.recognizeImage(InputStream)` – ideální pro webové nahrávky nebo blobové úložiště v cloudu.
 
 **Q: Lze to spustit na Androidu?**  

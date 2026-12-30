@@ -171,10 +171,10 @@ Muat gambar ke dalam `BufferedImage` menggunakan `ImageIO.read(File)`. Metode in
 
 ## FAQ – Referensi Cepat untuk Tutorial Java OCR
 
-**Q: Apa cara termudah untuk memulai **java ocr tutorial**?**  
+**Q: Apa cara termudah untuk memulai java ocr tutorial?**  
 A: Instal JDK, tambahkan JAR Aspose.OCR ke proyek Anda, dan ikuti pola kode tiga langkah yang ditunjukkan di atas.
 
-**Q: Bisakah saya menggunakan pendekatan ini untuk **memproses dokumen yang dipindai** secara massal?**  
+**Q: Bisakah saya menggunakan pendekatan ini untuk memproses dokumen yang dipindai secara massal?**  
 A: Ya. Loop melalui file dalam direktori, gunakan kembali instance `AsposeOCR` yang sama, dan kumpulkan setiap hasil.
 
 **Q: Apakah saya perlu mengatur bahasa untuk teks berbahasa Inggris?**  

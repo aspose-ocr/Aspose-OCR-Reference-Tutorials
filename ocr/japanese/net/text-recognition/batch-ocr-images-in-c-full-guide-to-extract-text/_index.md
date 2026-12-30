@@ -142,7 +142,7 @@ You can now feed these files into a search index, run sentiment analysis, or sim
 **Q: これは Linux でも動作しますか？**  
 A: もちろんです。Aspose.OCR はクロスプラットフォームで、ここで使用している `System.IO` API は OS に依存しません。フォルダー パス（`/home/user/images`）を調整するだけです。
 
-**Q: **read files from directory** を再帰的に行う必要がある場合はどうすればいいですか？**  
+**Q: read files from directory を再帰的に行う必要がある場合はどうすればいいですか？**  
 A: `SearchOption.TopDirectoryOnly` を `SearchOption.AllDirectories` に変更してください。深いフォルダーでは権限の問題に注意しましょう。
 
 **Q: OCR の精度はどの程度ですか？**  

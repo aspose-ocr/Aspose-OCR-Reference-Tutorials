@@ -144,7 +144,7 @@ Thank you for your business!
 **Q: 이것이 Linux에서 작동하나요?**  
 A: 물론입니다. Aspose.OCR은 크로스 플랫폼이며, 여기서 사용된 `System.IO` API는 OS에 구애받지 않습니다. 폴더 경로만 (`/home/user/images`) 조정하면 됩니다.
 
-**Q: **read files from directory** 를 재귀적으로 읽어야 하면 어떻게 하나요?**  
+**Q: read files from directory 를 재귀적으로 읽어야 하면 어떻게 하나요?**  
 A: `SearchOption.TopDirectoryOnly`를 `SearchOption.AllDirectories`로 변경하세요. 깊은 폴더에서는 권한 문제에 유의하세요.
 
 **Q: OCR 정확도는 어느 정도인가요?**  

@@ -147,7 +147,7 @@ Anda kini dapat memasukkan file-file ini ke dalam indeks pencarian, menjalankan 
 **Q: Apakah ini bekerja di Linux?**  
 A: Tentu saja. Aspose.OCR bersifat lintas‑platform, dan API `System.IO` yang digunakan di sini bersifat OS‑agnostik. Cukup sesuaikan jalur folder (`/home/user/images`).
 
-**Q: Bagaimana jika saya perlu **read files from directory** secara rekursif?**  
+**Q: Bagaimana jika saya perlu read files from directory secara rekursif?**  
 A: Ubah `SearchOption.TopDirectoryOnly` menjadi `SearchOption.AllDirectories`. Perhatikan masalah izin pada folder yang lebih dalam.
 
 **Q: Seberapa akurat OCR?**  

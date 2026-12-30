@@ -142,7 +142,7 @@ Thank you for your business!
 **Q: 这在 Linux 上能运行吗？**  
 A: 当然可以。Aspose.OCR 是跨平台的，这里使用的 `System.IO` API 与操作系统无关。只需调整文件夹路径（如 `/home/user/images`）。
 
-**Q: 如果需要**递归读取目录中的文件**怎么办？**  
+**Q: 如果需要递归读取目录中的文件怎么办？**  
 A: 将 `SearchOption.TopDirectoryOnly` 改为 `SearchOption.AllDirectories`。注意深层文件夹的权限问题。
 
 **Q: OCR 的准确率如何？**  

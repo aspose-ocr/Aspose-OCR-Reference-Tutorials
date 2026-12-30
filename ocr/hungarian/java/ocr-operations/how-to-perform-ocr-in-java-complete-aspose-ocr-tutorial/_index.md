@@ -205,7 +205,7 @@ Futtasd a programot, és a kinyert szöveget a konzolon látod, majd a felismert
 **Q: Működik az Aspose OCR PDF fájlokkal?**  
 A: Igen. PDF oldalt képként is betáplálhatod a `ocrEngine.recognizePdf("file.pdf", pageNumber)` használatával. Az API ugyanazt az `OcrResult` objektumot adja vissza.
 
-**Q: Mi van, ha **szöveget felismerj képfájlokból** adatfolyamokat kell feldolgozni fájlok helyett?**  
+**Q: Mi van, ha szöveget felismerj képfájlokból adatfolyamokat kell feldolgozni fájlok helyett?**  
 A: Használd a `ocrEngine.recognizeImage(InputStream)`‑t – tökéletes webes feltöltésekhez vagy felhő tároló blobokhoz.
 
 **Q: Futtatható ez Androidon?**  

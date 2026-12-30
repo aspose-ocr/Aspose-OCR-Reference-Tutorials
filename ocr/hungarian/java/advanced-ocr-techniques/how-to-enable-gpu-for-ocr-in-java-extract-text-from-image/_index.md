@@ -243,7 +243,7 @@ A: Igen, amennyiben van Metal‑kompatibilis GPU-d és a megfelelő Aspose OCR b
 **Q: Használhatom az ingyenes Community Edition-t?**  
 A: A Community Edition csak CPU‑csak inferenciát tartalmaz. A GPU feloldásához licencelt verzióra van szükség (vagy egy olyan próbaverzióra, amely tartalmazza a GPU támogatást).
 
-**Q: Mi van, ha **szöveget kell felismertetni fényképről** egy angolon kívüli nyelven?**  
+**Q: Mi van, ha szöveget kell felismertetni fényképről egy angolon kívüli nyelven?**  
 A: Hívd meg `ocrEngine.getConfig().setLanguage("spa")` spanyolhoz, `"fra"` franciához stb. A nyelvi csomagok a könyvtárral együtt vannak.
 
 **Q: Van mód arra, hogy minden szóhoz megbízhatósági pontszámot kapjunk?**  

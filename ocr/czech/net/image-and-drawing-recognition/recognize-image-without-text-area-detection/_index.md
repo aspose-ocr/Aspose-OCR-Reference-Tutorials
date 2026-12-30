@@ -148,13 +148,13 @@ A5: Ano, dočasnou licenci můžete získat [zde](https://purchase.aspose.com/te
 
 ## Další často kladené otázky
 
-**Q: Jak mohu **how to recognize text** z vícestránkového PDF?**  
+**Q: Jak mohu how to recognize text z vícestránkového PDF?**  
 A: Převést každou stránku PDF na obrázek (např. PNG) a spustit stejnou metodu `RecognizeImage` na každé stránce.
 
-**Q: Podporuje Aspose.OCR **text extraction .net** pro ručně psané poznámky?**  
+**Q: Podporuje Aspose.OCR text extraction .net pro ručně psané poznámky?**  
 A: Engine zahrnuje rozpoznávání rukopisu, ale výsledky závisí na kvalitě obrázku a čitelnosti rukopisu.
 
-**Q: Jaký je nejlepší způsob, jak **extract text from png** soubory hromadně?**  
+**Q: Jaký je nejlepší způsob, jak extract text from png soubory hromadně?**  
 A: Napište smyčku, která projde všechny PNG soubory ve složce, zavolá `RecognizeImage` pro každý z nich a uloží výstup do CSV nebo databáze.
 
 **Q: Mohu přizpůsobit OCR engine pro zlepšení přesnosti pro konkrétní font?**  

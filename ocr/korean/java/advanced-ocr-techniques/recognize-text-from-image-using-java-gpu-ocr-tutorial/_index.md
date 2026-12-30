@@ -237,7 +237,7 @@ OCR 엔진이 GPU를 찾지 못하면 콘솔에 경고가 표시되지만, 프�
 
 ## 자주 묻는 질문  
 
-**Q: 이 방법을 사용해 여러 페이지를 포함한 **extract text from tiff** 파일을 처리할 수 있나요?**  
+**Q: 이 방법을 사용해 여러 페이지를 포함한 extract text from tiff 파일을 처리할 수 있나요?**  
 A: 가능합니다. 루프 안에서 `new OcrImage("file.tif", pageIndex)`로 각 페이지를 로드한 뒤 결과를 연결하면 됩니다.
 
 **Q: GPU가 없으면 어떻게 하나요?**  
