@@ -148,19 +148,13 @@ Látogasd meg az [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) oldalt, a
 
 Igen, ideiglenes licencet szerezhetsz [here](https://purchase.aspose.com/temporary-license/) rövid távú teszteléshez vagy értékeléshez.
 
-### Q6: How can I
-
-how to recognize text** from a multi‑page PDF?**
+### Q6: How can I how to recognize text from a multi‑page PDF?
 A: Konvertáld minden PDF oldalt egy képre (pl. PNG), majd futtasd ugyanazt a `RecognizeImage` metódust minden oldalra.
 
-### Q7: Does Aspose.OCR support
-
-text extraction .net** for handwritten notes?**
+### Q7: Does Aspose.OCR support text extraction .net for handwritten notes?
 A: A motor tartalmaz kézírásfelismerést, de az eredmények a kép minőségétől és a kézírás tisztaságától függenek.
 
-### Q8: What is the best way to
-
-extract text from png** files in bulk?**
+### Q8: What is the best way to extract text from png files in bulk?
 A: Írj egy ciklust, amely felsorolja az összes PNG fájlt egy mappában, meghívja a `RecognizeImage`‑t minden egyes fájlra, és az eredményt CSV‑be vagy adatbázisba menti.
 
 ### Q9: Can I customize the OCR engine to improve accuracy for a specific font?

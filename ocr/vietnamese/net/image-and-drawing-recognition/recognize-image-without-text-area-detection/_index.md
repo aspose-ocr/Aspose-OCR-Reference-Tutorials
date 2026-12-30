@@ -147,19 +147,13 @@ A4: Truy cập [diễn đàn Aspose.OCR](https://forum.aspose.com/c/ocr/16) đ�
 
 A5: Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/) cho việc thử nghiệm hoặc đánh giá ngắn hạn.
 
-### Q6: Làm thế nào tôi có thể
-
-A6: cách nhận dạng văn bản** từ PDF đa trang?**
+### Q6: Làm thế nào tôi có thể cách nhận dạng văn bản từ PDF đa trang?
 A: Chuyển mỗi trang PDF thành một hình ảnh (ví dụ, PNG) và chạy cùng phương thức `RecognizeImage` trên mỗi trang.
 
-### Q7: Aspose.OCR có hỗ trợ
-
-A7: text extraction .net** cho ghi chú viết tay không?**
+### Q7: Aspose.OCR có hỗ trợ text extraction .net cho ghi chú viết tay không?
 A: Engine bao gồm nhận dạng viết tay, nhưng kết quả phụ thuộc vào chất lượng hình ảnh và độ rõ nét của chữ viết tay.
 
-### Q8: Cách tốt nhất để
-
-A8: extract text from png** các tệp hàng loạt là gì?**
+### Q8: Cách tốt nhất để extract text from png các tệp hàng loạt là gì?
 A: Viết một vòng lặp duyệt tất cả các tệp PNG trong một thư mục, gọi `RecognizeImage` cho mỗi tệp và lưu kết quả vào CSV hoặc cơ sở dữ liệu.
 
 ### Q9: Tôi có thể tùy chỉnh engine OCR để cải thiện độ chính xác cho một phông chữ cụ thể không?

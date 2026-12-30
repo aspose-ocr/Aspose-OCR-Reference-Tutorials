@@ -147,19 +147,13 @@ R4: Visitez le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) pour poser 
 
 R5: Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/) pour des tests ou évaluations à court terme.
 
-### Q6: Comment
-
-R6: reconnaître du texte** à partir d'un PDF multipage ?**
+### Q6: Comment reconnaître du texte à partir d'un PDF multipage ?
 R : Convertissez chaque page du PDF en image (par ex. PNG) et exécutez la même méthode `RecognizeImage` sur chaque page.
 
-### Q7: Aspose.OCR prend‑il en charge
-
-R7: l'extraction de texte .net** pour les notes manuscrites ?**
+### Q7: Aspose.OCR prend‑il en charge l'extraction de texte .net pour les notes manuscrites ?
 R : Le moteur inclut la reconnaissance manuscrite, mais les résultats dépendent de la qualité de l'image et de la lisibilité de l'écriture.
 
-### Q8: Quelle est la meilleure façon d'
-
-R8: extraire du texte d'un png** en masse ?**
+### Q8: Quelle est la meilleure façon d'extraire du texte d'un png en masse ?
 R : Écrivez une boucle qui parcourt tous les fichiers PNG d'un dossier, appelle `RecognizeImage` pour chacun, et stocke le résultat dans un CSV ou une base de données.
 
 ### Q9: Puis‑je personnaliser le moteur OCR pour améliorer la précision d'une police spécifique ?

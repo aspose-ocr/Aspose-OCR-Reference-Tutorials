@@ -151,9 +151,7 @@ A5: Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/te
 
 A6: Convert each PDF page to an image (e.g., PNG) and run the same `RecognizeImage` method on each page.
 
-### Q7: Unterstützt Aspose.OCR
-
-A7: text extraction .net** für handschriftliche Notizen?**
+### Q7: Unterstützt Aspose.OCR text extraction .net für handschriftliche Notizen?
 A: Die Engine enthält Handschriftenerkennung, jedoch hängen die Ergebnisse von der Bildqualität und der Klarheit der Handschrift ab.
 
 ### Q8: Was ist der beste Weg, um Text aus PNG‑Dateien in großen Mengen zu extrahieren?
