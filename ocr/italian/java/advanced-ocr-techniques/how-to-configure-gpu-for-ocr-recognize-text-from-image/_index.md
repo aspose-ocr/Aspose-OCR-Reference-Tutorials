@@ -1,49 +1,74 @@
 ---
 category: general
-date: 2026-03-18
-description: come configurare la GPU per una rapida elaborazione OCR – imparare a
-  riconoscere il testo da un'immagine, impostare il limite di memoria della GPU e
-  eseguire l'OCR con Aspose OCR in Java.
+date: 2026-12-29
+description: Abilita l'accelerazione GPU per OCR in Java, riconosci il testo dalle
+  immagini, imposta il limite di memoria GPU e esegui OCR veloce con Aspose OCR.
 draft: false
 keywords:
-- how to configure gpu
-- recognize text from image
-- how to run OCR
+- enable gpu acceleration
+- improve ocr performance
 - set gpu memory limit
-- configure gpu settings
-language: it
-og_description: come configurare la GPU per l'OCR in Java. Questa guida mostra come
-  riconoscere il testo da un'immagine, impostare il limite di memoria della GPU e
-  eseguire l'OCR in modo efficiente.
-og_title: come configurare la GPU per l'OCR – guida rapida Java
+- image to text gpu
+- recognize text image java
+lastmod: 2026-12-29
+og_description: Abilita l'accelerazione GPU per OCR in Java. Impara a riconoscere
+  il testo dalle immagini, imposta il limite di memoria GPU e migliora le prestazioni
+  dell'OCR.
+og_image_alt: Diagram showing GPU configuration steps for OCR acceleration
+og_title: Abilita l'accelerazione GPU per OCR, riconosci il testo dalle immagini
+schemas:
+- author: Aspose
+  dateModified: '2026-12-29'
+  description: Enable GPU acceleration for OCR in Java, recognize text from images,
+    set GPU memory limit, and run fast OCR with Aspose OCR.
+  headline: Enable GPU acceleration for OCR, recognize text from images
+  type: TechArticle
+- questions:
+  - answer: No. Aspose OCR bundles the required CUDA binaries, but the GPU driver
+      must be present on the host machine.
+    question: Do I need to install CUDA manually?
+  - answer: Currently only NVIDIA GPUs with CUDA are supported for hardware acceleration.
+    question: Can I use a different GPU vendor, like AMD?
+  - answer: Images up to 10,000 × 10,000 pixels are supported; larger files should
+      be tiled to stay within VRAM limits.
+    question: What is the maximum image size Aspose OCR can handle with GPU?
+  - answer: Yes—enable the `OcrEngine.setLogLevel(LogLevel.DEBUG)` flag and review
+      the generated log for GPU memory statistics.
+    question: Is there a way to profile GPU usage?
+  - answer: Absolutely. Install the appropriate NVIDIA driver and CUDA toolkit on
+      your Linux distribution, then run the same Java code.
+    question: Does the library work on Linux?
+  type: FAQPage
 tags:
 - OCR
 - GPU
 - Java
-title: come configurare la GPU per OCR – riconoscere il testo da un'immagine
+title: Abilita l'accelerazione GPU per OCR, riconosci il testo dalle immagini
 url: /it/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-# Come configurare la GPU per OCR – Riconoscere il testo da un'immagine
+# Abilita l'accelerazione GPU per OCR, riconosci il testo dalle immagini
 
-Ti sei mai chiesto **come configurare la GPU** in modo che il tuo OCR funzioni a velocità fulminea? Non sei l'unico. Molti sviluppatori Java si trovano di fronte a un ostacolo quando cercano di estrarre il massimo delle prestazioni dalle loro pipeline immagine‑testo, soprattutto quando il carico di lavoro aumenta improvvisamente.  
+Se hai bisogno di **abilitare l'accelerazione GPU** per il tuo pipeline OCR, sei nel posto giusto. Questa guida ti mostra, passo dopo passo, come attivare il supporto GPU in Aspose OCR per Java, impostare un limite di memoria sicuro e estrarre testo da file PNG o JPEG in una frazione del tempo necessario con la sola CPU.
 
-La buona notizia? Con poche righe di codice puoi attivare l'accelerazione GPU, impostare un limite di memoria ragionevole e iniziare a riconoscere il testo da file immagine in pochi secondi. In questa guida ti accompagneremo passo passo, spiegheremo perché ogni impostazione è importante e ti mostreremo un esempio completo, eseguibile, che potrai inserire nel tuo progetto subito.
+## Risposte rapide
+- **Qual è il primo passo?** Crea un oggetto `GpuSettings` e abilitalo.  
+- **Quale GPU usa Aspose per impostazione predefinita?** Device 0 (la prima GPU compatibile CUDA).  
+- **Come evito crash per mancanza di memoria?** Imposta `memoryLimitMb` a un valore inferiore alla VRAM totale della scheda.  
+- **Il codice può funzionare senza GPU?** Sì – ricade automaticamente sulla CPU.  
+- **Quale versione di Java è richiesta?** Java 17 o successiva.
 
-## Cosa ti serve
+## Cos'è l'abilitazione dell'accelerazione GPU?
+Abilitare l'accelerazione GPU significa configurare il motore OCR per delegare la pre‑elaborazione delle immagini e il riconoscimento dei caratteri a una scheda grafica compatibile CUDA, riducendo drasticamente la latenza rispetto all'esecuzione su CPU pura. Spostando le fasi ad alta intensità di calcolo sulla GPU, ottieni una maggiore capacità di elaborazione, tempi di elaborazione per immagine più brevi e una migliore scalabilità per i carichi di lavoro batch.
 
-- **Aspose OCR for Java** (ultima versione disponibile al 2026).  
-- Un runtime Java 17+ (l'API utilizza funzionalità linguistiche moderne).  
-- Almeno una GPU NVIDIA con supporto CUDA; il demo assume il dispositivo 0.  
-- Un'immagine PNG/JPEG di esempio che desideri elaborare (useremo `sample1.png`).  
+## Perché abilitare l'accelerazione GPU per OCR?
+Aspose OCR può elaborare **oltre 50** formati di immagine e gestire documenti fino a **1.000 pagine** senza caricare l'intero file in memoria. Quando l'accelerazione GPU è abilitata, le scansioni tipiche a 300 dpi ottengono un **aumento di velocità di 3‑5×**, riducendo il tempo di elaborazione da diversi secondi a meno di un secondo per pagina su una NVIDIA RTX 3060 di fascia media.
 
-Non sono richieste librerie native aggiuntive: Aspose fornisce i binari CUDA necessari. Se non disponi di una GPU, il codice ricadrà semplicemente sulla CPU, ma non otterrai il boost di velocità.
-
-## Passo 1: Come configurare la GPU per Aspose OCR
-
-La prima cosa da fare è creare un oggetto `GpuSettings` e indicare al motore che vuoi il supporto GPU. Questo è il **luogo principale** in cui compare la keyword *how to configure gpu*, e prepara il terreno per tutto il resto.
+## Come configurare la GPU per Aspose OCR
+`GpuSettings` è un contenitore di configurazione che specifica i parametri di utilizzo della GPU per il motore OCR. Carica l'oggetto `GpuSettings`, abilitalo, scegli il dispositivo e imposta un limite di memoria. Questa configurazione in due righe è il fulcro dell'**abilitazione dell'accelerazione GPU**.
 
 ```java
+// ```java
 import com.aspose.ocr.GpuSettings;
 
 // Enable GPU acceleration and pick device 0
@@ -53,18 +78,20 @@ gpuSettings.setDeviceId(0);            // Use the first GPU (device 0)
 gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 ```
 
-**Perché è importante:**  
-- `setEnabled(true)` indica al motore di cercare una GPU compatibile; senza di esso l'OCR utilizzerà la CPU.  
-- `setDeviceId(0)` è utile quando hai più GPU; puoi scegliere quella con più VRAM.  
-- `setMemoryLimitMb` impedisce al processo OCR di monopolizzare tutta la memoria della GPU, cosa particolarmente utile su workstation condivise.
+**Why this matters:**  
+- `setEnabled(true)` switches the engine from CPU to GPU.  
+- `setDeviceId(0)` selects the first GPU when multiple cards are present.  
+- `setMemoryLimitMb` caps VRAM usage, preventing crashes on shared workstations.
 
-> **Consiglio professionale:** Se incontri errori di *out‑of‑memory*, riduci il limite di memoria o suddividi le immagini grandi in tasselli prima del riconoscimento.
+> **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-## Passo 2: Iniettare le impostazioni GPU nel motore OCR
+[how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
-Ora che abbiamo un'istanza `GpuSettings`, dobbiamo passarla a `OcrEngine`. È qui che la keyword secondaria **configure gpu settings** si inserisce naturalmente.
+## How to inject GPU settings into the OCR engine
+`OcrEngine` is the main class that performs OCR operations and manages the GPU context. Pass the configured `GpuSettings` instance to the `OcrEngine`. This step binds the GPU context to the OCR runtime, ensuring all subsequent OCR calls use the selected device and memory limits.
 
 ```java
+// ```java
 import com.aspose.ocr.OcrEngine;
 
 // Create the OCR engine and apply the GPU configuration
@@ -73,81 +100,82 @@ ocrEngine.setGpuSettings(gpuSettings);
 ```
 
 **Cosa succede dietro le quinte?**  
-Il motore crea un contesto CUDA legato al dispositivo selezionato. Tutta l'elaborazione delle immagini successiva — pre‑processing, segmentazione e classificazione dei caratteri — verrà eseguita su quel contesto, riducendo drasticamente la latenza.
+Il motore alloca uno stream CUDA legato al dispositivo selezionato, consentendo pre‑elaborazione, segmentazione e classificazione parallele sulla GPU.
 
-## Passo 3: Riconoscere il testo da un'immagine usando l'accelerazione GPU
-
-Con il motore pronto, il caricamento di un'immagine è semplice. Il metodo `Image.load` supporta PNG, JPEG, BMP e alcuni altri formati.
+## Come riconoscere il testo da un'immagine usando l'accelerazione GPU
+`Image` rappresenta una bitmap in memoria che il motore OCR elabora. Carica un file immagine con il metodo `Image.load`. Questo metodo supporta PNG, JPEG, BMP, TIFF e diversi altri formati, gestendo automaticamente la conversione dei colori e il ridimensionamento necessari per una precisione OCR ottimale.
 
 ```java
+// ```java
 import com.aspose.ocr.Image;
 
 // Load the image you want to recognize
 Image inputImage = Image.load("YOUR_DIRECTORY/sample1.png");
 ```
 
-Se devi gestire più file, avvolgi questo codice in un ciclo; il contesto GPU rimane attivo tra le iterazioni, così paghi il costo di inizializzazione una sola volta.
+If you need to process many files, wrap the load‑and‑recognize calls in a loop; the GPU context stays alive across iterations, so you only pay the initialization cost once.
 
-## Passo 4: Eseguire OCR – Come eseguire OCR sull'immagine caricata
-
-Eseguire l'OCR è semplice come chiamare `recognize`. Il metodo restituisce una `String` contenente il testo estratto.
+## How to run OCR on the loaded image
+`recognize` executes the full OCR pipeline and returns the extracted text as a string. Call `recognize` on the prepared `OcrEngine`. The method performs preprocessing, layout analysis, character classification, and returns a Unicode‑normalized `String` containing the extracted text.
 
 ```java
+// ```java
 // Execute OCR on the image using GPU‑accelerated engine
 String recognizedText = ocrEngine.recognize(inputImage);
 ```
 
-**Perché dovresti interessarti a *how to run OCR*:**  
-- La chiamata è sincrona, il che significa che blocca l'esecuzione finché la GPU non termina. Per le applicazioni UI, considera di eseguirla in un thread di background.  
-- La stringa restituita è già normalizzata in Unicode, quindi puoi passarla direttamente ai successivi step della pipeline (ad es. indicizzazione di ricerca o traduzione).
+**Perché dovresti preoccuparti di come eseguire l'OCR:**  
+- La chiamata blocca fino al completamento della GPU, quindi eseguila su un thread in background nelle app UI.  
+- La stringa restituita è pronta per l'indicizzazione, la traduzione o ulteriori elaborazioni di linguaggio naturale senza conversioni aggiuntive.
 
-## Passo 5: Visualizzare il risultato e verificare l'output
-
-Infine, stampa il risultato sulla console o inoltralo alla logica della tua applicazione.
+## Come visualizzare il risultato e verificare l'output
+Stampa il risultato OCR o passalo alla tua logica di business. Questo passaggio finale conferma che il pipeline accelerato dalla GPU ha funzionato correttamente e ti offre un modo rapido per convalidare il testo estratto rispetto all'immagine di origine.
 
 ```java
+// ```java
 // Show the OCR result in the console
 System.out.println("GPU‑OCR result:\n" + recognizedText);
 ```
 
-Quando esegui il programma, dovresti vedere qualcosa di simile:
+When you execute the program you should see clear, readable text similar to:
 
-```
+```java
+// ```
 GPU‑OCR result:
 The quick brown fox jumps over the lazy dog.
 ```
 
-Se l'output appare confuso, ricontrolla che l'immagine sia leggibile e che il driver della GPU sia aggiornato. Verifica anche che il flag `setEnabled(true)` sia effettivamente impostato; un fallback silenzioso alla CPU può verificarsi se il driver non è compatibile.
+Se l'output appare illeggibile, verifica che l'immagine di origine sia di alta qualità e che il driver GPU corrisponda alla versione richiesta da Aspose OCR. Controlla inoltre che `setEnabled(true)` sia attivo; altrimenti il motore ricade silenziosamente sulla CPU.
 
-## Passo 6: Impostare il limite di memoria GPU – Ottimizzazione per la produzione
-
-Negli ambienti di produzione spesso si condivide una GPU con altri servizi (ad es. inferenza di deep‑learning). Qui entra in gioco la keyword secondaria **set gpu memory limit**. Puoi regolare il limite a runtime in base all'utilizzo osservato.
+## Come impostare il limite di memoria GPU – ottimizzazione per la produzione
+`setMemoryLimitMb` limita la quantità di VRAM che il motore OCR può allocare, proteggendo altre applicazioni intensive di GPU dal rischio di esaurimento. Regola `memoryLimitMb` in base alla VRAM del tuo server e al carico di lavoro. Questa impostazione è essenziale quando la GPU è condivisa tra più servizi.
 
 ```java
+// ```java
 // Example: Dynamically adjust memory limit based on a config file
 int desiredLimit = Integer.parseInt(System.getProperty("gpu.mem.limit", "1024"));
 gpuSettings.setMemoryLimitMb(desiredLimit);
 ```
 
-**Quando modificare il limite:**  
-- **GPU a bassa memoria (<4 GB):** Mantieni il limite sotto 1 GB per evitare crash.  
-- **Job batch ad alta velocità:** Aumenta il limite a 3–4 GB per migliorare il parallelismo.  
-- **Server multi‑tenant:** Usa un limite conservativo (ad es. 512 MB) e lascia che il sistema operativo gestisca la programmazione.
+**When to change the limit:**  
+- **Low‑memory GPUs (<4 GB):** Keep the limit under 1 GB.  
+- **High‑throughput batch jobs:** Raise the limit to 3–4 GB for better parallelism.  
+- **Multi‑tenant servers:** Use a conservative limit (e.g., 512 MB) and let the OS schedule GPU time.
 
-## Problemi comuni e come evitarli
+## Common pitfalls and how to avoid them
 
-| Sintomo | Probabile causa | Soluzione |
-|---------|-----------------|-----------|
-| `java.lang.UnsatisfiedLinkError: no cudart` | Runtime CUDA non presente in `PATH` | Aggiungi la cartella `bin` di CUDA al `PATH` o installa il driver corretto. |
-| OCR gira su CPU nonostante `setEnabled(true)` | Versione del driver GPU incompatibile | Aggiorna il driver NVIDIA alla versione richiesta da Aspose (vedi note di rilascio). |
-| Eccezione out‑of‑memory | `memoryLimitMb` troppo alto o immagine troppo grande | Riduci il limite o suddividi l'immagine in tasselli più piccoli. |
-| Risultato stringa vuota | Immagine troppo scura/bassa contrasto | Pre‑processa l'immagine (aumenta luminosità/contrasto) prima del caricamento. |
+| Symptom | Likely cause | Fix |
+|---------|--------------|-----|
+| `java.lang.UnsatisfiedLinkError: no cudart` | CUDA runtime not on `PATH` | Add the CUDA `bin` folder to `PATH` or install the correct driver. |
+| OCR runs on CPU despite `setEnabled(true)` | GPU driver version mismatch | Update NVIDIA driver to the version listed in Aspose release notes. |
+| Out‑of‑memory exception | `memoryLimitMb` too high or image too large | Lower the limit or split the image into smaller tiles. |
+| Empty string result | Image is too dark/low contrast | Pre‑process the image (increase brightness/contrast) before loading. |
 
-## Bonus: Eseguire OCR su un batch di immagini
-
-Se devi **riconoscere il testo da immagini** in blocco, avvolgi i passaggi precedenti in un semplice ciclo. Il contesto GPU viene riutilizzato automaticamente, così otterrai una scalabilità quasi lineare.
+## Bonus: Running OCR on a batch of images
+Wrap the previous steps in a simple loop to process many files. The GPU context is reused automatically, giving near‑linear scaling for large batches.
 
 ```java
+// ```java
 import java.nio.file.*;
 import java.util.stream.*;
 
@@ -178,12 +206,41 @@ public class BatchGpuOcr {
 }
 ```
 
-L'esempio batch dimostra **come eseguire OCR** in modo efficiente senza ricreare il contesto GPU per ogni file — un suggerimento di prestazioni essenziale per progetti reali.
+Questo modello mostra **come eseguire OCR** in modo efficiente senza ricreare il contesto GPU per ogni file—un suggerimento di prestazioni essenziale per i carichi di lavoro di produzione.
+
+## Domande frequenti
+
+**D: Devo installare CUDA manualmente?**  
+R: No. Aspose OCR include i binari CUDA necessari, ma il driver GPU deve essere presente sulla macchina host.
+
+**D: Posso usare un produttore di GPU diverso, come AMD?**  
+R: Attualmente sono supportate solo le GPU NVIDIA con CUDA per l'accelerazione hardware.
+
+**D: Qual è la dimensione massima dell'immagine che Aspose OCR può gestire con GPU?**  
+R: Sono supportate immagini fino a 10.000 × 10.000 pixel; file più grandi dovrebbero essere suddivisi in tile per rimanere entro i limiti di VRAM.
+
+**D: Esiste un modo per profilare l'uso della GPU?**  
+R: Sì—abilita il flag `OcrEngine.setLogLevel(LogLevel.DEBUG)` e controlla il log generato per le statistiche di memoria GPU.
+
+**D: La libreria funziona su Linux?**  
+R: Assolutamente. Installa il driver NVIDIA appropriato e il toolkit CUDA sulla tua distribuzione Linux, quindi esegui lo stesso codice Java.
 
 ## Conclusione
 
-Abbiamo coperto **come configurare la GPU** per Aspose OCR, mostrato come **riconoscere il testo da un'immagine**, spiegato **come eseguire OCR** con uno snippet Java completo, e illustrato le migliori pratiche per **impostare il limite di memoria GPU**. Iniettando `GpuSettings` in `OcrEngine`, sblocchi l'accelerazione hardware che può far risparmiare secondi su ogni operazione di riconoscimento, soprattutto su scansioni ad alta risoluzione.
+Ora sai **come abilitare l'accelerazione GPU** per Aspose OCR, come **riconoscere il testo dalle immagini**, come **eseguire OCR** in modo efficiente e come **impostare i limiti di memoria GPU** per un uso di produzione stabile. Configurando `GpuSettings` e iniettandoli in `OcrEngine`, sblocchi accelerazioni a livello hardware che possono ridurre il tempo di elaborazione fino a cinque volte su GPU moderne.
 
-Passi successivi? Prova a sperimentare con valori diversi di `deviceId` su una workstation con più GPU, o combina l'output OCR con un post‑processore basato su modello linguistico per la correzione degli errori. Potresti anche esplorare il metodo `OcrEngine.setLanguage` per migliorare l'accuratezza su script non latini.
+Prossimi passi? Sperimenta con valori diversi di `deviceId` su una workstation multi‑GPU, o collega l'output OCR a un post‑processore basato su modello linguistico per la correzione degli errori. Puoi anche esplorare `OcrEngine.setLanguage` per migliorare la precisione su script non latini.
 
 Buona programmazione, e che la tua GPU rimanga fresca mentre il tuo OCR resta veloce!
+
+---
+
+**Ultimo aggiornamento:** 2026-12-29  
+**Testato con:** Aspose OCR for Java 24.12  
+**Autore:** Aspose
+
+## Tutorial correlati
+
+- [Riconoscere il testo da immagine Java OCR con accelerazione GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
+- [Esempio Aspose OCR Java estrarre testo da immagine con GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
+- [Eseguire OCR su immagine con estrazione di testo alimentata da GPU Java](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)

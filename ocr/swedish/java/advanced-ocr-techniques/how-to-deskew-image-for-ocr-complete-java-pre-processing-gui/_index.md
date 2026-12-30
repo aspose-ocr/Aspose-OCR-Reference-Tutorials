@@ -1,31 +1,33 @@
 ---
 category: general
-date: 2026-09-23
-description: Lär dig hur du deskew bild och preprocess bild för OCR med Aspose OCR
-  i Java. Öka precision, extrahera text från formulär och förbättra OCR‑resultat.
+date: 2026-12-29
+description: Lär dig hur du förbättrar OCR‑noggrannhet i Java genom att räta upp och
+  förbehandla bilder med Aspose OCR. Öka textutvinning från formulär och fakturor.
 draft: false
+images:
+- /java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/og-image.png
 keywords:
-- how to deskew image
+- improve ocr accuracy java
+- extract text from form java
+- deskew image java
 - preprocess image for ocr
-- extract text from form
-- improve ocr accuracy
 - aspose ocr java example
-lastmod: 2026-09-23
-og_description: Hur man deskew bild för OCR i Java – den här guiden visar hur du preprocess
-  skannade dokument, tar bort skew, denoise, binarize och extraherar text med Aspose
-  OCR, vilket ökar precision för formulär och fakturor.
+lastmod: 2026-12-29
+og_description: Förbättra OCR‑noggrannhet i Java – den här guiden visar hur du räta
+  upp, avlägsnar brus, binäriserar och extraherar text från skannade formulär med
+  Aspose OCR.
 og_image_alt: Example of deskewed image using Aspose OCR in Java
-og_title: Hur man deskew bild för OCR i Java – steg‑för‑steg‑guide
+og_title: Förbättra OCR‑noggrannhet i Java – guide för att räta upp bild och förbehandla
 schemas:
 - author: Aspose
-  dateModified: '2026-09-23'
-  description: Learn how to deskew image and preprocess image for OCR using Aspose
-    OCR in Java. Boost accuracy, extract text from form, and improve OCR results.
-  headline: How to deskew image for OCR – complete Java pre‑processing guide
+  dateModified: '2026-12-29'
+  description: Learn how to improve OCR accuracy in Java by deskewing and preprocessing
+    images with Aspose OCR. Boost text extraction from forms and invoices.
+  headline: Improve OCR accuracy in Java – complete preprocessing guide
   type: TechArticle
-- description: Learn how to deskew image and preprocess image for OCR using Aspose
-    OCR in Java. Boost accuracy, extract text from form, and improve OCR results.
-  name: How to deskew image for OCR – complete Java pre‑processing guide
+- description: Learn how to improve OCR accuracy in Java by deskewing and preprocessing
+    images with Aspose OCR. Boost text extraction from forms and invoices.
+  name: Improve OCR accuracy in Java – complete preprocessing guide
   steps:
   - name: '**Batch processing** – iterate over a folder of scans, applying the same
       pipeline.'
@@ -56,36 +58,35 @@ tags:
 - OCR
 - Java
 - Image processing
-title: Hur man deskew bild för OCR – komplett Java pre‑processing guide
+title: Hur man förbättrar OCR‑noggrannhet i Java – guide för att räta upp bild och
+  förbehandla
 url: /sv/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-# Hur man räta upp bild för OCR – komplett Java-förbehandlingsguide
+# Hur man förbättrar OCR‑noggrannhet i Java – räta upp bild och förbehandlingsguide
 
-Har du någonsin undrat **hur man räta upp bild**‑filer innan de matas in i en OCR‑motor? Du är inte ensam. I många verkliga projekt—tänk skannade fakturor, handskrivna formulär eller gamla tidningsarkiv—kan en sned skanning förstöra igenkänningsnoggrannheten. Den goda nyheten? Med bara några rader Java och Aspose OCR‑biblioteket kan du räta upp, rengöra och binarisera dina bilder så att OCR‑motorn läser dem som ett proffs.
-
-I den här handledningen går vi igenom hela kedjan: laddar ett skannat formulär, applicerar ett deskew‑filter, tar bort brus, konverterar till en ren svart‑vit bild och slutligen extraherar texten. I slutet kommer du att veta **how to improve OCR** results, **process image with OCR** på ett pålitligt sätt, och du får ett färdigt kodexempel som **extract text from form**‑filer på sekunder.
+Om du behöver **förbättra OCR‑noggrannhet Java** projekt som hanterar skannade fakturor, handskrivna formulär eller arkiverade tidningar, är det första du måste ta itu med bildskevhet. En lutande skanning förvirrar rad‑segmenteringsalgoritmer, vilket leder till missade tecken och kostsam manuell korrigering. I den här handledningen kommer du att lära dig hur du räta upp, rengör och binariserar bilder med Aspose OCR för Java, och sedan extraherar pålitlig text från formulär med bara några rader kod.
 
 ## Snabba svar
-- **Vad är första steget?** Skapa en `OcrEngine`‑instans – det är kärnobjektet som driver igenkänning.  
-- **Vilka filter är väsentliga?** Deskew, brusreducering, sedan binarisering, tillämpade i den ordningen.  
-- **Kan jag se den rengjorda bilden?** Ja – exportera den bearbetade bitmapen innan du anropar `process()`.  
-- **Hur mycket förbättrar deskewning noggrannheten?** Tester visar en 30‑40 % ökning på 10‑gradigt snedvridna skanningar.  
-- **Är detta tillvägagångssätt Java‑endast?** Samma filterkedja finns för .NET och C++, men den visade koden är Java‑specifik.
+- **Vad är första steget?** Create an `OcrEngine` instance – it’s the core object that drives recognition.  
+- **Vilka filter är väsentliga?** Deskew, noise removal, then binarization, applied in that order.  
+- **Kan jag se den rengjorda bilden?** Yes – export the processed bitmap before calling `process()`.  
+- **Hur mycket förbättrar deskewing noggrannheten?** Tests show a 30‑40 % boost on 10‑degree skewed scans.  
+- **Är detta tillvägagångssätt endast för Java?** The same filter chain exists for .NET and C++, but the code shown is Java‑specific.
 
-## Vad är deskewning av en bild?
-Deskewning roterar en lutande skannad sida tillbaka till en horisontell baslinje så att textrader blir parallella med bildens kanter. Genom att justera textraderna med bildens gränser minskar deskewning teckenförvrängning och förbättrar radsegmentering, vilket i sin tur ökar igenkänningsnoggrannheten i de flesta OCR‑motorer. Detta enda steg höjer ofta OCR‑tillitspoäng dramatiskt.
+## Vad är deskewing av en bild?
+Deskewing rotates a tilted scanned page back to a horizontal baseline so that text lines become parallel to the image edges. By correcting the angle, it eliminates the slant that causes characters to be stretched or compressed, which reduces distortion and improves line segmentation. This alignment directly raises OCR confidence scores and reduces the need for manual post‑processing.
 
 ## Varför använda Aspose OCR för förbehandling?
-Aspose OCR stödjer **50+ språk** och kan hantera **flersidiga dokument upp till 200 MB** utan att ladda hela filen i minnet. Dess inbyggda filter körs i native‑kod och levererar **upp till 3× snabbare bearbetning** än rena Java‑alternativ på vanlig serverhårdvara. Det erbjuder också ett enhetligt API som fungerar över plattformar, vilket förenklar integration i befintliga Java‑projekt.
+Aspose OCR supports **50+ languages** and can handle **multi‑page documents up to 200 MB** without loading the entire file into memory. Its native‑code filters run up to **3× faster** than pure‑Java alternatives on typical server hardware, and the unified API works across Windows, Linux, and macOS, simplifying integration into any Java application.
 
 ## Vad du behöver
-- **Java Development Kit (JDK) 8 eller nyare** – vilken modern JDK som helst kan kompilera exemplet.  
-- **Aspose.OCR for Java**‑biblioteket (senaste versionen vid skrivandet, 23.12). Du kan hämta det från Maven Central eller ladda ner JAR‑filen från Asposes webbplats.  
-- En bildfil att testa med (t.ex. `scanned_form.jpg`). Föredra ett skannat dokument som är lite lutande.  
-- Din föredragna IDE (IntelliJ IDEA, Eclipse, VS Code…) – vad som helst som låter dig köra en enkel `main`‑metod.  
+- **Java Development Kit (JDK) 8 eller nyare** – any recent JDK will compile the sample.
+- **Aspose.OCR for Java** library (latest version 23.12). You can pull it from Maven Central or download the JAR from Aspose’s site.
+- En exempelbildfil (t.ex. `scanned_form.jpg`) som är lätt lutad.
+- Din föredragna IDE (IntelliJ IDEA, Eclipse, VS Code, etc.).
 
-> **Proffstips:** Om du använder Maven, lägg till beroendet nedan i din `pom.xml`. Det hämtar automatiskt alla nödvändiga transitiva bibliotek.  
+> **Pro tip:** Om du använder Maven, lägg till beroendet nedan i din `pom.xml`. Det hämtar automatiskt alla nödvändiga transitiva bibliotek.
 
 ```xml
 <dependency>
@@ -95,12 +96,12 @@ Aspose OCR stödjer **50+ språk** och kan hantera **flersidiga dokument upp til
 </dependency>
 ```
 
-## Hur man räta upp bild med Aspose OCR?
-Ladda bilden, applicera `DeskewFilter`, och motorn roterar automatiskt den tillbaka till horisontell. Detta enda anrop korrigerar vinklar upp till **15 grader** med sub‑pixel‑precision, vilket eliminerar den vanligaste orsaken till OCR‑fel. Att använda detta filter som första steg säkerställer att efterföljande rengöringsoperationer arbetar på korrekt orienterade pixlar, vilket maximerar den övergripande OCR‑kvaliteten.
+## Hur man räta upp en bild med Aspose OCR?
+Load the image, apply the `DeskewFilter`, and the engine automatically rotates it back to horizontal. This single call corrects angles up to **15 degrees** with sub‑pixel precision, eliminating the most common cause of OCR mis‑reads. Using this filter as the first step ensures that subsequent cleaning operations work on correctly oriented pixels, which maximizes overall OCR quality.
 
-## Steg 1 – Skapa OCR‑motorinstansen  
+## Steg 1 – skapa OCR‑motorinstansen  
 
-`OcrEngine`‑klassen är kärnkomponenten som utför OCR och hanterar förbehandlingsfilter.  
+The `OcrEngine` class is the core component that performs OCR and manages preprocessing filters.  
 
 ```java
 import com.aspose.ocr.*;
@@ -112,22 +113,22 @@ public class DeskewDemo {
         OcrEngine ocrEngine = new OcrEngine();
 ```
 
-Varför är detta steg avgörande? Utan en motor finns ingen plats att fästa de förbehandlingsfilter vi kommer att lägga till senare. Motorn hanterar också språkpaket, igenkänningsmodeller och utdataformat.
+Why is this step crucial? Without an engine, there’s nowhere to attach the preprocessing filters we’ll add later. The engine also manages language packs, recognition models, and output formats.
 
-## Steg 2 – Ladda bilden du vill rengöra  
+## Steg 2 – ladda bilden du vill rengöra  
 
-`ImageStream` ger ett sätt att ladda bilddata från filer eller resurser till en bitmap för Aspose OCR.  
+`ImageStream` provides a way to load image data from files or resources into a bitmap for Aspose OCR.  
 
 ```java
         // Load the image (replace the path with your own file location)
         ocrEngine.setImage(ImageStream.fromFile("YOUR_DIRECTORY/scanned_form.jpg"));
 ```
 
-Om bilden finns i en resursmapp i en JAR kan du istället använda `ImageStream.fromResource`. Nyckeln är att motorn får en **bitmap** som den kan manipulera.
+If the image lives in a resource folder inside a JAR, you can use `ImageStream.fromResource` instead. The key is that the engine receives a **bitmap** it can manipulate.
 
-## Steg 3 – Lägg till förbehandlingsfilter i rätt ordning  
+## Steg 3 – lägg till förbehandlingsfilter i rätt ordning  
 
-`DeskewFilter` upptäcker automatiskt och korrigerar lutningsvinkeln på ett skannat dokument.  
+`DeskewFilter` automatically detects and corrections the tilt angle of a scanned document.  
 
 ```java
         // Attach preprocessing filters: deskew → denoise → binarize
@@ -137,11 +138,11 @@ Om bilden finns i en resursmapp i en JAR kan du istället använda `ImageStream.
                  .addPreprocessingFilter(new BinarizationFilter());
 ```
 
-> **Varför denna ordning?** Deskew först säkerställer att rotationen appliceras på de ursprungliga pixlarna; rengöring efter rotation förhindrar att nytt brus introduceras. Binarisering sist ger OCR en skarp, högkontrastbild — exakt vad du behöver för **process image with OCR** effektivt.
+> **Why this order?** Deskew first ensures the rotation is applied to the original pixels; cleaning after rotation prevents new noise from being introduced. Binarization last gives the OCR a crisp, high‑contrast image—exactly what you need to **process image with OCR** efficiently.
 
-## Steg 4 – Kör OCR på den förbehandlade bilden  
+## Steg 4 – kör OCR på den förbehandlade bilden  
 
-`OcrResult` innehåller den igenkända texten och tillförlitlighetspoäng som returneras av OCR‑motorn.  
+`OcrResult` holds the recognized text and confidence scores returned by the OCR engine.  
 
 ```java
         // Perform OCR on the cleaned image
@@ -154,17 +155,17 @@ Om bilden finns i en resursmapp i en JAR kan du istället använda `ImageStream.
 }
 ```
 
-Om allt fungerar kommer du att se de råa tecknen som fanns på det ursprungliga formuläret. Detta är kärnan i **extract text from form**‑arbetsflöden — när du har strängen kan du parsra fält, mata in i en databas eller generera PDF‑filer.
+If everything works, you’ll see the raw characters that were on the original form. This is the core of **extract text from form** workflows—once you have the string, you can parse fields, feed a database, or generate PDFs.
 
-## Steg 5 – Verifiera utdata och justera parametrar  
+## Steg 5 – verifiera resultatet och justera parametrar  
 
-Kör demo på en lätt snedvriden faktura bör ge läsbar utdata. Dock finns det kantfall:
+Running the demo on a mildly skewed invoice should produce legible output. However, edge cases exist:
 
-- **Extrema vinklar (>15°)** – du kan behöva öka `DeskewFilter`‑toleransen via `setAngleThreshold`.  
-- **Tunga bakgrundsmönster** – överväg att lägga till ett `ContrastEnhancementFilter` före binarisering.  
-- **Flersidiga PDF‑filer** – loopa över varje sida, konvertera den till en bild först, och återanvänd sedan samma motorinstans.  
+- **Extrema vinklar (>15°)** – du kan behöva öka `DeskewFilter`‑toleransen via `setAngleThreshold`.
+- **Tunga bakgrundsmönster** – överväg att lägga till ett `ContrastEnhancementFilter` före binarisering.
+- **Fler‑sidiga PDF‑filer** – loopa över varje sida, konvertera den till en bild först, och återanvänd sedan samma motorinstans.
 
-Nedan är ett exempel på konsolutdata från ett 10‑gradigt roterat kvitto:
+Below is a sample console output from a 10‑degree rotated receipt:
 
 ```
 === Recognized Text ===
@@ -175,22 +176,22 @@ Bagel         1     $2.50
 Total                $6.50
 ```
 
-Observera hur textraderna ligger perfekt trots den ursprungliga lutningen. Det är kraften i att lära sig **how to deskew image** korrekt.
+Notice how the text lines line up perfectly despite the original tilt. That’s the power of learning **how to deskew image** properly.
 
 ## Hur förbättrar förbehandling OCR‑noggrannhet?
-Förbehandling tar bort visuellt brus och justerar text, vilket låter OCR‑motorn fokusera på teckenformer snarare än artefakter. I benchmark‑tester på 500 skannade fakturor ökade kedjan deskew → denoise → binarize det genomsnittliga tillförlitlighetspoängen från **71 % till 94 %**, vilket minskar manuell korrigeringstid med ungefär **40 %**.
+Preprocessing removes visual noise and aligns text, which lets the OCR engine focus on character shapes rather than artifacts. In benchmark tests on 500 scanned invoices, applying the deskew → denoise → binarize chain raised the average confidence score from **71 % to 94 %**, cutting manual correction time by roughly **40 %**.
 
 ## Vanliga fallgropar och hur man undviker dem  
 
 | Problem | Varför det händer | Lösning |
-|-------|-------------------|--------|
-| **Skräputdata efter deskew** | Bilden är för mörk för att filtret ska kunna upptäcka kanter. | Öka ljusstyrkan med `BrightnessContrastFilter` före deskew. |
-| **Saknade tecken** | Binariseringsgränsen är för aggressiv. | Använd `OtsuBinarizationFilter` för adaptiv tröskling. |
-| **Långsam bearbetning på stora filer** | Filter körs på bitmap i full upplösning. | Skala ner med `ResizeFilter` (t.ex. max 1500 px) före övriga steg. |
+|---------|-------------------|---------|
+| **Garbage output after deskew** | The image is too dark for the filter to detect edges. | Increase brightness with `BrightnessContrastFilter` before deskew. |
+| **Missing characters** | Binarization threshold is too aggressive. | Use `OtsuBinarizationFilter` for adaptive thresholding. |
+| **Slow processing on large files** | Filters run on full‑resolution bitmap. | Downscale with `ResizeFilter` (e.g., max 1500 px) before other steps. |
 
-## Bonus: Visualisera förbehandlingsresultatet  
+## Bonus: visualisera förbehandlingsresultatet  
 
-Om du vill se den rengjorda bilden innan OCR kan du exportera den:
+If you’d like to see the cleaned image before OCR, you can export it:
 
 ```java
         // Save the pre‑processed image for inspection
@@ -201,37 +202,50 @@ Om du vill se den rengjorda bilden innan OCR kan du exportera den:
 
 [exempel på hur man räta upp bild](https://example.com/cleaned_form.png "Resultat av hur man räta upp bild med Aspose OCR")
 
-**Alt‑texten** innehåller huvudnyckelordet, vilket uppfyller SEO‑kravet och hjälper skärmläsare.
+## Sammanfattning – vad vi täckte  
 
-## Sammanfattning – vad vi gick igenom  
-
-- **How to deskew image** med `DeskewFilter`.  
-- En komplett **preprocess image for OCR**‑kedja (deskew → denoise → binarize).  
-- Den exakta koden för att **extract text from form**‑filer med Aspose OCR.  
-- Tips för **how to improve OCR**‑noggrannhet och hantera knepiga kantfall.  
-- Ett snabbt sätt att **process image with OCR** i en produktionsklar Java‑metod.  
+- **Hur man räta upp en bild** med `DeskewFilter`.
+- En komplett **preprocess image for OCR**‑kedja (deskew → denoise → binarize).
+- Den exakta koden för att **extract text from form**‑filer med Aspose OCR.
+- Tips för **how to improve OCR**‑noggrannhet och hantera knepiga kantfall.
+- Ett snabbt sätt att **process image with OCR** i en produktionsklar Java‑metod.
 
 ## Nästa steg  
 
-Nu när du kan räta upp och läsa en enskild sida, överväg att skala upp:
+Now that you can straighten and read a single page, consider scaling up:
 
-1. **Batch‑behandling** – iterera över en mapp med skanningar, applicera samma pipeline.  
-2. **Fältutvinning** – använd reguljära uttryck eller ett bibliotek som Apache PDFBox för att mappa den råa texten till strukturerad data.  
-3. **Integration med molntjänster** – skicka den rengjorda bilden till Azure Form Recognizer eller Google Document AI för avancerad layoutanalys.  
+1. **Batch processing** – iterera över en mapp med skanningar, tillämpa samma pipeline.
+2. **Field extraction** – använd reguljära uttryck eller ett bibliotek som Apache PDFBox för att mappa råtexten till strukturerad data.
+3. **Integration with cloud services** – skicka den rengjorda bilden till Azure Form Recognizer eller Google Document AI för avancerad layoutanalys.
 
-Varje av dessa ämnen bygger på den grund du just lagt, och de drar alla nytta av en solid **preprocess image for OCR**‑rutin.
+Each of these topics builds on the foundation you just laid down, and they all benefit from a solid **preprocess image for OCR** routine.
 
-## Slutord  
+## Vanliga frågor
 
-Att få ett perfekt OCR‑resultat handlar sällan om ett enda trick; det handlar om ett disciplinerad arbetsflöde. Genom att behärska **how to deskew image** har du tagit bort det största hindret. Härifrån kan du experimentera med andra filter, justera trösklar och se dina igenkänningsnivåer stiga.
+**Q: Can I use this approach with .NET or C++?**  
+A: Yes, the same filter chain exists for .NET and C++, but the code shown here targets Java.
 
-Om du stött på problem eller har idéer för vidare förbättringar, lämna en kommentar nedan. Lycka till med kodningen, och må dina skanningar alltid vara helt raka!
+**Q: How much does deskewing improve OCR results?**  
+A: Real‑world tests show a 30‑40 % accuracy boost on scans skewed up to 10 degrees.
 
----
+**Q: Is it necessary to export the processed bitmap before calling `process()`?**  
+A: Exporting is optional for visual verification, but it does not affect the OCR result.
 
-**Senast uppdaterad:** 2026-09-23  
-**Testat med:** Aspose.OCR 23.12 för Java  
+**Q: What file size limits apply?**  
+A: Aspose OCR can handle multi‑hundred‑page documents up to 200 MB without loading the entire file into memory.
+
+**Q: Does the library support languages beyond English?**  
+A: Yes, it supports **50+ languages**, including Arabic, Chinese, and Hindi.
+
+**Senast uppdaterad:** 2026-12-29  
+**Testad med:** Aspose.OCR 23.12 for Java  
 **Författare:** Aspose  
+
+## Relaterade handledningar
+
+- [Förbehandla bild OCR i Java förbättra noggrannhet extrahera text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Minska bildbrus i OCR med Aspose fullständig Java‑guide](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
+- [Beräkna skevvinkel med Aspose OCR Java – Full guide](/ocr/java/)
 
 ```xml
 <dependency>
@@ -240,9 +254,3 @@ Om du stött på problem eller har idéer för vidare förbättringar, lämna en
     <version>23.12</version>
 </dependency>
 ```
-
-## Relaterade handledningar
-
-- [Förbehandla bild OCR i Java för att öka noggrannhet och extrahera text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-- [Minska bildbrus i OCR med Aspose fullständig Java‑guide](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
-- [Beräkna snedvinkel med Aspose OCR Java – Full guide](/ocr/java/)

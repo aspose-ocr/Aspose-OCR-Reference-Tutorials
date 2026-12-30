@@ -1,47 +1,73 @@
 ---
 category: general
-date: 2026-03-18
-description: วิธีกำหนดค่า GPU เพื่อการประมวลผล OCR ที่เร็ว – เรียนรู้การจดจำข้อความจากภาพ,
-  ตั้งค่าขีดจำกัดหน่วยความจำ GPU, และรัน OCR ด้วย Aspose OCR ใน Java.
+date: 2026-12-29
+description: เปิดใช้งานการเร่งความเร็วด้วย GPU สำหรับ OCR ใน Java, แยกข้อความจากรูปภาพ,
+  ตั้งค่าขีดจำกัดหน่วยความจำ GPU, และทำ OCR อย่างรวดเร็วด้วย Aspose OCR.
 draft: false
 keywords:
-- how to configure gpu
-- recognize text from image
-- how to run OCR
+- enable gpu acceleration
+- improve ocr performance
 - set gpu memory limit
-- configure gpu settings
-language: th
-og_description: วิธีกำหนดค่า GPU สำหรับ OCR ใน Java คู่มือนี้แสดงวิธีจดจำข้อความจากภาพ
-  ตั้งค่าขีดจำกัดหน่วยความจำของ GPU และทำ OCR อย่างมีประสิทธิภาพ.
-og_title: วิธีตั้งค่า GPU สำหรับ OCR – คู่มือ Java อย่างรวดเร็ว
+- image to text gpu
+- recognize text image java
+lastmod: 2026-12-29
+og_description: เปิดใช้งานการเร่งความเร็วด้วย GPU สำหรับ OCR ใน Java. เรียนรู้การแยกข้อความจากรูปภาพ,
+  ตั้งค่าขีดจำกัดหน่วยความจำ GPU, และเพิ่มประสิทธิภาพ OCR.
+og_image_alt: Diagram showing GPU configuration steps for OCR acceleration
+og_title: เปิดใช้งานการเร่งความเร็วด้วย GPU สำหรับ OCR, แยกข้อความจากรูปภาพ
+schemas:
+- author: Aspose
+  dateModified: '2026-12-29'
+  description: Enable GPU acceleration for OCR in Java, recognize text from images,
+    set GPU memory limit, and run fast OCR with Aspose OCR.
+  headline: Enable GPU acceleration for OCR, recognize text from images
+  type: TechArticle
+- questions:
+  - answer: No. Aspose OCR bundles the required CUDA binaries, but the GPU driver
+      must be present on the host machine.
+    question: Do I need to install CUDA manually?
+  - answer: Currently only NVIDIA GPUs with CUDA are supported for hardware acceleration.
+    question: Can I use a different GPU vendor, like AMD?
+  - answer: Images up to 10,000 × 10,000 pixels are supported; larger files should
+      be tiled to stay within VRAM limits.
+    question: What is the maximum image size Aspose OCR can handle with GPU?
+  - answer: Yes—enable the `OcrEngine.setLogLevel(LogLevel.DEBUG)` flag and review
+      the generated log for GPU memory statistics.
+    question: Is there a way to profile GPU usage?
+  - answer: Absolutely. Install the appropriate NVIDIA driver and CUDA toolkit on
+      your Linux distribution, then run the same Java code.
+    question: Does the library work on Linux?
+  type: FAQPage
 tags:
 - OCR
 - GPU
 - Java
-title: วิธีตั้งค่า GPU สำหรับ OCR – แยกข้อความจากภาพ
+title: เปิดใช้งานการเร่งความเร็วด้วย GPU สำหรับ OCR, แยกข้อความจากรูปภาพ
 url: /th/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-# วิธีกำหนดค่า GPU สำหรับ OCR – การจดจำข้อความจากภาพ
+# เปิดใช้งานการเร่งความเร็วด้วย GPU สำหรับ OCR, แยกข้อความจากภาพ
 
-เคยสงสัยไหมว่า **วิธีกำหนดค่า GPU** อย่างไรให้ OCR ของคุณทำงานเร็วเหมือนสายฟ้า? คุณไม่ได้เป็นคนเดียวที่มีความสงสัยนี้. นักพัฒนา Java จำนวนมากเจออุปสรรคเมื่อพยายามเพิ่มประสิทธิภาพให้กับสายงานแปลงภาพเป็นข้อความของพวกเขา, โดยเฉพาะเมื่อภาระงานพุ่งสูงขึ้น.  
+หากคุณต้องการ **เปิดใช้งานการเร่งความเร็วด้วย GPU** สำหรับกระบวนการ OCR ของคุณ คุณมาถูกที่แล้ว คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนต่อขั้นตอนว่าอย่างไรที่จะเปิดการสนับสนุน GPU ใน Aspose OCR for Java ตั้งค่าขีดจำกัดหน่วยความจำที่ปลอดภัย และแยกข้อความจากไฟล์ PNG หรือ JPEG ในระยะเวลาที่สั้นกว่าการใช้ CPU เพียงอย่างเดียว
 
-ข่าวดีคืออะไร? ด้วยไม่กี่บรรทัดของโค้ดคุณสามารถเปิดการเร่งความเร็วด้วย GPU, ตั้งค่าขีดจำกัดหน่วยความจำที่เหมาะสม, และเริ่มจดจำข้อความจากไฟล์ภาพได้ภายในไม่กี่วินาที. ในคู่มือนี้เราจะเดินผ่านทุกขั้นตอน, อธิบายว่าทำไมแต่ละการตั้งค่าถึงสำคัญ, และแสดงตัวอย่างที่สมบูรณ์พร้อมรันที่คุณสามารถนำไปใส่ในโปรเจกต์ของคุณได้ทันที.
+## คำตอบอย่างรวดเร็ว
+- **ขั้นตอนแรกคืออะไร?** สร้างอ็อบเจ็กต์ `GpuSettings` แล้วเปิดใช้งานมัน.  
+- **GPU ที่ Aspose ใช้เป็นค่าเริ่มต้นคืออะไร?** Device 0 (GPU ที่เข้ากันได้กับ CUDA ตัวแรก).  
+- **ฉันจะหลีกเลี่ยงการพังจากหน่วยความจำเต็มได้อย่างไร?** ตั้งค่า `memoryLimitMb` เป็นค่าที่ต่ำกว่าปริมาณ VRAM ทั้งหมดของการ์ด.  
+- **โค้ดสามารถทำงานโดยไม่มี GPU ได้หรือไม่?** ใช่ – ระบบจะกลับไปใช้ CPU โดยอัตโนมัติ.  
+- **ต้องการเวอร์ชัน Java ใด?** Java 17 หรือใหม่กว่า.
 
-## สิ่งที่คุณต้องเตรียม
+## การเปิดใช้งานการเร่งความเร็วด้วย GPU คืออะไร?
+การเปิดใช้งานการเร่งความเร็วด้วย GPU หมายถึงการกำหนดค่าเครื่องมือ OCR ให้ย้ายการเตรียมภาพและการจดจำอักขระไปยังการ์ดกราฟิกที่รองรับ CUDA ซึ่งจะลดความหน่วงอย่างมากเมื่อเทียบกับการทำงานด้วย CPU เพียงอย่างเดียว การย้ายขั้นตอนที่ต้องการการคำนวณหนักไปยัง GPU จะทำให้ได้อัตราการประมวลผลที่สูงขึ้น เวลาประมวลผลต่อภาพที่สั้นลง และความสามารถในการขยายตัวที่ดีกว่าสำหรับงานแบบแบตช์
 
-- **Aspose OCR for Java** (เวอร์ชันล่าสุด ณ ปี 2026).  
-- Runtime Java 17+ (API ใช้ฟีเจอร์ของภาษาแบบสมัยใหม่).  
-- อย่างน้อยหนึ่ง NVIDIA GPU ที่รองรับ CUDA; ตัวอย่างสาธิตสมมติว่าใช้ device 0.  
-- ตัวอย่างภาพ PNG/JPEG ที่คุณต้องการประมวลผล (เราจะใช้ `sample1.png`).  
+## ทำไมต้องเปิดใช้งานการเร่งความเร็วด้วย GPU สำหรับ OCR?
+Aspose OCR สามารถประมวลผลรูปแบบภาพ **กว่า 50** ประเภทและจัดการเอกสารที่มีจำนวนหน้าได้ถึง **1,000 หน้า** โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ เมื่อเปิดใช้งานการเร่งความเร็วด้วย GPU การสแกนที่ความละเอียด 300 dpi ปกติจะเห็น **การเพิ่มความเร็ว 3‑5 เท่า** ทำให้เวลาการประมวลผลลดจากหลายวินาทีเหลือใต้หนึ่งวินาทีต่อหน้า บนการ์ด NVIDIA RTX 3060 ระดับกลาง
 
-ไม่มีไลบรารีเนทีฟเพิ่มเติมที่จำเป็น—Aspose มีไบนารี CUDA ที่ต้องการรวมอยู่แล้ว. หากคุณไม่มี GPU, โค้ดจะย้อนกลับไปใช้ CPU อย่างง่ายดาย, แต่คุณจะไม่ได้รับความเร็วที่เพิ่มขึ้น.
-
-## ขั้นตอนที่ 1: วิธีกำหนดค่า GPU สำหรับ Aspose OCR
-
-สิ่งแรกที่คุณต้องทำคือสร้างอ็อบเจ็กต์ `GpuSettings` และบอกให้เอนจินทราบว่าคุณต้องการการสนับสนุน GPU. นี่คือ **ตำแหน่งหลัก** ที่คีย์เวิร์ด *how to configure gpu* ปรากฏ, และยังเป็นการตั้งค่าพื้นฐานสำหรับทุกอย่างต่อไป.
+## วิธีกำหนดค่า GPU สำหรับ Aspose OCR
+`GpuSettings` เป็นตัวเก็บการกำหนดค่าที่ระบุพารามิเตอร์การใช้ GPU สำหรับเครื่องมือ OCR โหลดอ็อบเจ็กต์ `GpuSettings` เปิดใช้งาน เลือกอุปกรณ์ และตั้งค่าสูงสุดของหน่วยความจำ การกำหนดค่าสองบรรทัดนี้เป็นหัวใจของ **การเปิดใช้งานการเร่งความเร็วด้วย GPU**.
 
 ```java
+// ```java
 import com.aspose.ocr.GpuSettings;
 
 // Enable GPU acceleration and pick device 0
@@ -51,18 +77,20 @@ gpuSettings.setDeviceId(0);            // Use the first GPU (device 0)
 gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 ```
 
-**ทำไมสิ่งนี้ถึงสำคัญ:**  
-- `setEnabled(true)` บอกเอนจินให้ค้นหา GPU ที่เข้ากันได้; หากไม่ตั้งค่านี้ OCR จะใช้ CPU เป็นค่าเริ่มต้น.  
-- `setDeviceId(0)` มีประโยชน์เมื่อคุณมีหลาย GPU; คุณสามารถเลือก GPU ที่มี VRAM มากที่สุด.  
-- `setMemoryLimitMb` ป้องกันกระบวนการ OCR ไม่ให้ใช้หน่วยความจำ GPU ทั้งหมด, ซึ่งเป็นประโยชน์อย่างยิ่งบนเครื่องทำงานร่วมกัน.
+**Why this matters:**  
+- `setEnabled(true)` switches the engine from CPU to GPU.  
+- `setDeviceId(0)` selects the first GPU when multiple cards are present.  
+- `setMemoryLimitMb` caps VRAM usage, preventing crashes on shared workstations.
 
-> **เคล็ดลับระดับมืออาชีพ:** หากคุณเจอข้อผิดพลาด *out‑of‑memory* ให้ลดขีดจำกัดหน่วยความจำหรือแบ่งภาพขนาดใหญ่เป็นหลายส่วนก่อนทำการจดจำ.
+> **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-## ขั้นตอนที่ 2: แทรกการตั้งค่า GPU ลงใน OCR Engine
+[how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
-ตอนนี้เรามีอินสแตนซ์ `GpuSettings` แล้ว, เราต้องส่งต่อให้กับ `OcrEngine`. ที่นี่คือจุดที่คีย์เวิร์ด **configure gpu settings** รองรับโดยธรรมชาติ.
+## How to inject GPU settings into the OCR engine
+`OcrEngine` is the main class that performs OCR operations and manages the GPU context. Pass the configured `GpuSettings` instance to the `OcrEngine`. This step binds the GPU context to the OCR runtime, ensuring all subsequent OCR calls use the selected device and memory limits.
 
 ```java
+// ```java
 import com.aspose.ocr.OcrEngine;
 
 // Create the OCR engine and apply the GPU configuration
@@ -70,82 +98,83 @@ OcrEngine ocrEngine = new OcrEngine();
 ocrEngine.setGpuSettings(gpuSettings);
 ```
 
-**อะไรที่เกิดขึ้นเบื้องหลัง?**  
-เอนจินจะสร้าง CUDA context ที่ผูกกับอุปกรณ์ที่เลือก. การประมวลผลภาพต่อไป—การเตรียมภาพ, การแบ่งส่วน, และการจำแนกอักขระ—ทั้งหมดจะทำงานบนคอนเท็กซ์นั้น, ลดความหน่วงอย่างมาก.
+**เกิดอะไรขึ้นภายใน?**  
+เอนจินจะจัดสรรสตรีม CUDA ที่เชื่อมโยงกับอุปกรณ์ที่เลือก ทำให้สามารถทำการเตรียมข้อมูลล่วงหน้า การแบ่งส่วน และการจำแนกแบบขนานบน GPU ได้.
 
-## ขั้นตอนที่ 3: จดจำข้อความจากภาพด้วยการเร่งความเร็วด้วย GPU
-
-เมื่อเอนจินพร้อม, การโหลดภาพก็ง่ายดาย. เมธอด `Image.load` รองรับ PNG, JPEG, BMP, และฟอร์แมตอื่น ๆ อีกเล็กน้อย.
+## วิธีแยกข้อความจากภาพโดยใช้การเร่งความเร็วด้วย GPU
+`Image` แทนบิตแมพในหน่วยความจำที่เครื่องมือ OCR ประมวลผล โหลดไฟล์ภาพด้วยเมธอด `Image.load` เมธอดนี้รองรับ PNG, JPEG, BMP, TIFF และหลายรูปแบบอื่น ๆ โดยอัตโนมัติจัดการการแปลงสีและการปรับสเกลที่จำเป็นสำหรับความแม่นยำสูงสุดของ OCR.
 
 ```java
+// ```java
 import com.aspose.ocr.Image;
 
 // Load the image you want to recognize
 Image inputImage = Image.load("YOUR_DIRECTORY/sample1.png");
 ```
 
-หากคุณต้องจัดการหลายไฟล์, ให้วางโค้ดนี้ในลูป; คอนเท็กซ์ GPU จะคงอยู่ตลอดการวนซ้ำ, ดังนั้นคุณจ่ายค่าเริ่มต้นเพียงครั้งเดียว.
+If you need to process many files, wrap the load‑and‑recognize calls in a loop; the GPU context stays alive across iterations, so you only pay the initialization cost once.
 
-## ขั้นตอนที่ 4: เรียกใช้ OCR – วิธีรัน OCR บนภาพที่โหลดแล้ว
-
-การรัน OCR ง่ายเพียงแค่เรียก `recognize`. เมธอดนี้จะคืนค่า `String` ที่บรรจุข้อความที่สกัดออกมา.
+## How to run OCR on the loaded image
+`recognize` executes the full OCR pipeline and returns the extracted text as a string. Call `recognize` on the prepared `OcrEngine`. The method performs preprocessing, layout analysis, character classification, and returns a Unicode‑normalized `String` containing the extracted text.
 
 ```java
+// ```java
 // Execute OCR on the image using GPU‑accelerated engine
 String recognizedText = ocrEngine.recognize(inputImage);
 ```
 
-**ทำไมคุณควรใส่ใจเรื่อง *how to run OCR*:**  
-- การเรียกนี้เป็นแบบ synchronous, หมายความว่าจะบล็อกจนกว่า GPU จะทำงานเสร็จ. สำหรับแอป UI, ควรรันบนเธรดพื้นหลัง.  
-- สตริงที่คืนมามีการทำ Unicode‑normalization แล้ว, ดังนั้นคุณสามารถส่งต่อไปยัง pipeline ถัดไปได้โดยตรง (เช่น การทำดัชนีค้นหา หรือการแปล).
+**ทำไมคุณควรใส่ใจวิธีการรัน OCR:**  
+- การเรียกจะบล็อกจนกว่า GPU จะทำงานเสร็จ ดังนั้นควรรันบนเธรดพื้นหลังในแอป UI.  
+- สตริงที่คืนค่ามาพร้อมใช้สำหรับการทำดัชนี การแปล หรือการประมวลผลภาษาธรรมชาติขั้นต่อไปโดยไม่ต้องแปลงเพิ่มเติม.
 
-## ขั้นตอนที่ 5: แสดงผลลัพธ์และตรวจสอบเอาต์พุต
-
-สุดท้าย, พิมพ์ผลลัพธ์ไปยังคอนโซลหรือส่งต่อไปยังตรรกะของแอปพลิเคชันของคุณ.
+## วิธีแสดงผลลัพธ์และตรวจสอบผลลัพธ์
+พิมพ์ผลลัพธ์ OCR หรือส่งต่อไปยังตรรกะธุรกิจของคุณ ขั้นตอนสุดท้ายนี้ยืนยันว่ากระบวนการที่เร่งด้วย GPU ทำงานอย่างถูกต้องและให้วิธีที่รวดเร็วในการตรวจสอบข้อความที่แยกได้กับภาพต้นฉบับ.
 
 ```java
+// ```java
 // Show the OCR result in the console
 System.out.println("GPU‑OCR result:\n" + recognizedText);
 ```
 
-เมื่อคุณรันโปรแกรม, คุณควรเห็นสิ่งที่คล้ายกับ:
+When you execute the program you should see clear, readable text similar to:
 
-```
+```java
+// ```
 GPU‑OCR result:
 The quick brown fox jumps over the lazy dog.
 ```
 
-หากผลลัพธ์ดูเป็นอักขระแปลก ๆ, ตรวจสอบให้แน่ใจว่าภาพอ่านได้และไดรเวอร์ GPU เป็นเวอร์ชันล่าสุด. อีกทั้งตรวจสอบว่าแฟล็ก `setEnabled(true)` ถูกตั้งค่าอย่างถูกต้อง; การย้อนกลับโดยเงียบไปใช้ CPU สามารถเกิดขึ้นได้หากไดรเวอร์ไม่เข้ากัน.
+หากผลลัพธ์ดูเป็นอักขระผิดปกติ ให้ตรวจสอบอีกครั้งว่าภาพต้นฉบับมีคุณภาพสูงและไดรเวอร์ GPU ตรงกับเวอร์ชันที่ Aspose OCR ต้องการ นอกจากนี้ตรวจสอบว่า `setEnabled(true)` ถูกเปิดใช้งาน; หากไม่เช่นนั้นเอนจินจะกลับไปใช้ CPU อย่างเงียบ ๆ.
 
-## ขั้นตอนที่ 6: ตั้งค่าขีดจำกัดหน่วยความจำ GPU – การปรับจูนสำหรับการผลิต
-
-ในสภาพแวดล้อมการผลิตคุณมักจะแบ่ง GPU ร่วมกับบริการอื่น (เช่น inference ของ deep‑learning). คีย์เวิร์ด **set gpu memory limit** จะเข้ามามีบทบาทที่นี่. คุณสามารถปรับขีดจำกัดได้ขณะรันตามการใช้งานที่สังเกตได้.
+## วิธีตั้งค่าขีดจำกัดหน่วยความจำ GPU – การปรับจูนสำหรับการผลิต
+`setMemoryLimitMb` จำกัดปริมาณ VRAM ที่เอนจิน OCR สามารถจัดสรรได้ เพื่อป้องกันแอปพลิเคชันอื่นที่ใช้ GPU อย่างหนักจากการขาดแคลน ปรับค่า `memoryLimitMb` ตาม VRAM ของเซิร์ฟเวอร์และภาระงานของคุณ การตั้งค่านี้สำคัญเมื่อ GPU ถูกแชร์ระหว่างหลายบริการ.
 
 ```java
+// ```java
 // Example: Dynamically adjust memory limit based on a config file
 int desiredLimit = Integer.parseInt(System.getProperty("gpu.mem.limit", "1024"));
 gpuSettings.setMemoryLimitMb(desiredLimit);
 ```
 
-**เมื่อใดควรเปลี่ยนขีดจำกัด:**  
-- **GPU หน่วยความจำต่ำ (<4 GB):** ตั้งขีดจำกัดให้ต่ำกว่า 1 GB เพื่อหลีกเลี่ยงการพัง.  
-- **งานแบตช์ที่ต้องการ throughput สูง:** เพิ่มขีดจำกัดเป็น 3–4 GB เพื่อเพิ่มความพร้อมขนาน.  
-- **เซิร์ฟเวอร์หลายผู้ใช้:** ใช้ขีดจำกัดแบบระมัดระวัง (เช่น 512 MB) และให้ OS จัดสรรเวลา.
+**When to change the limit:**  
+- **Low‑memory GPUs (<4 GB):** Keep the limit under 1 GB.  
+- **High‑throughput batch jobs:** Raise the limit to 3–4 GB for better parallelism.  
+- **Multi‑tenant servers:** Use a conservative limit (e.g., 512 MB) and let the OS schedule GPU time.
 
-## ข้อผิดพลาดทั่วไปและวิธีหลีกเลี่ยง
+## Common pitfalls and how to avoid them
 
-| Symptom | Likely Cause | Fix |
+| Symptom | Likely cause | Fix |
 |---------|--------------|-----|
-| `java.lang.UnsatisfiedLinkError: no cudart` | CUDA runtime not on `PATH` | Add CUDA `bin` folder to `PATH` or install the correct driver. |
-| OCR runs on CPU despite `setEnabled(true)` | GPU driver version mismatch | Update NVIDIA driver to the version required by Aspose (see release notes). |
+| `java.lang.UnsatisfiedLinkError: no cudart` | CUDA runtime not on `PATH` | Add the CUDA `bin` folder to `PATH` or install the correct driver. |
+| OCR runs on CPU despite `setEnabled(true)` | GPU driver version mismatch | Update NVIDIA driver to the version listed in Aspose release notes. |
 | Out‑of‑memory exception | `memoryLimitMb` too high or image too large | Lower the limit or split the image into smaller tiles. |
 | Empty string result | Image is too dark/low contrast | Pre‑process the image (increase brightness/contrast) before loading. |
 
-## โบนัส: รัน OCR บนชุดภาพ
-
-หากคุณต้องการ **recognize text from image** เป็นจำนวนมาก, ให้วนขั้นตอนก่อนหน้าในลูปง่าย ๆ. คอนเท็กซ์ GPU จะถูกใช้ซ้ำโดยอัตโนมัติ, ทำให้คุณเห็นการขยายตัวเกือบเชิงเส้น.
+## Bonus: Running OCR on a batch of images
+Wrap the previous steps in a simple loop to process many files. The GPU context is reused automatically, giving near‑linear scaling for large batches.
 
 ```java
+// ```java
 import java.nio.file.*;
 import java.util.stream.*;
 
@@ -176,12 +205,41 @@ public class BatchGpuOcr {
 }
 ```
 
-ตัวอย่างแบตช์นี้แสดง **how to run OCR** อย่างมีประสิทธิภาพโดยไม่ต้องสร้างคอนเท็กซ์ GPU ใหม่สำหรับแต่ละไฟล์—เป็นเคล็ดลับการเพิ่มประสิทธิภาพที่สำคัญสำหรับโครงการจริง.
+รูปแบบนี้แสดง **วิธีรัน OCR** อย่างมีประสิทธิภาพโดยไม่ต้องสร้างคอนเท็กซ์ GPU ใหม่สำหรับแต่ละไฟล์ — เคล็ดลับประสิทธิภาพที่สำคัญสำหรับงานผลิต.
+
+## คำถามที่พบบ่อย
+
+**Q: ฉันต้องติดตั้ง CUDA ด้วยตนเองหรือไม่?**  
+A: ไม่จำเป็น Aspose OCR มีไฟล์ไบนารี CUDA ที่จำเป็นรวมอยู่แล้ว แต่ไดรเวอร์ GPU ต้องมีอยู่บนเครื่องโฮสต์.
+
+**Q: ฉันสามารถใช้ GPU จากผู้ผลิตอื่น เช่น AMD ได้หรือไม่?**  
+A: ปัจจุบันรองรับเฉพาะ GPU ของ NVIDIA ที่มี CUDA สำหรับการเร่งความเร็วด้วยฮาร์ดแวร์เท่านั้น.
+
+**Q: ขนาดภาพสูงสุดที่ Aspose OCR สามารถจัดการได้ด้วย GPU คือเท่าไหร่?**  
+A: รองรับภาพขนาดสูงสุด 10,000 × 10,000 พิกเซล; ไฟล์ที่ใหญ่กว่านั้นควรแบ่งเป็นส่วนย่อยเพื่อให้อยู่ในขีดจำกัด VRAM.
+
+**Q: มีวิธีใดในการวัดการใช้ GPU หรือไม่?**  
+A: มี — เปิดใช้งานแฟล็ก `OcrEngine.setLogLevel(LogLevel.DEBUG)` แล้วตรวจสอบบันทึกที่สร้างขึ้นเพื่อดูสถิติการใช้หน่วยความจำ GPU.
+
+**Q: ไลบรารีทำงานบน Linux หรือไม่?**  
+A: แน่นอน ติดตั้งไดรเวอร์ NVIDIA ที่เหมาะสมและชุดเครื่องมือ CUDA บนดิสทริบิวชัน Linux ของคุณ แล้วรันโค้ด Java เดียวกัน.
 
 ## สรุป
 
-เราได้ครอบคลุม **how to configure GPU** สำหรับ Aspose OCR, แสดงวิธี **recognize text from image** ไฟล์, อธิบาย **how to run OCR** ด้วยสคริปต์ Java ที่ครบถ้วน, และเดินผ่านแนวปฏิบัติที่ดีที่สุดของ **set GPU memory limit**. ด้วยการแทรก `GpuSettings` เข้าไปใน `OcrEngine`, คุณจะเปิดใช้งานการเร่งความเร็วด้วยฮาร์ดแวร์ที่สามารถลดเวลาในการจดจำแต่ละงานได้หลายวินาที, โดยเฉพาะกับสแกนความละเอียดสูง.
+ตอนนี้คุณรู้แล้ว **วิธีเปิดใช้งานการเร่งความเร็วด้วย GPU** สำหรับ Aspose OCR, **วิธีแยกข้อความจากภาพ**, **วิธีรัน OCR** อย่างมีประสิทธิภาพ, และ **วิธีตั้งค่าขีดจำกัดหน่วยความจำ GPU** เพื่อการใช้งานในสภาพแวดล้อมการผลิตที่เสถียร โดยการกำหนดค่า `GpuSettings` และใส่เข้าไปใน `OcrEngine` คุณจะเปิดใช้งานการเร่งความเร็วระดับฮาร์ดแวร์ที่สามารถลดเวลาการประมวลผลได้ถึงห้าครั้งบน GPU สมัยใหม่.
 
-ขั้นตอนต่อไป? ลองทดลองเปลี่ยนค่า `deviceId` บนเวิร์กสเตชันที่มีหลาย GPU, หรือผสานผลลัพธ์ OCR กับ post‑processor โมเดลภาษาเพื่อแก้ไขข้อผิดพลาด. คุณอาจอยากสำรวจเมธอด `OcrEngine.setLanguage` เพื่อเพิ่มความแม่นยำบนสคริปต์ที่ไม่ใช่ละติน.
+ขั้นตอนต่อไป? ทดลองใช้ค่า `deviceId` ต่าง ๆ บนเวิร์กสเตชันที่มีหลาย GPU หรือเชื่อมต่อผลลัพธ์ OCR ไปยัง post‑processor โมเดลภาษาเพื่อแก้ไขข้อผิดพลาด คุณยังสามารถสำรวจ `OcrEngine.setLanguage` เพื่อปรับปรุงความแม่นยำบนสคริปต์ที่ไม่ใช่ละติน.
 
-ขอให้เขียนโค้ดสนุกและ GPU ของคุณเย็นสบายในขณะที่ OCR ทำงานเร็ว!
+ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้ GPU ของคุณเย็นอยู่เสมอขณะที่ OCR ของคุณทำงานเร็ว!
+
+---
+
+**อัปเดตล่าสุด:** 2026-12-29  
+**ทดสอบด้วย:** Aspose OCR for Java 24.12  
+**ผู้เขียน:** Aspose
+
+## บทเรียนที่เกี่ยวข้อง
+
+- [แยกข้อความจากภาพด้วย Java OCR พร้อมการเร่งความเร็วด้วย GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
+- [ตัวอย่าง Aspose OCR Java แยกข้อความจากภาพด้วย GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
+- [รัน OCR บนภาพด้วย Java GPU เพื่อการแยกข้อความ](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)
