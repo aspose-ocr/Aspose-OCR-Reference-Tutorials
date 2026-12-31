@@ -195,7 +195,49 @@ dotnet run
 
 इसे चलाएँ:
 
-{{CODE_BLOCK_10}}
+```csharp
+using Aspose.OCR;
+using Aspose.OCR.Gpu;
+using System;
+using System.Drawing;
+using System.IO;
+
+class GpuOcrDemo
+{
+    static void Main()
+    {
+        try
+        {
+            // 1️⃣ Initialize OCR engine with GPU acceleration
+            var ocrEngine = new OcrEngine
+            {
+                ProcessingMode = ProcessingMode.Gpu
+            };
+
+            // Verify GPU support (helps with debugging)
+            Console.WriteLine($"GPU supported: {ocrEngine.IsGpuSupported}");
+
+            // 2️⃣ Load the TIFF (adjust path as needed)
+            string imagePath = Path.Combine(Environment.CurrentDirectory, "large_scan.tif");
+            using var image = Image.Load(imagePath);
+
+            // 3️⃣ (Optional) Pre‑process the image on the GPU
+            var processed = ImageProcessor.Deskew(ImageProcessor.Binarize(image, 128));
+
+            // 4️⃣ Run OCR
+            var result = ocrEngine.Recognize(processed);
+
+            // 5️⃣ Output the plain‑text
+            Console.WriteLine("=== OCR RESULT ===");
+            Console.WriteLine(result.Text);
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"Error during OCR: {ex.Message}");
+        }
+    }
+}
+```
 
 यदि सब कुछ सही से सेट है, तो आप अपने TIFF फ़ाइल में छिपा टेक्स्ट देखेंगे—GPU प्रोसेसिंग के धन्यवाद से तेज़।
 
